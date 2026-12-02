@@ -1,0 +1,2089 @@
+{
+  "all_view_role": "diagnostic_only_not_deployed",
+  "artifact_sha256": "b5311f7df4821c548dae8fa96b7bc6b6cabb851bb286b2aceb41965fabc844b9",
+  "checkpoint_sha256": "2c47b9106d1d1c60775999f164f61dbb229ec4eeba39f03bcca2aa36e135298f",
+  "dataset_uid": "4300cb2b620251344d63958634304dd0cc4349e651e539201467c853e5e57b30",
+  "edge_policy": "typed_relative_swept_aabb_edges_v1__analytical_empty_safe",
+  "primary_result": "deployed_typed_or",
+  "protocol_sha256": "d0ebe3baaca0cbd13a161671ef67098b0d2407f11aecce9ad1e57637ba321331",
+  "schema_version": "frozen_continuous_swept_standalone_test_v1",
+  "targets": {
+    "agent_attribution": {
+      "breakdowns": {
+        "agent_count": {
+          "10": {
+            "accuracy": 0.9871428571428571,
+            "f1": 0.9755434782608696,
+            "fn": 0,
+            "fp": 18,
+            "nodes": 1400,
+            "positives": 359,
+            "precision": 0.9522546419098143,
+            "recall": 1.0,
+            "tn": 1023,
+            "tp": 359
+          },
+          "11": {
+            "accuracy": 0.9538961038961039,
+            "f1": 0.9097839898348158,
+            "fn": 0,
+            "fp": 71,
+            "nodes": 1540,
+            "positives": 358,
+            "precision": 0.8344988344988346,
+            "recall": 1.0,
+            "tn": 1111,
+            "tp": 358
+          },
+          "12": {
+            "accuracy": 0.9803571428571428,
+            "f1": 0.9569752281616688,
+            "fn": 0,
+            "fp": 33,
+            "nodes": 1680,
+            "positives": 367,
+            "precision": 0.9175,
+            "recall": 1.0,
+            "tn": 1280,
+            "tp": 367
+          },
+          "13": {
+            "accuracy": 0.9681318681318681,
+            "f1": 0.936542669584245,
+            "fn": 0,
+            "fp": 58,
+            "nodes": 1820,
+            "positives": 428,
+            "precision": 0.8806584362139918,
+            "recall": 1.0,
+            "tn": 1334,
+            "tp": 428
+          },
+          "7": {
+            "accuracy": 0.9733333333333334,
+            "f1": 0.9513888888888888,
+            "fn": 0,
+            "fp": 28,
+            "nodes": 1050,
+            "positives": 274,
+            "precision": 0.9072847682119205,
+            "recall": 1.0,
+            "tn": 748,
+            "tp": 274
+          },
+          "8": {
+            "accuracy": 0.9683333333333334,
+            "f1": 0.9446064139941691,
+            "fn": 0,
+            "fp": 38,
+            "nodes": 1200,
+            "positives": 324,
+            "precision": 0.8950276243093923,
+            "recall": 1.0,
+            "tn": 838,
+            "tp": 324
+          },
+          "9": {
+            "accuracy": 0.9674603174603175,
+            "f1": 0.9394387001477105,
+            "fn": 0,
+            "fp": 41,
+            "nodes": 1260,
+            "positives": 318,
+            "precision": 0.8857938718662952,
+            "recall": 1.0,
+            "tn": 901,
+            "tp": 318
+          }
+        },
+        "goal_count": {
+          "1": {
+            "accuracy": 0.9784660766961651,
+            "f1": 0.9481902058197302,
+            "fn": 0,
+            "fp": 73,
+            "nodes": 3390,
+            "positives": 668,
+            "precision": 0.9014844804318488,
+            "recall": 1.0,
+            "tn": 2649,
+            "tp": 668
+          },
+          "2": {
+            "accuracy": 0.9601823708206687,
+            "f1": 0.9305776364599895,
+            "fn": 0,
+            "fp": 131,
+            "nodes": 3290,
+            "positives": 878,
+            "precision": 0.8701684836471755,
+            "recall": 1.0,
+            "tn": 2281,
+            "tp": 878
+          },
+          "3": {
+            "accuracy": 0.9746177370030581,
+            "f1": 0.955062263129399,
+            "fn": 0,
+            "fp": 83,
+            "nodes": 3270,
+            "positives": 882,
+            "precision": 0.9139896373056995,
+            "recall": 1.0,
+            "tn": 2305,
+            "tp": 882
+          }
+        },
+        "layout_type": {
+          "dense_adjacent_grid_cells": {
+            "accuracy": 0.9670682730923694,
+            "f1": 0.9363354037267081,
+            "fn": 0,
+            "fp": 164,
+            "nodes": 4980,
+            "positives": 1206,
+            "precision": 0.8802919708029197,
+            "recall": 1.0,
+            "tn": 3610,
+            "tp": 1206
+          },
+          "separated_continuous_squares": {
+            "accuracy": 0.975251509054326,
+            "f1": 0.9520841449162447,
+            "fn": 0,
+            "fp": 123,
+            "nodes": 4970,
+            "positives": 1222,
+            "precision": 0.9085501858736059,
+            "recall": 1.0,
+            "tn": 3625,
+            "tp": 1222
+          }
+        },
+        "variant": {
+          "crossing": {
+            "accuracy": 0.9869346733668342,
+            "f1": 0.9862142099681867,
+            "fn": 0,
+            "fp": 13,
+            "nodes": 995,
+            "positives": 465,
+            "precision": 0.9728033472803347,
+            "recall": 1.0,
+            "tn": 517,
+            "tp": 465
+          },
+          "dense_wall_context": {
+            "accuracy": 0.8854271356783919,
+            "f1": 0.5,
+            "fn": 0,
+            "fp": 114,
+            "nodes": 995,
+            "positives": 57,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "tn": 824,
+            "tp": 57
+          },
+          "mixed_safe_neighborhood": {
+            "accuracy": 1.0,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "mixed_wait": {
+            "accuracy": 0.9899497487437185,
+            "f1": 0.9894291754756871,
+            "fn": 0,
+            "fp": 10,
+            "nodes": 995,
+            "positives": 468,
+            "precision": 0.9790794979079498,
+            "recall": 1.0,
+            "tn": 517,
+            "tp": 468
+          },
+          "obstacle_probe": {
+            "accuracy": 0.9728643216080402,
+            "f1": 0.8870292887029287,
+            "fn": 0,
+            "fp": 27,
+            "nodes": 995,
+            "positives": 106,
+            "precision": 0.7969924812030075,
+            "recall": 1.0,
+            "tn": 862,
+            "tp": 106
+          },
+          "parallel_convoy": {
+            "accuracy": 1.0,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "route_nominal": {
+            "accuracy": 0.9527638190954774,
+            "f1": 0.8705234159779615,
+            "fn": 0,
+            "fp": 47,
+            "nodes": 995,
+            "positives": 158,
+            "precision": 0.7707317073170732,
+            "recall": 1.0,
+            "tn": 790,
+            "tp": 158
+          },
+          "route_speed_repair": {
+            "accuracy": 0.9829145728643216,
+            "f1": 0.8571428571428571,
+            "fn": 0,
+            "fp": 17,
+            "nodes": 995,
+            "positives": 51,
+            "precision": 0.75,
+            "recall": 1.0,
+            "tn": 927,
+            "tp": 51
+          },
+          "route_turn_repair": {
+            "accuracy": 0.9407035175879397,
+            "f1": 0.8126984126984126,
+            "fn": 0,
+            "fp": 59,
+            "nodes": 995,
+            "positives": 128,
+            "precision": 0.6844919786096256,
+            "recall": 1.0,
+            "tn": 808,
+            "tp": 128
+          },
+          "shared_goal_merge": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 995,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 0,
+            "tp": 995
+          }
+        },
+        "world_size": {
+          "25": {
+            "accuracy": 0.975251509054326,
+            "f1": 0.9520841449162447,
+            "fn": 0,
+            "fp": 123,
+            "nodes": 4970,
+            "positives": 1222,
+            "precision": 0.9085501858736059,
+            "recall": 1.0,
+            "tn": 3625,
+            "tp": 1222
+          },
+          "50": {
+            "accuracy": 0.9670682730923694,
+            "f1": 0.9363354037267081,
+            "fn": 0,
+            "fp": 164,
+            "nodes": 4980,
+            "positives": 1206,
+            "precision": 0.8802919708029197,
+            "recall": 1.0,
+            "tn": 3610,
+            "tp": 1206
+          }
+        }
+      },
+      "overall": {
+        "accuracy": 0.9711557788944724,
+        "confidence_interval": {
+          "confidence_level": 0.95,
+          "intervals": {
+            "f1": {
+              "lower": 0.9295613031804422,
+              "upper": 0.9571097387231308,
+              "valid_replicates": 5000
+            },
+            "precision": {
+              "lower": 0.8683928429934819,
+              "upper": 0.9177473165894571,
+              "valid_replicates": 5000
+            },
+            "recall": {
+              "lower": 1.0,
+              "upper": 1.0,
+              "valid_replicates": 5000
+            }
+          },
+          "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+          "replicates": 5000,
+          "seed": 900624807,
+          "stratify_key": "world_size",
+          "world_groups": 100,
+          "world_groups_by_stratum": {
+            "25": 50,
+            "50": 50
+          },
+          "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+        },
+        "f1": 0.9441959945557068,
+        "fn": 0,
+        "fp": 287,
+        "nodes": 9950,
+        "positives": 2428,
+        "precision": 0.8942909760589318,
+        "recall": 1.0,
+        "tn": 7235,
+        "tp": 2428
+      }
+    },
+    "all_view_diagnostic": {
+      "breakdowns": {
+        "agent_count": {
+          "10": {
+            "accuracy": 0.9857142857142858,
+            "f1": 0.976303317535545,
+            "fn": 0,
+            "fp": 20,
+            "nodes": 1400,
+            "positives": 412,
+            "precision": 0.9537037037037037,
+            "recall": 1.0,
+            "tn": 968,
+            "tp": 412
+          },
+          "11": {
+            "accuracy": 0.9577922077922078,
+            "f1": 0.9263873159682899,
+            "fn": 0,
+            "fp": 65,
+            "nodes": 1540,
+            "positives": 409,
+            "precision": 0.8628691983122363,
+            "recall": 1.0,
+            "tn": 1066,
+            "tp": 409
+          },
+          "12": {
+            "accuracy": 0.975,
+            "f1": 0.9524886877828054,
+            "fn": 0,
+            "fp": 42,
+            "nodes": 1680,
+            "positives": 421,
+            "precision": 0.9092872570194385,
+            "recall": 1.0,
+            "tn": 1217,
+            "tp": 421
+          },
+          "13": {
+            "accuracy": 0.9708791208791209,
+            "f1": 0.9486931268151017,
+            "fn": 0,
+            "fp": 53,
+            "nodes": 1820,
+            "positives": 490,
+            "precision": 0.9023941068139963,
+            "recall": 1.0,
+            "tn": 1277,
+            "tp": 490
+          },
+          "7": {
+            "accuracy": 0.9752380952380952,
+            "f1": 0.9610778443113772,
+            "fn": 0,
+            "fp": 26,
+            "nodes": 1050,
+            "positives": 321,
+            "precision": 0.9250720461095101,
+            "recall": 1.0,
+            "tn": 703,
+            "tp": 321
+          },
+          "8": {
+            "accuracy": 0.97,
+            "f1": 0.9544303797468354,
+            "fn": 0,
+            "fp": 36,
+            "nodes": 1200,
+            "positives": 377,
+            "precision": 0.9128329297820823,
+            "recall": 1.0,
+            "tn": 787,
+            "tp": 377
+          },
+          "9": {
+            "accuracy": 0.969047619047619,
+            "f1": 0.9491525423728813,
+            "fn": 0,
+            "fp": 39,
+            "nodes": 1260,
+            "positives": 364,
+            "precision": 0.9032258064516129,
+            "recall": 1.0,
+            "tn": 857,
+            "tp": 364
+          }
+        },
+        "goal_count": {
+          "1": {
+            "accuracy": 0.9766961651917404,
+            "f1": 0.9525525525525526,
+            "fn": 0,
+            "fp": 79,
+            "nodes": 3390,
+            "positives": 793,
+            "precision": 0.9094036697247706,
+            "recall": 1.0,
+            "tn": 2518,
+            "tp": 793
+          },
+          "2": {
+            "accuracy": 0.960790273556231,
+            "f1": 0.9394081728511038,
+            "fn": 0,
+            "fp": 129,
+            "nodes": 3290,
+            "positives": 1000,
+            "precision": 0.8857395925597874,
+            "recall": 1.0,
+            "tn": 2161,
+            "tp": 1000
+          },
+          "3": {
+            "accuracy": 0.9776758409785933,
+            "f1": 0.9648192771084337,
+            "fn": 0,
+            "fp": 73,
+            "nodes": 3270,
+            "positives": 1001,
+            "precision": 0.9320297951582868,
+            "recall": 1.0,
+            "tn": 2196,
+            "tp": 1001
+          }
+        },
+        "layout_type": {
+          "dense_adjacent_grid_cells": {
+            "accuracy": 0.9706827309236947,
+            "f1": 0.9526895657809462,
+            "fn": 0,
+            "fp": 146,
+            "nodes": 4980,
+            "positives": 1470,
+            "precision": 0.9096534653465347,
+            "recall": 1.0,
+            "tn": 3364,
+            "tp": 1470
+          },
+          "separated_continuous_squares": {
+            "accuracy": 0.9728370221327968,
+            "f1": 0.9514911965504851,
+            "fn": 0,
+            "fp": 135,
+            "nodes": 4970,
+            "positives": 1324,
+            "precision": 0.9074708704592186,
+            "recall": 1.0,
+            "tn": 3511,
+            "tp": 1324
+          }
+        },
+        "variant": {
+          "crossing": {
+            "accuracy": 0.9849246231155779,
+            "f1": 0.9841269841269841,
+            "fn": 0,
+            "fp": 15,
+            "nodes": 995,
+            "positives": 465,
+            "precision": 0.96875,
+            "recall": 1.0,
+            "tn": 515,
+            "tp": 465
+          },
+          "dense_wall_context": {
+            "accuracy": 0.9055276381909547,
+            "f1": 0.8719346049046321,
+            "fn": 0,
+            "fp": 94,
+            "nodes": 995,
+            "positives": 320,
+            "precision": 0.7729468599033816,
+            "recall": 1.0,
+            "tn": 581,
+            "tp": 320
+          },
+          "mixed_safe_neighborhood": {
+            "accuracy": 1.0,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "mixed_wait": {
+            "accuracy": 0.9889447236180905,
+            "f1": 0.9883843717001056,
+            "fn": 0,
+            "fp": 11,
+            "nodes": 995,
+            "positives": 468,
+            "precision": 0.9770354906054279,
+            "recall": 1.0,
+            "tn": 516,
+            "tp": 468
+          },
+          "obstacle_probe": {
+            "accuracy": 0.9698492462311558,
+            "f1": 0.9321266968325792,
+            "fn": 0,
+            "fp": 30,
+            "nodes": 995,
+            "positives": 206,
+            "precision": 0.8728813559322034,
+            "recall": 1.0,
+            "tn": 759,
+            "tp": 206
+          },
+          "parallel_convoy": {
+            "accuracy": 1.0,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "route_nominal": {
+            "accuracy": 0.949748743718593,
+            "f1": 0.8633879781420765,
+            "fn": 0,
+            "fp": 50,
+            "nodes": 995,
+            "positives": 158,
+            "precision": 0.7596153846153846,
+            "recall": 1.0,
+            "tn": 787,
+            "tp": 158
+          },
+          "route_speed_repair": {
+            "accuracy": 0.9809045226130654,
+            "f1": 0.8429752066115702,
+            "fn": 0,
+            "fp": 19,
+            "nodes": 995,
+            "positives": 51,
+            "precision": 0.7285714285714285,
+            "recall": 1.0,
+            "tn": 925,
+            "tp": 51
+          },
+          "route_turn_repair": {
+            "accuracy": 0.9376884422110553,
+            "f1": 0.8086419753086419,
+            "fn": 0,
+            "fp": 62,
+            "nodes": 995,
+            "positives": 131,
+            "precision": 0.6787564766839378,
+            "recall": 1.0,
+            "tn": 802,
+            "tp": 131
+          },
+          "shared_goal_merge": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 995,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 0,
+            "tp": 995
+          }
+        },
+        "world_size": {
+          "25": {
+            "accuracy": 0.9728370221327968,
+            "f1": 0.9514911965504851,
+            "fn": 0,
+            "fp": 135,
+            "nodes": 4970,
+            "positives": 1324,
+            "precision": 0.9074708704592186,
+            "recall": 1.0,
+            "tn": 3511,
+            "tp": 1324
+          },
+          "50": {
+            "accuracy": 0.9706827309236947,
+            "f1": 0.9526895657809462,
+            "fn": 0,
+            "fp": 146,
+            "nodes": 4980,
+            "positives": 1470,
+            "precision": 0.9096534653465347,
+            "recall": 1.0,
+            "tn": 3364,
+            "tp": 1470
+          }
+        }
+      },
+      "overall": {
+        "accuracy": 0.9717587939698492,
+        "confidence_interval": {
+          "confidence_level": 0.95,
+          "intervals": {
+            "f1": {
+              "lower": 0.9391805234213391,
+              "upper": 0.963214592865616,
+              "valid_replicates": 5000
+            },
+            "precision": {
+              "lower": 0.8853349171833836,
+              "upper": 0.9290394967409237,
+              "valid_replicates": 5000
+            },
+            "recall": {
+              "lower": 1.0,
+              "upper": 1.0,
+              "valid_replicates": 5000
+            }
+          },
+          "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+          "replicates": 5000,
+          "seed": 110979632,
+          "stratify_key": "world_size",
+          "world_groups": 100,
+          "world_groups_by_stratum": {
+            "25": 50,
+            "50": 50
+          },
+          "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+        },
+        "f1": 0.9521213153859259,
+        "fn": 0,
+        "fp": 281,
+        "nodes": 9950,
+        "positives": 2794,
+        "precision": 0.9086178861788617,
+        "recall": 1.0,
+        "tn": 6875,
+        "tp": 2794
+      }
+    },
+    "deployed_typed_or": {
+      "breakdowns": {
+        "agent_count": {
+          "10": {
+            "accuracy": 0.9885714285714285,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9686738591998657,
+                  "upper": 0.9926470588235294,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.939250757767113,
+                  "upper": 0.9854014598540146,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 2048571822,
+              "stratify_key": null,
+              "world_groups": 14,
+              "world_groups_by_stratum": {
+                "all": 14
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9809523809523809,
+            "fn": 0,
+            "fp": 16,
+            "nodes": 1400,
+            "positives": 412,
+            "precision": 0.9626168224299065,
+            "recall": 1.0,
+            "tn": 972,
+            "tp": 412
+          },
+          "11": {
+            "accuracy": 0.9577922077922078,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.8873524571770514,
+                  "upper": 0.9595989516013211,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.7975144185072415,
+                  "upper": 0.9223356259813786,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 655301669,
+              "stratify_key": null,
+              "world_groups": 14,
+              "world_groups_by_stratum": {
+                "all": 14
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9263873159682899,
+            "fn": 0,
+            "fp": 65,
+            "nodes": 1540,
+            "positives": 409,
+            "precision": 0.8628691983122363,
+            "recall": 1.0,
+            "tn": 1066,
+            "tp": 409
+          },
+          "12": {
+            "accuracy": 0.9803571428571428,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9397582951733132,
+                  "upper": 0.9807037457434733,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8873555123846527,
+                  "upper": 0.9654446264988455,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 0.9923853024373233,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1544122645,
+              "stratify_key": null,
+              "world_groups": 14,
+              "world_groups_by_stratum": {
+                "all": 14
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9621993127147767,
+            "fn": 1,
+            "fp": 32,
+            "nodes": 1680,
+            "positives": 421,
+            "precision": 0.9292035398230089,
+            "recall": 0.997624703087886,
+            "tn": 1227,
+            "tp": 420
+          },
+          "13": {
+            "accuracy": 0.9708791208791209,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9083661281554029,
+                  "upper": 0.9765173642550457,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8321161074191088,
+                  "upper": 0.9541122928616953,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1347579072,
+              "stratify_key": null,
+              "world_groups": 14,
+              "world_groups_by_stratum": {
+                "all": 14
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9486931268151017,
+            "fn": 0,
+            "fp": 53,
+            "nodes": 1820,
+            "positives": 490,
+            "precision": 0.9023941068139963,
+            "recall": 1.0,
+            "tn": 1277,
+            "tp": 490
+          },
+          "7": {
+            "accuracy": 0.9752380952380952,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9286728009981285,
+                  "upper": 0.9837146770167943,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8668432971014493,
+                  "upper": 0.9679512779552716,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 350763758,
+              "stratify_key": null,
+              "world_groups": 15,
+              "world_groups_by_stratum": {
+                "all": 15
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9610778443113772,
+            "fn": 0,
+            "fp": 26,
+            "nodes": 1050,
+            "positives": 321,
+            "precision": 0.9250720461095101,
+            "recall": 1.0,
+            "tn": 703,
+            "tp": 321
+          },
+          "8": {
+            "accuracy": 0.97,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9149973404255319,
+                  "upper": 0.9871803069053708,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8433134544140237,
+                  "upper": 0.9746851425648894,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 298423145,
+              "stratify_key": null,
+              "world_groups": 15,
+              "world_groups_by_stratum": {
+                "all": 15
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9544303797468354,
+            "fn": 0,
+            "fp": 36,
+            "nodes": 1200,
+            "positives": 377,
+            "precision": 0.9128329297820823,
+            "recall": 1.0,
+            "tn": 787,
+            "tp": 377
+          },
+          "9": {
+            "accuracy": 0.969047619047619,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9224899692272757,
+                  "upper": 0.9722231395860854,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8561312126092959,
+                  "upper": 0.9459476829014104,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 968807052,
+              "stratify_key": null,
+              "world_groups": 14,
+              "world_groups_by_stratum": {
+                "all": 14
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9491525423728813,
+            "fn": 0,
+            "fp": 39,
+            "nodes": 1260,
+            "positives": 364,
+            "precision": 0.9032258064516129,
+            "recall": 1.0,
+            "tn": 857,
+            "tp": 364
+          }
+        },
+        "goal_count": {
+          "1": {
+            "accuracy": 0.9790560471976402,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9287325153140088,
+                  "upper": 0.9786975396047011,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8677845428116944,
+                  "upper": 0.9594610682110681,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 0.9961088230835313,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 770986970,
+              "stratify_key": null,
+              "world_groups": 34,
+              "world_groups_by_stratum": {
+                "all": 34
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9570996978851962,
+            "fn": 1,
+            "fp": 70,
+            "nodes": 3390,
+            "positives": 793,
+            "precision": 0.9187935034802784,
+            "recall": 0.9987389659520807,
+            "tn": 2527,
+            "tp": 792
+          },
+          "2": {
+            "accuracy": 0.9623100303951367,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9181277754775649,
+                  "upper": 0.9620015222482435,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8486471458627147,
+                  "upper": 0.9267850994344858,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 108290470,
+              "stratify_key": null,
+              "world_groups": 33,
+              "world_groups_by_stratum": {
+                "all": 33
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9416195856873824,
+            "fn": 0,
+            "fp": 124,
+            "nodes": 3290,
+            "positives": 1000,
+            "precision": 0.8896797153024911,
+            "recall": 1.0,
+            "tn": 2166,
+            "tp": 1000
+          },
+          "3": {
+            "accuracy": 0.9776758409785933,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9502145051496369,
+                  "upper": 0.9767903856979514,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.9051511098639122,
+                  "upper": 0.9546337056993585,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 884677722,
+              "stratify_key": null,
+              "world_groups": 33,
+              "world_groups_by_stratum": {
+                "all": 33
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9648192771084337,
+            "fn": 0,
+            "fp": 73,
+            "nodes": 3270,
+            "positives": 1001,
+            "precision": 0.9320297951582868,
+            "recall": 1.0,
+            "tn": 2196,
+            "tp": 1001
+          }
+        },
+        "layout_type": {
+          "dense_adjacent_grid_cells": {
+            "accuracy": 0.9714859437751004,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9422351381511791,
+                  "upper": 0.9645778321294287,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8907793898155174,
+                  "upper": 0.9315792746792354,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1622388998,
+              "stratify_key": null,
+              "world_groups": 50,
+              "world_groups_by_stratum": {
+                "all": 50
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.953926022063595,
+            "fn": 0,
+            "fp": 142,
+            "nodes": 4980,
+            "positives": 1470,
+            "precision": 0.9119106699751861,
+            "recall": 1.0,
+            "tn": 3368,
+            "tp": 1470
+          },
+          "separated_continuous_squares": {
+            "accuracy": 0.9746478873239437,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9314355991809089,
+                  "upper": 0.9741563555025217,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8718130073958591,
+                  "upper": 0.9507962400997937,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 0.9976095140967232,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1505524384,
+              "stratify_key": null,
+              "world_groups": 50,
+              "world_groups_by_stratum": {
+                "all": 50
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9545454545454545,
+            "fn": 1,
+            "fp": 125,
+            "nodes": 4970,
+            "positives": 1324,
+            "precision": 0.9136740331491713,
+            "recall": 0.9992447129909365,
+            "tn": 3521,
+            "tp": 1323
+          }
+        },
+        "variant": {
+          "crossing": {
+            "accuracy": 0.985929648241206,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9756613756613757,
+                  "upper": 0.9933924335576317,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.9524793388429752,
+                  "upper": 0.9868716138094464,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1947116955,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9851694915254238,
+            "fn": 0,
+            "fp": 14,
+            "nodes": 995,
+            "positives": 465,
+            "precision": 0.9707724425887265,
+            "recall": 1.0,
+            "tn": 516,
+            "tp": 465
+          },
+          "dense_wall_context": {
+            "accuracy": 0.907537688442211,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.8466732031003141,
+                  "upper": 0.9027590117261014,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.7341138745284337,
+                  "upper": 0.8227536352536352,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 70475685,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.8743169398907104,
+            "fn": 0,
+            "fp": 92,
+            "nodes": 995,
+            "positives": 320,
+            "precision": 0.7766990291262136,
+            "recall": 1.0,
+            "tn": 583,
+            "tp": 320
+          },
+          "mixed_safe_neighborhood": {
+            "accuracy": 1.0,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": null,
+                  "upper": null,
+                  "valid_replicates": 0
+                },
+                "precision": {
+                  "lower": null,
+                  "upper": null,
+                  "valid_replicates": 0
+                },
+                "recall": {
+                  "lower": null,
+                  "upper": null,
+                  "valid_replicates": 0
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 719658386,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "mixed_wait": {
+            "accuracy": 0.9889447236180905,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9775401069518717,
+                  "upper": 0.9967497291440953,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.9560669456066946,
+                  "upper": 0.9935205183585313,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1454949063,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9883843717001056,
+            "fn": 0,
+            "fp": 11,
+            "nodes": 995,
+            "positives": 468,
+            "precision": 0.9770354906054279,
+            "recall": 1.0,
+            "tn": 516,
+            "tp": 468
+          },
+          "obstacle_probe": {
+            "accuracy": 0.9728643216080402,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9070294784580499,
+                  "upper": 0.9680370906398303,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8298755186721992,
+                  "upper": 0.9380541508638853,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 810804052,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9384965831435079,
+            "fn": 0,
+            "fp": 27,
+            "nodes": 995,
+            "positives": 206,
+            "precision": 0.8841201716738197,
+            "recall": 1.0,
+            "tn": 762,
+            "tp": 206
+          },
+          "parallel_convoy": {
+            "accuracy": 1.0,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": null,
+                  "upper": null,
+                  "valid_replicates": 0
+                },
+                "precision": {
+                  "lower": null,
+                  "upper": null,
+                  "valid_replicates": 0
+                },
+                "recall": {
+                  "lower": null,
+                  "upper": null,
+                  "valid_replicates": 0
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 361241397,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "route_nominal": {
+            "accuracy": 0.9527638190954774,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.8158640226628895,
+                  "upper": 0.9184814206268958,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.6889952153110048,
+                  "upper": 0.8492516345166693,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 945398784,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.8705234159779615,
+            "fn": 0,
+            "fp": 47,
+            "nodes": 995,
+            "positives": 158,
+            "precision": 0.7707317073170732,
+            "recall": 1.0,
+            "tn": 790,
+            "tp": 158
+          },
+          "route_speed_repair": {
+            "accuracy": 0.9829145728643216,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.7326732673267327,
+                  "upper": 0.9462413594470046,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.578125,
+                  "upper": 0.8979678312002766,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1816993484,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.8571428571428571,
+            "fn": 0,
+            "fp": 17,
+            "nodes": 995,
+            "positives": 51,
+            "precision": 0.75,
+            "recall": 1.0,
+            "tn": 927,
+            "tp": 51
+          },
+          "route_turn_repair": {
+            "accuracy": 0.9396984924623115,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.7458693412693871,
+                  "upper": 0.8724065029715621,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.5978212631849755,
+                  "upper": 0.7784510624768162,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 0.9741379310344828,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 166817122,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.8124999999999999,
+            "fn": 1,
+            "fp": 59,
+            "nodes": 995,
+            "positives": 131,
+            "precision": 0.6878306878306878,
+            "recall": 0.9923664122137404,
+            "tn": 805,
+            "tp": 130
+          },
+          "shared_goal_merge": {
+            "accuracy": 1.0,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1519490764,
+              "stratify_key": null,
+              "world_groups": 100,
+              "world_groups_by_stratum": {
+                "all": 100
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 995,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 0,
+            "tp": 995
+          }
+        },
+        "world_size": {
+          "25": {
+            "accuracy": 0.9746478873239437,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9312238278349837,
+                  "upper": 0.9751881431075918,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8721369756371048,
+                  "upper": 0.9521674140508222,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 0.9975844436652641,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1493504983,
+              "stratify_key": null,
+              "world_groups": 50,
+              "world_groups_by_stratum": {
+                "all": 50
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.9545454545454545,
+            "fn": 1,
+            "fp": 125,
+            "nodes": 4970,
+            "positives": 1324,
+            "precision": 0.9136740331491713,
+            "recall": 0.9992447129909365,
+            "tn": 3521,
+            "tp": 1323
+          },
+          "50": {
+            "accuracy": 0.9714859437751004,
+            "confidence_interval": {
+              "confidence_level": 0.95,
+              "intervals": {
+                "f1": {
+                  "lower": 0.9422570679888506,
+                  "upper": 0.9643551843842841,
+                  "valid_replicates": 5000
+                },
+                "precision": {
+                  "lower": 0.8908185906748124,
+                  "upper": 0.9311640147698964,
+                  "valid_replicates": 5000
+                },
+                "recall": {
+                  "lower": 1.0,
+                  "upper": 1.0,
+                  "valid_replicates": 5000
+                }
+              },
+              "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+              "replicates": 5000,
+              "seed": 1267155957,
+              "stratify_key": null,
+              "world_groups": 50,
+              "world_groups_by_stratum": {
+                "all": 50
+              },
+              "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+            },
+            "f1": 0.953926022063595,
+            "fn": 0,
+            "fp": 142,
+            "nodes": 4980,
+            "positives": 1470,
+            "precision": 0.9119106699751861,
+            "recall": 1.0,
+            "tn": 3368,
+            "tp": 1470
+          }
+        }
+      },
+      "overall": {
+        "accuracy": 0.9730653266331658,
+        "confidence_interval": {
+          "confidence_level": 0.95,
+          "intervals": {
+            "f1": {
+              "lower": 0.9421897777347572,
+              "upper": 0.9654484210396732,
+              "valid_replicates": 5000
+            },
+            "precision": {
+              "lower": 0.8907950464754991,
+              "upper": 0.9337112637943908,
+              "valid_replicates": 5000
+            },
+            "recall": {
+              "lower": 0.9988990724649396,
+              "upper": 1.0,
+              "valid_replicates": 5000
+            }
+          },
+          "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+          "replicates": 5000,
+          "seed": 1059875332,
+          "stratify_key": "world_size",
+          "world_groups": 100,
+          "world_groups_by_stratum": {
+            "25": 50,
+            "50": 50
+          },
+          "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+        },
+        "f1": 0.9542193372053297,
+        "fn": 1,
+        "fp": 267,
+        "nodes": 9950,
+        "positives": 2794,
+        "precision": 0.9127450980392157,
+        "recall": 0.9996420901932713,
+        "tn": 6889,
+        "tp": 2793
+      }
+    },
+    "obstacle_attribution": {
+      "breakdowns": {
+        "agent_count": {
+          "10": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 1400,
+            "positives": 55,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 1345,
+            "tp": 55
+          },
+          "11": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 1540,
+            "positives": 53,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 1487,
+            "tp": 53
+          },
+          "12": {
+            "accuracy": 0.9982142857142857,
+            "f1": 0.9724770642201834,
+            "fn": 1,
+            "fp": 2,
+            "nodes": 1680,
+            "positives": 54,
+            "precision": 0.9636363636363636,
+            "recall": 0.9814814814814815,
+            "tn": 1624,
+            "tp": 53
+          },
+          "13": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 1820,
+            "positives": 62,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 1758,
+            "tp": 62
+          },
+          "7": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 1050,
+            "positives": 47,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 1003,
+            "tp": 47
+          },
+          "8": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 1200,
+            "positives": 53,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 1147,
+            "tp": 53
+          },
+          "9": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 1260,
+            "positives": 46,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 1214,
+            "tp": 46
+          }
+        },
+        "goal_count": {
+          "1": {
+            "accuracy": 0.9997050147492625,
+            "f1": 0.9960474308300395,
+            "fn": 1,
+            "fp": 0,
+            "nodes": 3390,
+            "positives": 127,
+            "precision": 1.0,
+            "recall": 0.9921259842519685,
+            "tn": 3263,
+            "tp": 126
+          },
+          "2": {
+            "accuracy": 0.9993920972644377,
+            "f1": 0.9919999999999999,
+            "fn": 0,
+            "fp": 2,
+            "nodes": 3290,
+            "positives": 124,
+            "precision": 0.9841269841269841,
+            "recall": 1.0,
+            "tn": 3164,
+            "tp": 124
+          },
+          "3": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 3270,
+            "positives": 119,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 3151,
+            "tp": 119
+          }
+        },
+        "layout_type": {
+          "dense_adjacent_grid_cells": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 4980,
+            "positives": 268,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 4712,
+            "tp": 268
+          },
+          "separated_continuous_squares": {
+            "accuracy": 0.9993963782696177,
+            "f1": 0.9853658536585367,
+            "fn": 1,
+            "fp": 2,
+            "nodes": 4970,
+            "positives": 102,
+            "precision": 0.9805825242718447,
+            "recall": 0.9901960784313726,
+            "tn": 4866,
+            "tp": 101
+          }
+        },
+        "variant": {
+          "crossing": {
+            "accuracy": 0.9989949748743718,
+            "f1": null,
+            "fn": 0,
+            "fp": 1,
+            "nodes": 995,
+            "positives": 0,
+            "precision": 0.0,
+            "recall": null,
+            "tn": 994,
+            "tp": 0
+          },
+          "dense_wall_context": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 267,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 728,
+            "tp": 267
+          },
+          "mixed_safe_neighborhood": {
+            "accuracy": 1.0,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "mixed_wait": {
+            "accuracy": 0.9989949748743718,
+            "f1": null,
+            "fn": 0,
+            "fp": 1,
+            "nodes": 995,
+            "positives": 0,
+            "precision": 0.0,
+            "recall": null,
+            "tn": 994,
+            "tp": 0
+          },
+          "obstacle_probe": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 100,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 895,
+            "tp": 100
+          },
+          "parallel_convoy": {
+            "accuracy": 1.0,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "route_nominal": {
+            "accuracy": 1.0,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "route_speed_repair": {
+            "accuracy": 1.0,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          },
+          "route_turn_repair": {
+            "accuracy": 0.9989949748743718,
+            "f1": 0.8,
+            "fn": 1,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 3,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "tn": 992,
+            "tp": 2
+          },
+          "shared_goal_merge": {
+            "accuracy": 1.0,
+            "f1": null,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 995,
+            "positives": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 995,
+            "tp": 0
+          }
+        },
+        "world_size": {
+          "25": {
+            "accuracy": 0.9993963782696177,
+            "f1": 0.9853658536585367,
+            "fn": 1,
+            "fp": 2,
+            "nodes": 4970,
+            "positives": 102,
+            "precision": 0.9805825242718447,
+            "recall": 0.9901960784313726,
+            "tn": 4866,
+            "tp": 101
+          },
+          "50": {
+            "accuracy": 1.0,
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "nodes": 4980,
+            "positives": 268,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 4712,
+            "tp": 268
+          }
+        }
+      },
+      "overall": {
+        "accuracy": 0.9996984924623116,
+        "confidence_interval": {
+          "confidence_level": 0.95,
+          "intervals": {
+            "f1": {
+              "lower": 0.9893048128342246,
+              "upper": 1.0,
+              "valid_replicates": 5000
+            },
+            "precision": {
+              "lower": 0.9836512261580381,
+              "upper": 1.0,
+              "valid_replicates": 5000
+            },
+            "recall": {
+              "lower": 0.9918032786885246,
+              "upper": 1.0,
+              "valid_replicates": 5000
+            }
+          },
+          "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+          "replicates": 5000,
+          "seed": 1945817700,
+          "stratify_key": "world_size",
+          "world_groups": 100,
+          "world_groups_by_stratum": {
+            "25": 50,
+            "50": 50
+          },
+          "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+        },
+        "f1": 0.9959514170040487,
+        "fn": 1,
+        "fp": 2,
+        "nodes": 9950,
+        "positives": 370,
+        "precision": 0.9946091644204852,
+        "recall": 0.9972972972972973,
+        "tn": 9578,
+        "tp": 369
+      }
+    }
+  },
+  "thresholds": {
+    "agent": 0.012037742882966995,
+    "all": 0.012037742882966995,
+    "obstacle": 0.378108948469162
+  }
+}

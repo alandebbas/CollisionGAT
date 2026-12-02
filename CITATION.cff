@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the CollisionGAT paper."
+title: "CollisionGAT"
+type: software
+authors:
+  - family-names: Debbas
+    given-names: Alan
+  - family-names: Meriaux
+    given-names: Edwin
+  - family-names: Dudek
+    given-names: Gregory
+preferred-citation:
+  type: article
+  title: "CollisionGAT: Controller-Agnostic One-Step Collision Screening for Multi-Agent Motion"
+  authors:
+    - family-names: Debbas
+      given-names: Alan
+    - family-names: Meriaux
+      given-names: Edwin
+    - family-names: Dudek
+      given-names: Gregory
+  year: 2026
+  url: "https://arxiv.org/abs/2609.32783"

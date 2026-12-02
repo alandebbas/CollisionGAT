@@ -1,0 +1,132 @@
+{
+  "artifact_sha256": "28865736c7aa58390a805d7dd8c3b5c04d8d0dfd4d431aea6b94712834b04d12",
+  "claim_scope": "Fresh seed-disjoint generator records with zero exact serialized-scene overlap against recorded v4/v5/v6 manifests and zero exact proposal overlap against comparable v2/v3 mining manifests. Universal physical-scene independence is not claimed.",
+  "dataset_uid": "4300cb2b620251344d63958634304dd0cc4349e651e539201467c853e5e57b30",
+  "proposal_hash_audit": {
+    "comparisons": [
+      {
+        "file_sha256": "a33880e34a0c631511ea68457b9b37e31b4158de790c20feb70a575287d0235e",
+        "path": "outputs/runs/closed_loop_v5_dev_mining/mining_manifest.json",
+        "recorded_proposal_hashes": 14145,
+        "runtime_graph_contract_id": "",
+        "status": "not_comparable_graph_contract"
+      },
+      {
+        "file_sha256": "07890684343c686e2b8b21c7b38b4695f25f91a9ce880ed1bbd866a5a1a31794",
+        "new_proposal_hashes": 859,
+        "overlap_count": 0,
+        "overlap_sha256": [],
+        "path": "outputs/runs/closed_loop_v5_fn1_dev_mining_v2/mining_manifest.json",
+        "recorded_proposal_hashes": 14145,
+        "runtime_graph_contract_id": "continuous_swept_raw7_agent_centroid_pq_per_receiver_obstacle_edges_v2",
+        "status": "pass"
+      },
+      {
+        "file_sha256": "025e774787614c680f263a5237e417fd4b5c6f20caf7cde62f4325180225482d",
+        "new_proposal_hashes": 859,
+        "overlap_count": 0,
+        "overlap_sha256": [],
+        "path": "outputs/runs/closed_loop_v5_pairselect_e1_dev_mining_v3/mining_manifest.json",
+        "recorded_proposal_hashes": 17254,
+        "runtime_graph_contract_id": "continuous_swept_raw7_agent_centroid_pq_per_receiver_obstacle_edges_v2",
+        "status": "pass"
+      },
+      {
+        "file_sha256": "45503d10275df5273d343d67043162bf95351d5d125d49a61a262f374df401ee",
+        "new_proposal_hashes": 859,
+        "overlap_count": 0,
+        "overlap_sha256": [],
+        "path": "outputs/runs/closed_loop_v6_localedges_dev_mining_v1/mining_manifest.json",
+        "recorded_proposal_hashes": 11413,
+        "runtime_graph_contract_id": "continuous_swept_raw7_agent_centroid_pq_per_receiver_one_step_reachable_sender_edges_v3",
+        "status": "pass"
+      }
+    ],
+    "scope": "Exact feature-and-edge proposal hashes are compared only after reconstructing the recorded v2 or v3 graph contract and its source-major edge ordering. This cannot prove semantic non-overlap across other graph contracts, node orderings, or floating-point serializations; the independent data seed and scene-hash audit cover the generated-world identity.",
+    "status": "pass",
+    "total_overlap_count": 0
+  },
+  "protocol_sha256": "d0ebe3baaca0cbd13a161671ef67098b0d2407f11aecce9ad1e57637ba321331",
+  "scene_hash_audit": {
+    "new_scene_hashes": 1000,
+    "overlap_count": 0,
+    "overlap_sha256": [],
+    "recorded_scene_hashes": 1800,
+    "scope": "Exact serialized scene-record hashes from recorded v4/v5/v6 deployment-generator manifests. These hashes include generator metadata and do not establish universal physical-geometry non-overlap with older or external data.",
+    "source_manifests": [
+      {
+        "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v5",
+        "file_sha256": "85aa36830112bdcbc98de61f44f407df95765a6ebf90b8e626697569fcbfe167",
+        "generator_version": "deployment_dense_cells_hard_negatives_v5",
+        "path": "outputs/runs/closed_loop_v5_fn1_candidate_classnorm_replay_v2/source_dataset_manifest.json",
+        "recorded_scene_hashes": 1000
+      },
+      {
+        "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v5",
+        "file_sha256": "85aa36830112bdcbc98de61f44f407df95765a6ebf90b8e626697569fcbfe167",
+        "generator_version": "deployment_dense_cells_hard_negatives_v5",
+        "path": "outputs/runs/closed_loop_v5_fn1_candidate_lr1e6_v1/source_dataset_manifest.json",
+        "recorded_scene_hashes": 1000
+      },
+      {
+        "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v5",
+        "file_sha256": "85aa36830112bdcbc98de61f44f407df95765a6ebf90b8e626697569fcbfe167",
+        "generator_version": "deployment_dense_cells_hard_negatives_v5",
+        "path": "outputs/runs/closed_loop_v5_fn1_candidate_v1/source_dataset_manifest.json",
+        "recorded_scene_hashes": 1000
+      },
+      {
+        "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v5",
+        "file_sha256": "85aa36830112bdcbc98de61f44f407df95765a6ebf90b8e626697569fcbfe167",
+        "generator_version": "deployment_dense_cells_hard_negatives_v5",
+        "path": "outputs/runs/closed_loop_v5_fn1_pairselect_v3_e2/source_dataset_manifest.json",
+        "recorded_scene_hashes": 1000
+      },
+      {
+        "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v6",
+        "file_sha256": "33468ed179c8c220cf54a16a890b605e2681da38070f96b83907e7bf460da172",
+        "generator_version": "deployment_dense_cells_hard_negatives_v5",
+        "path": "outputs/runs/closed_loop_v6_localedges_posstrat_neg2_pairselect_e4_v1/source_dataset_manifest.json",
+        "recorded_scene_hashes": 1000
+      },
+      {
+        "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v6",
+        "file_sha256": "33468ed179c8c220cf54a16a890b605e2681da38070f96b83907e7bf460da172",
+        "generator_version": "deployment_dense_cells_hard_negatives_v5",
+        "path": "outputs/runs/closed_loop_v6_localedges_posstrat_pairselect_e2_v2/source_dataset_manifest.json",
+        "recorded_scene_hashes": 1000
+      },
+      {
+        "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v5",
+        "file_sha256": "85aa36830112bdcbc98de61f44f407df95765a6ebf90b8e626697569fcbfe167",
+        "generator_version": "deployment_dense_cells_hard_negatives_v5",
+        "path": "outputs/runs/deployment_swept_hardnegative_candidate100_v3/dataset_manifest.json",
+        "recorded_scene_hashes": 1000
+      },
+      {
+        "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v6",
+        "file_sha256": "33468ed179c8c220cf54a16a890b605e2681da38070f96b83907e7bf460da172",
+        "generator_version": "deployment_dense_cells_hard_negatives_v5",
+        "path": "outputs/runs/deployment_swept_localedges_candidate100_v6_e2/dataset_manifest.json",
+        "recorded_scene_hashes": 1000
+      },
+      {
+        "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v4",
+        "file_sha256": "63494d1515bad9a0d0b7b6ce99677e25b2d93cea8c7463ccf99a94429bbe681c",
+        "generator_version": "deployment_25_50_dense_cells_shared_routes_v4",
+        "path": "outputs/runs/deployment_swept_per_receiver_dense_candidate100_v2/dataset_manifest.json",
+        "recorded_scene_hashes": 800
+      }
+    ],
+    "status": "pass"
+  },
+  "schema_version": "frozen_continuous_swept_standalone_test_v1",
+  "seed_namespace": {
+    "is_distinct_from_recorded_generator_seeds": true,
+    "new_data_seed": 20260808,
+    "recorded_data_seeds": [
+      20260731,
+      20260804
+    ]
+  }
+}

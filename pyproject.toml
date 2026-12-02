@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=65.5", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "collisiongat-research"
+version = "1.0.0"
+description = "One-step collision screening for continuous and grid multi-agent motion"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    {name = "Alan Debbas"},
+    {name = "Edwin Meriaux"},
+    {name = "Gregory Dudek"},
+]
+dependencies = [
+    "torch>=2.7,<3",
+    "torch-geometric>=2.8,<3",
+    "numpy>=1.26,<3",
+    "networkx>=3.4,<4",
+    "matplotlib>=3.8,<4",
+    "Pillow>=10,<13",
+]
+
+[tool.setuptools.packages.find]
+include = [
+    "dadence_collision_gat*",
+    "dadence_discrete*",
+    "continuous_swept_gat*",
+    "discrete_dstar_gat_raw5*",
+    "discrete_dstar_gat_raw5_largeworld_fix*",
+]

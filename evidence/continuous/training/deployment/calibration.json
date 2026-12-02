@@ -1,0 +1,55 @@
+{
+  "policy": "calibration_split_only_zero_false_negative_threshold",
+  "thresholds": {
+    "agent": 0.01356513425707817,
+    "all": 0.01356513425707817,
+    "obstacle": 0.701195478439331
+  },
+  "views": {
+    "agent": {
+      "f1": 0.6765676567656765,
+      "f2": 0.8394758394758394,
+      "fn": 0,
+      "fp": 196,
+      "loss": 0.12956669926643372,
+      "nodes": 880,
+      "policy": "highest_empirical_threshold_with_zero_false_negatives",
+      "positives": 205,
+      "precision": 0.5112219451371571,
+      "recall": 1.0,
+      "threshold": 0.01356513425707817,
+      "tn": 479,
+      "tp": 205
+    },
+    "all": {
+      "f1": 0.6752136752136751,
+      "f2": 0.8386411889596603,
+      "fn": 0,
+      "fp": 228,
+      "loss": 0.14631091058254242,
+      "nodes": 880,
+      "policy": "highest_empirical_threshold_with_zero_false_negatives",
+      "positives": 237,
+      "precision": 0.5096774193548387,
+      "recall": 1.0,
+      "threshold": 0.01356513425707817,
+      "tn": 415,
+      "tp": 237
+    },
+    "obstacle": {
+      "f1": 0.8767123287671234,
+      "f2": 0.9467455621301775,
+      "fn": 0,
+      "fp": 9,
+      "loss": 0.031392864882946014,
+      "nodes": 880,
+      "policy": "highest_empirical_threshold_with_zero_false_negatives",
+      "positives": 32,
+      "precision": 0.7804878048780488,
+      "recall": 1.0,
+      "threshold": 0.701195478439331,
+      "tn": 839,
+      "tp": 32
+    }
+  }
+}

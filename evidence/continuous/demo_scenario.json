@@ -1,0 +1,329 @@
+{
+  "agent_base_speeds": [
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75
+  ],
+  "agent_count": 7,
+  "agent_radii": [
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22
+  ],
+  "arrival_semantics": "absorbing_remove_from_active_collision_graph",
+  "assigned_goal_cells": [
+    [
+      16,
+      13
+    ],
+    [
+      16,
+      13
+    ],
+    [
+      16,
+      13
+    ],
+    [
+      16,
+      13
+    ],
+    [
+      16,
+      13
+    ],
+    [
+      16,
+      13
+    ],
+    [
+      16,
+      13
+    ]
+  ],
+  "assigned_goal_indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "assigned_goals": [
+    [
+      16.5,
+      13.5
+    ],
+    [
+      16.5,
+      13.5
+    ],
+    [
+      16.5,
+      13.5
+    ],
+    [
+      16.5,
+      13.5
+    ],
+    [
+      16.5,
+      13.5
+    ],
+    [
+      16.5,
+      13.5
+    ],
+    [
+      16.5,
+      13.5
+    ]
+  ],
+  "coordinate_convention": "xy_equals_png_column_row",
+  "episode_id": "synthetic_00_d6d3e43d8b",
+  "episode_index": 0,
+  "generator_version": "central_square_obstacles_side_starts_waypoints_v2",
+  "goal_cells": [
+    [
+      16,
+      13
+    ]
+  ],
+  "goal_count": 1,
+  "goal_tolerance": 0.7,
+  "goals": [
+    [
+      16.5,
+      13.5
+    ]
+  ],
+  "max_repair_attempts": 5,
+  "max_timesteps": 117,
+  "maximum_step": 1.2,
+  "obstacle_count": 4,
+  "obstacle_sender_scope": "one_step_reachable_closed_ball",
+  "obstacles": [
+    {
+      "center": [
+        7.2,
+        7.2
+      ],
+      "half_size": 0.75
+    },
+    {
+      "center": [
+        7.65,
+        12.5
+      ],
+      "half_size": 0.85
+    },
+    {
+      "center": [
+        7.8,
+        17.2
+      ],
+      "half_size": 0.65
+    },
+    {
+      "center": [
+        17.8,
+        17.2
+      ],
+      "half_size": 0.95
+    }
+  ],
+  "planned_waypoints": {
+    "0": [
+      [
+        2.5,
+        16.5
+      ],
+      [
+        16.5,
+        13.5
+      ]
+    ],
+    "1": [
+      [
+        21.5,
+        15.5
+      ],
+      [
+        16.5,
+        13.5
+      ]
+    ],
+    "2": [
+      [
+        9.5,
+        1.5
+      ],
+      [
+        16.5,
+        13.5
+      ]
+    ],
+    "3": [
+      [
+        14.5,
+        22.5
+      ],
+      [
+        16.5,
+        13.5
+      ]
+    ],
+    "4": [
+      [
+        2.5,
+        10.5
+      ],
+      [
+        9.0,
+        11.5
+      ],
+      [
+        16.5,
+        13.5
+      ]
+    ],
+    "5": [
+      [
+        23.5,
+        10.5
+      ],
+      [
+        16.5,
+        13.5
+      ]
+    ],
+    "6": [
+      [
+        10.5,
+        2.5
+      ],
+      [
+        16.5,
+        13.5
+      ]
+    ]
+  },
+  "proposal_mode": "map_waypoints",
+  "protocol_version": "continuous_guard_50_synthetic_50_div1_waypoints_v4",
+  "route_validation": {
+    "agent_smoothed_lengths": [
+      14.317821063,
+      5.385164807,
+      13.892443989,
+      9.219544457,
+      14.338560567,
+      7.615773106,
+      12.529964086
+    ],
+    "agent_waypoint_counts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      2,
+      2
+    ],
+    "all_assigned_routes_validated": true,
+    "disc_radius": 0.22,
+    "grid_resolution": 0.5,
+    "maximum_smoothed_length": 14.338560567,
+    "planner_version": "continuous_square_astar_smooth_v1",
+    "route_time_buffer": 40,
+    "route_time_factor": 4.0,
+    "safety_margin": 1e-06,
+    "time_budget_formula": "ceil(route_time_factor * maximum_smoothed_length / agent_base_speed) + route_time_buffer"
+  },
+  "runtime_seed": 747019726,
+  "scenario_schema_version": "continuous_collision_gat_scenario_v1",
+  "scenario_sha256": "0504d4a0a7098deb3e85892dd602b5a9e90dcd1f44543c5dc6f75c5733f75860",
+  "seed": 747019726,
+  "source_sha256": "d6d3e43d8baaf27b522485fa2d84a0d343b686e1c622f84956284e68c9c0d837",
+  "source_type": "deterministic_generator",
+  "stall_limit": 32,
+  "start_cells": [
+    [
+      2,
+      16
+    ],
+    [
+      21,
+      15
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      23,
+      10
+    ],
+    [
+      10,
+      2
+    ]
+  ],
+  "start_sides": [
+    "left",
+    "right",
+    "top",
+    "bottom",
+    "left",
+    "right",
+    "top"
+  ],
+  "starts": [
+    [
+      2.5,
+      16.5
+    ],
+    [
+      21.5,
+      15.5
+    ],
+    [
+      9.5,
+      1.5
+    ],
+    [
+      14.5,
+      22.5
+    ],
+    [
+      2.5,
+      10.5
+    ],
+    [
+      23.5,
+      10.5
+    ],
+    [
+      10.5,
+      2.5
+    ]
+  ],
+  "suite": "synthetic_squares",
+  "world_size": 25
+}

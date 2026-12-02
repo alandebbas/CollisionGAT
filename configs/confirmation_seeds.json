@@ -1,0 +1,22 @@
+{
+  "description": "Predeclared one-shot confirmation seeds. Never use for training, on-policy collection, threshold selection, or final evaluation.",
+  "role": "one_shot_confirmation_only",
+  "seeds": [
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+  ]
+}

@@ -1,0 +1,4769 @@
+{
+  "config": {
+    "data_seed": 20260804,
+    "fractions": {
+      "calibration": 0.1,
+      "test": 0.1,
+      "train": 0.7,
+      "validation": 0.1
+    },
+    "proposals_per_group": 10,
+    "split_seed": 73051,
+    "world_groups": 100
+  },
+  "dataset_contract_id": "continuous_deployment_matched_swept_raw7_groups_v5",
+  "evaluation_benchmark_scenarios_used": false,
+  "exact_label_contract": "synchronous_swept_disc_disc_and_disc_square",
+  "generator_version": "deployment_dense_cells_hard_negatives_v5",
+  "graph_contract_id": "continuous_swept_raw7_agent_centroid_pq_per_receiver_obstacle_edges_v2",
+  "groups": [
+    {
+      "agent_count": 7,
+      "goal_count": 1,
+      "group_id": "deployment-world-000000",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "5f9227bf33439949b5c574daa4ae1a2d390869d18743da088f52593b8d69edf6",
+        "11019c4749eb3d6f9213358c4b0563be611d1192a4f7373d278bfa2151b04ed8",
+        "6213767e83733ac030143d43b76ecffa131010adcb83e6a75442eb466e876e39",
+        "bec9d30e74845eca6e3f19ddf4129f96a44dd0bf73918dfb3854e4513ef4c5dd",
+        "bcfd902d0147572c743ca3f50e91e9988f286ca8c291f9551e8c2328f134f357",
+        "453cf4de79127919daa2c4ef5d53da1c3e96fee8b2fd5927e1fb4911ca858758",
+        "38f1c7a1d6f1f57712f4c77a33a6cf8d2b801fa326b8e03fd0f3d35171f59281",
+        "3ba39f2f0e784f6fb94526d00b0ba1c35e186363b6258fdf363324584591dbc9",
+        "41d9641d2b9f5476b4480abd3451e0f5d9924d701b606aa5fc34f1a14e397495",
+        "edb3e528de9742d37b70e6e861347ec9edb2c79716595da8c0692e08aa8b0d9d"
+      ],
+      "seed": 843948747,
+      "split": "test",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 2,
+      "group_id": "deployment-world-000001",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 78,
+      "scene_sha256": [
+        "3bf4339e9469078025e3c3018e95ebf41fd2c11f5d835945b558203bcc248bfe",
+        "bda6aca1a08c76a4a3ca5d1184cd93d56d972373957a8179d8d66719405a005f",
+        "0a9312961dc442abe7aebead36e01caf5ef050e3f68d8c822f70bc44e7fe40fe",
+        "2e7263cddee3015e3ae34cb592d5ee6eba35b34d2f0195f4be58e8c98c7e3ce4",
+        "c71b0a02af25a831f47a0e44966f120b15f504598558d7b1cd73bbb38dc19dc0",
+        "ee6dcb85b2bf2332784a3ef3ae33f341a6ab33da842bed9e543823d77c521739",
+        "8b9fc0ef4721ef7e086571b43a797a79df9684625e559c7e995b3312e570e40c",
+        "dd800cd7474005f14e80f21ac61ca96b5699f41a65e6e6ad2525fa505a867393",
+        "ebe2f13ffb2db4df1b635cae593e97f3e187abc8e939fe5904425dab43d9e4d6",
+        "d629ffe76fe6005dc95d669a0eea31d6730f42e000e8a19590524082d3ead3fe"
+      ],
+      "seed": 1991085244,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 78,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 3,
+      "group_id": "deployment-world-000002",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 7,
+      "scene_sha256": [
+        "59795c17cf0c5f7ff392b3b790dec946051c109291715eb6384f5ceaa5e2e315",
+        "efb3a4613d3e3066148e9f4b81f1aecbab7474e67fcb182f40be99354dbc35ab",
+        "f23420e98a8d2b7f8bc5f58d55249dfe00df12380eb3322d984d0c9b11abb10e",
+        "a16b58aae70966691c5b7998cfccedba8ccfbc77dced6c008a7e66106806dbe5",
+        "acb652dba0581a8b971705ecbcdd41132313c457da7d339d59195c85bf8c1fa4",
+        "3c70b6f94f9e60bea4fa9edce680f74d1818d7305e902d3e86688208b1a4669a",
+        "c489265401d8a2ac4d0872c5f30986a6ed6bc9ec90574ec01339851509ebc872",
+        "f896e57c15f6dc93836f899ceb2538f3aae5b519714d301300de18f7dbdfef12",
+        "36ab8cad6030c2f90fb82f99e4398027b4469528733da8a7211f5c2198a35856",
+        "18ebc11bd484d33d42ccf1437980bbbe40d08dd524896ce05998b1483eff87e5"
+      ],
+      "seed": 1523844709,
+      "split": "validation",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 1,
+      "group_id": "deployment-world-000003",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 95,
+      "scene_sha256": [
+        "8e8665999351e7d7ac157699f6035e8b06f5bd3c2bd7694651bd121bd6f56619",
+        "0ced2daa5f895b9f52e6a86541c78410001a0da1f1cb0dc73567d53fb5453d77",
+        "a9e8688e60b2b310891b20cca18d8e4b778a674240aaffe7e9f69ffbc1bd3209",
+        "050168e22670a9b0883b9c28bfe182b5e653526663932837165cb25c58221339",
+        "9d584f2c9c3690041bee10e4c7e05ae896bb257e922c27c673c9d4dd686bbcf7",
+        "dd8941987f1287e2660f99be1037643c49b3cdb22bef26a4886e034aa59ac2be",
+        "296e7528fd3ae843526dedb237f623dec73b7d3f608cf34fdd279244ca28eda0",
+        "9d89185852139571c7acfec9c6d716ea435f7101614dfa6694cdc031d9bf382e",
+        "2acefdc8d78e43b9e9d2b13e8f58dae981dba6b498958f32e2a2b4cb32346da8",
+        "e46368099460ffd8504ec6449903786603314f2d55b085d8e07ba42811e376e1"
+      ],
+      "seed": 354704173,
+      "split": "train",
+      "unit_cell_obstacle_count": 95,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 2,
+      "group_id": "deployment-world-000004",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "1b3808291a237785235fc693ac7fc4fc0efc6870d170fe9859d7eae43d4bb4e8",
+        "a2a9ef81c2e1084aa8272ebfab2a15bfcd61fe5cfc92b0fb70f3212832bc9847",
+        "f6258433fb66ed3b1009686999df5449ce76d0e56e45506f7a62e68c684b0571",
+        "966748ecd0a454e387d6b7236a0d3d01d35a8173e5b1018ec21da29d2576ff5b",
+        "d6b125e6bbc1ff8f72268381b6f205dc8e8121fe7a8a3e9eee7792ec7bb69aa8",
+        "52a36300cacf12c650fc6d181d275784e62c2854868b036e68468e568ee43a76",
+        "ec460b3b8bc0acc280048a0ece239c084a95d7f4166c37eebaff15638516ace5",
+        "4d523c00275bdb562372c1df486887825ff917c3490b898960e615759e986807",
+        "c8ed62eb71d13a48c66e27d82feaa63b39bcac736ccb056ae46c349ed94c0417",
+        "41057d2fca56aaed7408378c929ca3b983ec23e0a1d1ffbfe0a4543cdf756083"
+      ],
+      "seed": 1868106141,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 3,
+      "group_id": "deployment-world-000005",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 100,
+      "scene_sha256": [
+        "56373d345112b5bfd90b8d39a55f3ca9121f957490a1d17688b6d913733c519e",
+        "ba2f94764282ff610cc3401c3f07801b9fbf3c3fa6fdacc2e612e07c3be41163",
+        "89584bfb8e9e7fa72b17a1739c167a1947cbab6c8887e34bb1ddd440ae306b66",
+        "a3b72fbc62e3a6149cf4bc4cf241bc7799e1a104e6caefeeb3bc1df0c1edf6cc",
+        "c6d37f811be56b9041d6072f0dc8a4bdacb42a21c7c32e39f445ecc365cb07f1",
+        "c9f07d46b5b436268cb85ad5ea42fd3e233bad79b449d874640410e9702a9f50",
+        "8114d2bdf7bd40a81de5cef8c8120f04bf56f7052a250a0b3a5b1c2eb57cd023",
+        "6df9a2098a4db5f6e3b2fba61352e2e7d801a45e7ca8dad8c217090daf4b7c2a",
+        "e909018f3b7baedd82cd659a087b3d081b0addd069e9803e529d63b2d39d8fb1",
+        "19d3d89f8bb723df476c63dedc2105385ded3c9839919b1b322e4fb3c2fd53d2"
+      ],
+      "seed": 1809928752,
+      "split": "validation",
+      "unit_cell_obstacle_count": 100,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 1,
+      "group_id": "deployment-world-000006",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "951ada2da49277098b4cab982d8ab30d0a70fc05bb1b65e60338dbbf4ccfbe1d",
+        "f968341f8f04b07c1d455ae666a00796b2a9614c7433dc3e8189c7c6847ca7f2",
+        "0884927e11b9cc6f070c67cccce4b8fb90793bd4cae2466aa21731f819d56c77",
+        "9c42cfef9551aa8a217e6f32043aae782153a509dd3d3a6291276de7dcc770c6",
+        "58301729f67122f720b5af8612ffa609a73132baff27ee71db7873d9f96a65b2",
+        "f7e04bfeea6dfc130779b2afb161423d7bd902568e80303169923b975f7111af",
+        "cfbb4f1ac9c334205c9e04491ffbd27b1c8f284a0e793675640145b925929dc1",
+        "5d467c879046342ef0358cb91c630293414b65aeb2185b50bcb6b9af1b98111f",
+        "b8b1dc5d5272879948d7a8e1635c09c5e717ac926930ed57c2ace747aea427ea",
+        "a8a7f7bbb3d59a0014d79ce19295e0c5de6ef52a265e9a7a0b96a2bf94bfc45c"
+      ],
+      "seed": 397134035,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 2,
+      "group_id": "deployment-world-000007",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 74,
+      "scene_sha256": [
+        "0ba2ad6dcea7d1e25c97b503d15930c75412e317e3d7f47a001677d905f40a6f",
+        "7a2ebd81e2ff796a3303a8aa215202750d2f7decb76a95675e77c7bcf086bc8f",
+        "09a72807c74574ee0f36a2b6555a31b2dbc5d183b851872a38245c0464411ed9",
+        "bbcc2df9d1280999ab5747e5b965a3585bcda607179c9d8fb4524646c6554e6b",
+        "9a8d30ad81b1fe7dd1b683964fada5e7a08b4a0dbf9e67ce35f4f1dacb520d05",
+        "20d3de429886779bd92fff738fe975ee0430a15544e1cc90b7de08d6bc0dcb81",
+        "595345fe4fb033946b4ce7435ee7b7468d65a023ff740c5e03ed51fda33c2a36",
+        "8a14d74dd6056e9d6b4088528dd5864de1feeec94a801e7b87f5bdb54a162603",
+        "7f4a506dfaabb826cecb84c79aca27779b46c47640994b8d7e826155d730cd6b",
+        "c169e26171982d05dae983db620a17a462f0f05a883d445aa6dff00c32f12a85"
+      ],
+      "seed": 2095959387,
+      "split": "validation",
+      "unit_cell_obstacle_count": 74,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 3,
+      "group_id": "deployment-world-000008",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "65b39837ea178d5346358c75c4842be18e7ed97e3d9b11f1c0521723dd00d004",
+        "429464c9e8ab0adb820956332a95dc2559503a5a69a2c46c77208649f8f907db",
+        "3834c155cfa8b8155dd8815ca2d161188f1ede4389d358eb7e922d376346e075",
+        "a43aa21b96ebf5a3f7defd3249e0f446698b0cb6ddb521fdbbad6cf40ffcf28f",
+        "d18d975515bbc2b2aa4231614a78bde598c857e82ec9d35bdcd3bc146b048198",
+        "bda71ed378b4d5b8b04e968dcce643ce9920134bd19a98d7cab0532d186d072e",
+        "88864e13b714cc7a6bb2a0bca587917b1f15830174aa07f22d75a7f4290c1b39",
+        "5bd7f5a8411011b46ae10ede343d82a034131c0f4aaf675c551d1768245cbac7",
+        "7236a96069ef021bc383324bbbaa1877123e0270525deec244ffc8ed7dab7d33",
+        "141fd24034966921625289d8f1a16c656c454d1f126b9ea870a57103dfcd017b"
+      ],
+      "seed": 694628719,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 1,
+      "group_id": "deployment-world-000009",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 83,
+      "scene_sha256": [
+        "fce8c1909e8eb567cac93e5e0ab45b088d890f7df0f9accf54461b56f72ea30c",
+        "9590c324ddbc09e36f4e78e61de87c641e4e8ab116d541bb6d541f4d6f9f36e5",
+        "805c8126f0b2149c5f4bf5447934bf49eb5475c8cbcf69e175a17add5329c269",
+        "301ec66fe8aac52da1e12fbb2c0182a0aaf41ae9176aac691c712b493e98bde5",
+        "1793697766057c2d7f77f31e7a32c6c409d351635eaf83547888341e806b3b18",
+        "3f26e58573a94fd4dddd6173a33df70ba1fd200b8471d713ba6ec4fb9c547c22",
+        "776a58d0aa3514bcfe3a8920b4af811cf9ef43a084b810759575522dfb22e26a",
+        "4dd7034a8d54a2e5a425b688261962fb24e54a8318b979e3e7a93b20884f2e52",
+        "74e1a99a263dfe8cf2314b4d1cabee5037ff79e493e5bb82b9511e300575d82e",
+        "987990ae22ba49adf9708855f66392cc4eb3b1fb6ffcf7780eaa3b5f0ac05d9d"
+      ],
+      "seed": 1248434526,
+      "split": "train",
+      "unit_cell_obstacle_count": 83,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 2,
+      "group_id": "deployment-world-000010",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "98e21531d1146d21f23cdd48d0df7039b7ac8ebf1a5c8787af88107eebdcbf73",
+        "9b9d953d1ae8dc964eb91a61e7bc964f97477fc828af4716135ce26d7ea1d027",
+        "f27f3a350f386a9e9d4c9c4679e2eb1e2c42187f58722062f1e24b71658956a9",
+        "d0c39f72078b0a952d69ea2fffc50c8b19f59a935c272cc1f21c3dc509ba2cf2",
+        "b5ed1e85d4045496590c97cc3575e17e59a348df43036b192946b48bdefba78b",
+        "e72c7c2b3151d882ee3d5d9030e4790b617d59eb56a9e53b5e84bb77659c9416",
+        "cd53d8117b140fae734bc062e5e10683eed94133798ba6219c3e6ffda5de3b64",
+        "de055a33617db6f45e71c52e2de1ce0782112c72567b49c04021c8cd6d6d78e6",
+        "987ece0b01b21dbe4a762b53f89496dbd1fcf7f13c86aba259f8cbc3628fa010",
+        "79984016e8d7be911b0bc24a4b2b9f9ba212de29ff24fac029faa0f5ae47c7f2"
+      ],
+      "seed": 1992929923,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 3,
+      "group_id": "deployment-world-000011",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 93,
+      "scene_sha256": [
+        "d7bd02f52204766eb57035259dc6e02d3555e351fc11ae225703f1e377ac1c79",
+        "fde3f56e7653f0f5fa65abfa47a342c4698a740b036bb1360dbf4ab2b1052fdb",
+        "d20c54582345abfefd1d02d430da0a439c9b5c4006242d7c48ed21ad153795ad",
+        "0fbad8d9f8eccfad349d55e98f10fcfc902969a8e62764766159739dac397688",
+        "7fbef3b2cb61c32867e07c954eff9bf44b6793d06e563f0a149b6dfe67d3a60e",
+        "041af5cc786763c78e0c53f7aa7f05555ba77498c159d4b58f5788b5f977a6ca",
+        "e0d69ac9f046456e3d1878ddf3078d2c8c1108c71bf8d04c79b567fd706c0ea5",
+        "9d3904a6cfd13d49423389c784be2be3dacc138fe9021a1120256b9249d21310",
+        "ace08e88e5dcbc3eec0b69b7e815df44909635c0a249088c14399802ed345d0b",
+        "89e102a7e82dd29a8a4b2f02f0b92676bf5d940ab42e1064a35a01941e88c9d2"
+      ],
+      "seed": 1951684279,
+      "split": "train",
+      "unit_cell_obstacle_count": 93,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 1,
+      "group_id": "deployment-world-000012",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "a9247ad9cb60fc371ce407f8e48cea28dbdedf150bc984d9a4f4ca058da33e75",
+        "a5725043d80e8b377507b57185ac116bb1a04f5b2b7e7195b607900209fc6a2a",
+        "7af11e047cfe980da210085a8a1ac8a32dfc9a5cc3e957bfcaa33b6a2787f783",
+        "692ea89b4c6721c1a05d994c99cabf9f2ab77e799cabf4b2ed43dbd28b1239b0",
+        "dfae96ec354cee65fcd4f2d98be2ff51198445021934f7104c5a2243f23e12d7",
+        "b337820ab18cb340414a645d77fd92a00ed344ba59de90e486ff4b5497d7ac8c",
+        "7e376347f5876197978ae7698da94e2f3eea10187c34ee1217a7f557d0a7f39c",
+        "3e8b804ae55d4e8e48472673ca3939d99e223c108a63fe80cc80002e9ee1e890",
+        "2e67176ce64281d57b6258350426107a1f0cb2697a348401d9a8e322eea9c70c",
+        "43a2db90f014f8c0a78a4b0c2ed7a15211198d250341c460b780b3199856916b"
+      ],
+      "seed": 1022546687,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 2,
+      "group_id": "deployment-world-000013",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 104,
+      "scene_sha256": [
+        "e58abe8a0e5607eebaab1c9a0aa8611e0d95973b4d0d4b22831447905a92e932",
+        "b5f3edde584bcc915074ca4af7d3ac8ede8a0883bad2c800a44e67229ef0063a",
+        "502d2ef2300e4f31df494240c22d8454ce971b4afd246e2d725b8f7401ee5cb8",
+        "8f87c47bebf9b91c921838abb54db7d1078057bc1bb61d05a780bbddba1d773b",
+        "9cc72d9778bbc1fe9184f16dab8551055eb1bfea8f4f56c949b49143b51c2898",
+        "90c4db56da801fbdf04c128d5516703832e86b2caa869efe83d1a2f6a8e00b19",
+        "093ead8e90361fce5ce75c75afc93e2500127e7486805a92d47f2bf98db67c01",
+        "df02475ceadc112917b8d2763dc381090e3b343644675918d2f568a6394a13de",
+        "d4a6018147a589238eebd4b61112b19182c0a6dcdf8123104fbfcd1568e190c9",
+        "6d5720c5cd0e04258fd24d69c4ff2e7e4eff2118f5409a9cbd79616d9fc0acbf"
+      ],
+      "seed": 1128610685,
+      "split": "train",
+      "unit_cell_obstacle_count": 104,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 3,
+      "group_id": "deployment-world-000014",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "f496303fe67286665ab55004ebe1818ce2c9d965293ab7a9c19ba987b4b340fe",
+        "fef68b4c40dfea67c4d82e15fb3a2b24c8e5995b4730eea5702afcc23925d4c1",
+        "2b9a0400da3d1e5e921d1fa81c7eccaa048d1d97053e3669186c5d9af96ea57c",
+        "2a173da2cd840bfb7a1b33b36571c488d575cdfab501a9c2e7bab61f4702f496",
+        "2db0af1b4fb87264b94015a270a62d970cdb572369ead17b88789fff5aee0564",
+        "27b82c5e24c7e0edc6e01eb9d6063b17b5d26b98ca00a426f284b7cdb9ba0bc7",
+        "a8cebb75556f13fda7d597a39deda410eadc4b1bca0adb3fa7ab9982b7cb6b07",
+        "4776a8e6d1c2f0eb1cb8ffaa98857a13e0b61bf26dc19d16a56ddaadc72d3ca9",
+        "63b5ee98c71aced1b1b7fabf5f1ae71ff4ddb300598a7a0bcadb66deba1db112",
+        "c600b5d0f93fbc64ca021ee9dfbebca072ba94f723e863c9454ec7562eb5a385"
+      ],
+      "seed": 1233076876,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 1,
+      "group_id": "deployment-world-000015",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 83,
+      "scene_sha256": [
+        "e772cec7e6357a44dfe0002f8a7c0b38a903a6829feebf4836afd75eb3b0d2a8",
+        "74953adf7df066467ddb45b11eb5006331752373a320a7e9fe49282448b7e2bf",
+        "f0816341ae66737e6b46fcb0ed9d67a39b9407464741052f3aa7dd4dc678d425",
+        "d71d9ff1e00dedecfab9706223c71c1a6d3660a7dc9a5ce3f3d8f14d7d34a6de",
+        "e863e185e3744fc0e7591e25ae6dce378ef4b1de7093affb8e0512b5b944ec2d",
+        "603c23f82869cd7403a769996c292c5d64693edd0f435bef146b0da9f75940f8",
+        "e6bcb13ce4cb20daf2e362392ab21d6246cb4b4c1ae6400b53302ecf490f9987",
+        "8bcd9d7075ddf06037345f68213de3d895aac81f975f9ff46507330e52b227fd",
+        "7e7c177bc7cdd169351b934f3612a80e589aeaa82b0a744cc947528f8ff33b28",
+        "24159dbe9b43404292e593c1d8309ee6a17fe05b470888c05e983a4c9eed02e3"
+      ],
+      "seed": 1412352481,
+      "split": "train",
+      "unit_cell_obstacle_count": 83,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 2,
+      "group_id": "deployment-world-000016",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "1532a3aef6f368a1610c0521daaf3273b62575b28fcbef340cc84eb7835d59af",
+        "997baf1e7758aa505b97beccfd51468479bcefe3863516cbcdc2278c260b0ca5",
+        "c1c5aea5aa3083f24ee1825f2e5c83b748573a4fc45779797a0837c40f8371ab",
+        "36b9e4608cff12fc9821ca55e8eaa92785fd97781da444b8372a275345837fc1",
+        "a7718331ad3eb75cb68fa813463097696fa28936f13dd79b0fc0f71e507bc480",
+        "d2c1ac5ac64f055002d5abb504c405b9c17cacc2066a9fa8fc6c8502edea0c50",
+        "d4960ba651c33d3bda0a07e93d25c62b4c2b0cffbb9c804058220e3a2dd68f79",
+        "3c3d4056fc0b69a72d5cc12d4c743b5c4b566fadaa97af7d8694cf8ddfca2717",
+        "4cb459dfd4bd75890a6b96f2b6c56d922611db7aa41118694ef5299f4b523446",
+        "aa266fbdc75b5f54da073608ea590c45c304aed0ac0b9d8bce67da2af185229f"
+      ],
+      "seed": 111473299,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 3,
+      "group_id": "deployment-world-000017",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 98,
+      "scene_sha256": [
+        "17badaecb62b6420cfa2dd838323f901762e3b1c87dd24ae67bae4034154e194",
+        "23c295b4b01b201fe4af55c0761c69f032f6129523d476f9ec6cf451a83e4586",
+        "637120a55aed92ab733c6b02b5b17fd8ef081a092fa732f6c1c59dcb34c6fa77",
+        "7324a8d15c8b5c5f0f6568a475fedd2819017a972bd62be8eb0a61fa103b49f5",
+        "3ea0b7581a2cdc5d085278c63b6b6af557da6ad6c2460ea8103d66bf823ea448",
+        "9cb95b3e73d1e7c1553a7b0636582df70cd3f43d0a56258290b03839433922a4",
+        "54c29c75d767992dc993e355befc85830ad8157f95c2a2289287a7bf3aaf7c86",
+        "29445d9a172cdc81e2054efe9e001a6ab95cf10000a210f10feb0425bd2b0d61",
+        "03d24433945554c7184f15f19589dc23d2462b22af25fc221fcca7cf99592472",
+        "9b603ab7761a96f2660004a35a1385e755f9d2455182ec12ff5a77500793d9fb"
+      ],
+      "seed": 1577714597,
+      "split": "train",
+      "unit_cell_obstacle_count": 98,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 1,
+      "group_id": "deployment-world-000018",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "08cb299b98fe057b0291e483a3144b85927b5a41519bee13c60dfa00e2d0e750",
+        "7665f19a35dec6dda65eddd16940e9807b1195e2185e67a8dc1e80b6f1b8246f",
+        "ae957387460333ab4629b4d61450be063799efdab862b10a52786c041708e88d",
+        "dbf15d1e4eae1f5891a1685fbbf8fa39e3d37f3f68c4f3f39486c9d8cf2bfb13",
+        "cf12e8846e07af489e9ca3e4da26efa5186602e8cb3203284e044997951d20a6",
+        "257dcb2b780ec50c75d9f480b94ed1b6b418b2da31751f34bcd714dc3e4c8479",
+        "2ace5a90b7f4eb0db3cdc9fdeee54a00c686d49220a26f80c572a5f8a547ebd7",
+        "af65d39dd3856fca2bb03f733cf9880dcd54c204d297d7fbbb4d5afcf4d9b143",
+        "92b20753faeb5f3846f091b1a9bbe585e3b82f631db4e75496e9e6ae34d673d0",
+        "4ef40cb5e1c2fd19065af21c33800e6b11089283bd1257b7b39b107d88a55dd8"
+      ],
+      "seed": 1316798693,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 2,
+      "group_id": "deployment-world-000019",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 93,
+      "scene_sha256": [
+        "bd0450ce68eadc08b531d8eaed86304d8863a2fa9432700889abe5c80feef37e",
+        "731b4a665afa0970abc162c943dd30617df4fa87a5672ae438c8c941292aa873",
+        "3b15da4ce381f3b856cf38067cefc865d8cb11fee9686f5ffc982b3febd09c68",
+        "bfb914837d08364c2f0fa36e3e9abd02288f3eb621a81e0a375bde3b89aff463",
+        "70ce9d7ae81001f2506ce80948de1a07e0f003439d39578a8e85f34f3a688a52",
+        "168e95db4e3de25eb1292ac899e81a3aae227d203295edeaedef86042e3012c5",
+        "5e5e739479d6095a94056e7429be5ac15294cca1df3e6201eb85aa63cf42f7fd",
+        "350223b0af39ab12430da88729091ca6cbd75610a685162811644ac87e6f5556",
+        "b912a6b213702ee2b7be80af39d3ded8f964b2d601daeff60f5664036364a3d3",
+        "733ebfd4f63c42bce2d51ac1da5105467ee22a736ea51d5a74a55163233293b2"
+      ],
+      "seed": 613978026,
+      "split": "train",
+      "unit_cell_obstacle_count": 93,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 3,
+      "group_id": "deployment-world-000020",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "90aa82d8437190151baac5ecaa420855aae0724faae9ac28d2130de15f1227d2",
+        "1faf8b2e24366b53a68b471e379ad0f4cd03422129d7c0353f80548ab897a4b1",
+        "eb099e44f950f657124ae245ac2564cf9fb7482989992175ceaccfe7086d79c5",
+        "f826c698ab316f5081f8e99c599d4be9b5a496d44755f0073bf69172cc5fa3d0",
+        "21bc7f7dd4718578cdcf46330042e76ba9b7644d55cd2b491e4015c79525c9ee",
+        "c2e5a0f23893317f9ddc72ad3ce3224b2775c9189a7f981472741e5dd9f53616",
+        "38167d1c1987bc2bdbac578b07d7b3a3d867c7de53939f4104b1672c99c96b1d",
+        "a00137293839449cf25fd729ce8ef08a46098629775dbe8186a78d89c81c7ab9",
+        "5868076a3b440b819250641d866ae4c0f764be4a0fef33fadbb6fb2af123b7f3",
+        "c13e43ea96df54e90f9a1dc28f69da0c5c365d2b229030096b7cc47422a6c593"
+      ],
+      "seed": 2106216331,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 1,
+      "group_id": "deployment-world-000021",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 80,
+      "scene_sha256": [
+        "5bfff6639e6a903af6a73c836e42e560b47c7747bef4ce337ce3c1c04e64d408",
+        "a44582b2732101d713a2eb3a512115149994d073c9831d27a64960322d6728d9",
+        "51d3af117e3d78d1d8c8ccd5e6fd4cdc524c24e6dddfc4b14ebbc42f985b7289",
+        "39001eee6a1c51c543db7c2fb2a71d887d7c0af9bb8d0094349b2f98f52a48d1",
+        "39684e1e755598ae2cd916dc165be9252787fe540a56ee79fb0bc8271c9dc99e",
+        "bb2f025dfe73772b794ab7b55e983a42cbe84bd8190f8c381966e074823b6aea",
+        "440162b2fce1dbeca2870876b8146cfbe99561a00f9a3ce4bf30161fb0a839c4",
+        "4b10ff6dc0bf1eac447f9114639bc584b9fe7d73406a903d04287f46b4f9c2af",
+        "b2942ff523e32c288c041d8408427e5d80607b0c71aaa8cbed22773207efcbde",
+        "3185781f6ad50ba6f94cb6a4e771246d2538c80610c23435c9b9b7eff2fd5f2c"
+      ],
+      "seed": 642404364,
+      "split": "train",
+      "unit_cell_obstacle_count": 80,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 2,
+      "group_id": "deployment-world-000022",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 7,
+      "scene_sha256": [
+        "4aef2b2c2d8e913735febccdae0cf6bf65454e4bcf770e491a096633afcb7652",
+        "d3e4bc21f3d3c042de7f0bd80145e533a5713d2d8f11f50b6dcc1cf9bc01c4df",
+        "bf85f63872b8189dd16511e901bea568a71e0824cd6beb8afcd823b1e7fef155",
+        "66430f3de31fb523aca5bff555127f691f2ce31d28f957e3a46257562806e69c",
+        "480dc8fe449bdb2a035550c537f156b7e98e1ae90dd911e3607fb02021757cdb",
+        "c55bdb14041a4e85206f3fa0cdce39c17ec9b925b48c750fbd9c2977c4406032",
+        "4b2a394bd9fabab09a222fdba161a37d2bdde63e5c184ca0bc545aac98921798",
+        "67a560aab4dddd3f2c2db93806a48d7ab0955ca312748127edf405492dedfa19",
+        "b434157ebeb94a00e8b7b7fdbd105a93d5c7e02538cccdbb4c84b377898fd42f",
+        "93fd98f00b7da25f4e48efbdbc0d5615dccdad96f35c7d8a6f01cda93f93cfa2"
+      ],
+      "seed": 1343666170,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 3,
+      "group_id": "deployment-world-000023",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 82,
+      "scene_sha256": [
+        "9eb356090692fa2c9baa7a656bd343a32cf2079a4c00cc83ad95783262cde4c6",
+        "869d0f873e8cd0117e51af04011ade64ab5515a78b8a7a7607658dbfaba333eb",
+        "bd7b3e15a5a91221a8d459064ecee51f4c397d529b35bc36979c15daeb7ff8f7",
+        "88434c7f7de81cdd1dc0d2d7d58108a8cb2b71f40533bfbf9d50a5a2cb8d4fe2",
+        "3c93f85eea2e1f3c588a5cdfc2dac5b15a3df6faaea03495d5842e4f1f46a119",
+        "dae4a53f1a06a5dabda6e13d9e491c2d67acd278afda1977c2f8b0e03f5f3f33",
+        "589fea07debd61f74249dbecac400279d33b2d8709ce617dce407351336599e0",
+        "90e1d03d7720209fa320e26a42ddd7ddebbbf82f63be9462fdff3b0dc791b294",
+        "6d69e87c629c305a0c0bea3e276e9491d471e0fe43ededdc9f20a07b68a5b01d",
+        "83cc8f9b780481f382ceb4e16835a7761014037670f27b44ab40b2ba7ec7d15f"
+      ],
+      "seed": 1426024346,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 82,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 1,
+      "group_id": "deployment-world-000024",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "77017ab5ee228483a7081971f99d450ce942052f58b795d4b6bee82b85a070d6",
+        "11f85806ba2cea38821f0d916acbf44ea90deb9eea1e64817ada8799d5480d05",
+        "e89c32799cff983810cdf3d13a8067bb6e11b9ac2cbcd9a204749b89f858024a",
+        "6e43d7af2515ef5507e2e17020ecd0ed3f65a72e40bbd9cc45b3a7e2f298a07b",
+        "c06d6e9c8f9faf72738b5d1e15503ea45986e725753bae15d1c2b9dfd3c636aa",
+        "ce14f2d5fbae0c1771af3b8a5ba76f69fab6e2bac3c4012559088fee99493952",
+        "b263744e1b53f9074e2de4eed539b573b99930af8236d3e31229db1f5d5f3b20",
+        "66f29577e1b33edbabea6f127804d638fc908cb5d01afa672eb4daf33e04b4cf",
+        "7ecfdc1a8817de1a1d3547ba430f017bb8d8c7180ec8170acf9d33ec62ce6296",
+        "56e049613914b48afecac5a89a60ce58ac7bef00e03ac6ba04d71d47770f5eb3"
+      ],
+      "seed": 1411945008,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 2,
+      "group_id": "deployment-world-000025",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 104,
+      "scene_sha256": [
+        "e7131024478429af7083d2621ff7d31dcaf112b2309f4263e81d1baa4fc0b09d",
+        "3c3f1af6ed3086a1a6086658dfcb122efc82080d7efd01160d82f8abc3f9659b",
+        "790545eddd088f757a10182dd94f94137181d050c9a2afb5f9ac297509624e7d",
+        "a6725f0f5614ab3a65c98a6fe4ae508a542e68f23240ef311c0f03a108ea393b",
+        "272aa0e08d1d126da6cf0a973dae22b2d9282de465fa8bb7068185916731a775",
+        "66c99caa54213b9600bb89d7e9e450608c1ebe78c5b6cb0aa56d4042424c6ad6",
+        "1967adfa008c8d394342ef1ad0d87f590c9513c48dc10bfaacd9edd4ef214f19",
+        "2b2736243ed37218e50d01426da0768fff9da85ab508d6f3740bee910a9bb447",
+        "5c0ded4dbab8b2c8057212c18f6ca67e162bd7a9e6dc3a4785930b51200127b6",
+        "62274e7dee8beeb637e87519c8523b92fb4ea7671c0a048a39981e8a95a36ab7"
+      ],
+      "seed": 1894721435,
+      "split": "train",
+      "unit_cell_obstacle_count": 104,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 3,
+      "group_id": "deployment-world-000026",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 4,
+      "scene_sha256": [
+        "d77b19cdcd37399700cc2de64422e1128b3fae4e5917d7211a8ddaf0b26fd24d",
+        "2c62d501ff610de008485e79bcf65cee7d1d8cbaf756a9e609788d2a42931bdf",
+        "d354716a21811473973f4c6b7c7f80cefd73ee47a3c74ac6015063990c23d09d",
+        "b3f0e45783722a651d044d60a3ecd5185ec57d6305cbf8e99bb1c579bf5b03a6",
+        "670dd0883c8b7012d32b45501367c49148b30c354bf4a997387365261897f117",
+        "c44eeb59bcf80e6b0e80d5254ad1da8c026eccfc92fdf96fdc3aba0c851519ac",
+        "b01efdba70ec637291779378b2524f80f4f21beb1bf27dab9987a2d1470864e3",
+        "bdc5ced4b8c4423c72f94d2b846715683017b9cf1a08bad3573a3ae9043b25af",
+        "328070610bdde105e67c364f0cb6f59ccb4f83c57dd8e09372abe5ae66e72a6a",
+        "fc1c827e7fdd842f23e7cc362b8eddc594806edd1d6f87a0d59689416ab2c32d"
+      ],
+      "seed": 742437715,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 1,
+      "group_id": "deployment-world-000027",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 85,
+      "scene_sha256": [
+        "e3077e76872ceed80af3c046c2bc77a85b8f86792c5d07b9e3094adfc4853e4a",
+        "1e5e82859b299f76683b471600d74784036c7f250eeef5e3ad211d050e24b75c",
+        "a4b4ad9a86db368fad1ce26c5e8507429ee7098b536c72ab7f4ff44bfbef21c1",
+        "f0e5953d6a1da1bc94382ecbb3bdc475a9ce778b810df84f8c6e874b4269a6ef",
+        "e2e94df3aee90dfbbeb70b7875ce98fb3fc43cbe54b9c58e3f11e428b6965f87",
+        "5f25a072bd83a34d0d75769097ad5d32eabe71ddc12da3e765101524aab833a3",
+        "729b42230fffed84a5a87c897ce79cf78b3f06fc174ea47a796c287ba9fd459f",
+        "bc588732398430d1db71c0b2c35c9d1ca522b40e5e436496e0189658cfb9683e",
+        "1946997b5b1f1b10fe24cdca226ca00e3afa3e1323d69377fbf4d2c04402fc90",
+        "8dec1c83b5afe70e1b687e1905d6ef23263eb066e77b7d13a696457eba327bf2"
+      ],
+      "seed": 408158405,
+      "split": "validation",
+      "unit_cell_obstacle_count": 85,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 2,
+      "group_id": "deployment-world-000028",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "36a10a55269ca9b8a042b4231cdf548f31c04c75b3c430d9fb97a4194a5fa077",
+        "b57243766b81966b7a87097f99e8b3c9e5dcce651e11fc5fcbfbe4771b77b239",
+        "6f74e68a458514d55bcc4fcc725e1ea15cc0ec09d3b46a06782f13bfb2915166",
+        "e10ad588e23f3f464d92d3e3fba05dfe98530011e8b16fbe6fb8253754530a07",
+        "307f65a810342424d52b801068dd781eebf35356f5ba7744a7557396ca24fa4b",
+        "b6b05e2632fb3c450ebb6b848799332fb0b6acf7247024c07ca935c2033ecc62",
+        "ea1479af91ea3a3fbda861cdc4d8c3cdb8e4718f44ccf376f437041a03c1cf1d",
+        "1fcd95e3113bc135c36bc2093936cede06f0fd97da056b7f084ee9fd337593d6",
+        "4811e74fc2b5a472e5bc4f5f5ec2167b9d0c0de9a084714eafc1679b32a8f7a0",
+        "330c3d936755afcac09511c56f6e6e5d6c2273b84218a03486bac050e7a706c7"
+      ],
+      "seed": 1171744900,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 3,
+      "group_id": "deployment-world-000029",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 105,
+      "scene_sha256": [
+        "efaa2730cde979ff63c8b75401b79dae1aaa15aeb62de7a956710b7149f3c588",
+        "f372a7665d0af5e6715b781b33e31c45149d2e362a52ffe626cee86dbc6664de",
+        "43d79769976f2c1946e7c4810df06ea5014f6acb3c3b9868d702daecbe79c88b",
+        "d5d9be4c85e9bb1125330b4d6586be33d65f5d83997730d262ab855477315ba8",
+        "674ad4c8ad13630c4e9ac874ca3bd234425986712c171baffed22963e37c56db",
+        "a6106ed126c1a561fd124764d2932a67f800b2f5189767453afd4a003fd6dcba",
+        "2e993d2db5ddad79f0225f9cf69576a1df51ff86d7ed7cd0ef8745d994afb15c",
+        "2d358f7cfb9326f9cca0c678871d917d9f009e9ac1a3508be55d43a3079a9675",
+        "b8d042ed0f2e2e53fdc6479d803e4e44d82f7086bcaec5ef3433acd351eabd1b",
+        "b2df4d292a27577c2d029d7466b30015f5c6d5a01282437c5abb655660752ed9"
+      ],
+      "seed": 147305564,
+      "split": "train",
+      "unit_cell_obstacle_count": 105,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 1,
+      "group_id": "deployment-world-000030",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 7,
+      "scene_sha256": [
+        "8fa61c96c4b4c23a11dfa6c0e2d2386ff6b7643d8ed71fe298896293cbeb4ea7",
+        "c2a99fc72175a30a9c79d4f3050c3e5f9cf875d9790f2424a0a480553fab98f4",
+        "c71e39b2dfbce653ea4d1c0da2a253068431ed016b06bef3cc61a2eb3d0a2c7f",
+        "e60ad133c622346a923c328d04de34e70c9c2be075f0ed9e8979c8478d0fe3ad",
+        "f1b841b2fdc3ee19e728e8e1c1a21f1086146b6198d90dab2606fe58ef61cb68",
+        "3830bbdf76cb021368a7ee7f48ec9ea11a19c80b3e963515ca5a336598ec9eeb",
+        "e3797e39a7e1bc83acd5e48bb9be11d5bcf4c4d29b7d3864b9bacbe056726798",
+        "cac693e6ed5ce32afb0ba1c4e3ccc9ba2069ec8e763ffb9d6333f7f512b855d4",
+        "a536404cc53b409bed94a8ecf0d832bcc6db8baf576bbda0cbbab93508b564e0",
+        "80f1890b49de891d43273607c777d4e6ab264e9a4880b24d055a435cf6b84a95"
+      ],
+      "seed": 630272519,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 2,
+      "group_id": "deployment-world-000031",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 123,
+      "scene_sha256": [
+        "704608f25556430d843bef699be6a487ff5886d2495b12d901b2cc7d2fffefbe",
+        "3d55c0f4c5b3e8a2d9568fe7d95fb595e51b9023d9110a101ce6bea5d395792e",
+        "7ca0529bb64f5b3be2e0340c331069c58cdc4e2ce26ed187aec5fab9ccadde2e",
+        "99ef387499f83105bab5a813606315e85495890863f57b9c846f97414476f461",
+        "919e19de1ff9c0e5310f2d6abcf0d7b3980b5b9b4970fc6b365bad365d87dd6d",
+        "507b38ca6e92a82d646d909c60dd01e114a952a4b161f644c989e28b3b429405",
+        "b8ff3d5d414a3150c398622a612816b278b931871a9518f2db0114c5ee453089",
+        "88af021283c70a5d59209887795920eb11c96bea37ffafa2282386a37dd5b591",
+        "a992b58336f3f0810ea24c69ca3025ee16b75b257885cfbd0e77d1ea8307dbcf",
+        "9a048a24feca4ae8afb58949b6423b8ce72d2c3da3b51b412ecf12a244a2227c"
+      ],
+      "seed": 2003432219,
+      "split": "train",
+      "unit_cell_obstacle_count": 123,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 3,
+      "group_id": "deployment-world-000032",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 4,
+      "scene_sha256": [
+        "5b0f3fcbd4eb1a863dfa2f3a4096c5a4b4f5f85a4128a2e786603c553cdd9075",
+        "f5c262a64d16de2a5528efdf391f968fb67df3e234ec17f6f72144b14f03e2db",
+        "040c17e97848ea347159343f0ddedc08052cd36fa47e21224646ca48056db166",
+        "d7124f14da741893e00bbcc93430099150b3cdd7f06b14a64ddbb9d70265b151",
+        "57a62f9ae0e19397873683dce1d0c56a622c1c846b072f984168d7cb6d5f1346",
+        "5c19b25a384579c0b37e07bc4c9dbcba77c5c38f060c09729448bd3820acf9b7",
+        "ede2237ed4b75401161bd3fb916725bca0b06d237cb2c04a9b66ed34b87356bc",
+        "5d3e5b9f100a0ff3e903a117c13d7e3285a52959b4dea892c6983bd3cd838e39",
+        "87e02010141ee6d800c9c8f6b94d919a81b0a86098f18ec92f1ff4e5b5caed9b",
+        "3c66b413662046e84f070fc23ade79a72990df64b3a06de8cb185f57d0b37fc0"
+      ],
+      "seed": 166562326,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 1,
+      "group_id": "deployment-world-000033",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 134,
+      "scene_sha256": [
+        "697abf5d2198bc9c4c2abb6fd6a56381d71937604815d1f6616ca761e148feb3",
+        "5fdbadc8c134367156bf0a40eddadd1306b1fabd8dc9bf9622add39ac117d2eb",
+        "e377c4ed6ade309ab900ab2c0c05db017d50cca219f90db53a563014326b4fa4",
+        "34d25fc8d313e9bbfae43dc15591835a9ed124c7de096df648488a61a8836766",
+        "55d6c8549cc666bc7dbc5d77569df3005b6fd36089a462e6d7c0fa438656c1d0",
+        "9e085e89bb520c921cbc6a56ebb84713a49f115eafbbf6c73f58dac8e7ce47a7",
+        "e6665584ec98d025f3bc511305717806c7a888d720a8ce06689f850c7ecc04dd",
+        "2079cf092c824f0376ec1674d598da2b5354902bd56ad917049652ba1b772802",
+        "d761764f81953a06f42077e0cf115f5a600df1693e94674c271d67473ac0e20d",
+        "32d60c89085b4e396fc7d56bf6eeaf863947cd725ee9fffd6eb50c997f7e8874"
+      ],
+      "seed": 828692368,
+      "split": "train",
+      "unit_cell_obstacle_count": 134,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 2,
+      "group_id": "deployment-world-000034",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "75c7ccd758661aeb660bb4a96ce4bc67526437e9b82cb4f8603dd0efbe1f50d5",
+        "22c2e69bdd71ad75abc41036c90176a727de3839bc35f99bb8bd01cee179a485",
+        "f6041de21af2d0dd8572dab3669030e1a183b9e538b2824ad7d152af10ab7e8f",
+        "8489c96d306ee25bcda00ed44281957ade6b23820a7744a1af94a331fef7e765",
+        "2144cdf8174c8580c3376de44286df9a8d0ccbd1f1d7603c7e83d040647190ab",
+        "cd80a628550b74e74c067bb20e741b65ee72e11d85e2a284a6d414ffd78316c9",
+        "b0ec67287b82e55fc6b82921fe6465e005420581643ee5816b205f5fc8621ebc",
+        "fe7f9ad08a0a1a4efd7a50d5e726baca1597da1da3704c34ab97a0d8a2d1bb95",
+        "6b1b31f153c05daee649219489e05c074dec1cb383cf3cd0dc1b9bb5672752fe",
+        "63bf0c1a3d4ddaaf8da4eea7058fe2e155f8387afa5207fbd11bfae5db05e594"
+      ],
+      "seed": 1097913171,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 3,
+      "group_id": "deployment-world-000035",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 67,
+      "scene_sha256": [
+        "d2ab3b4a46a9e1f2da0dbfb9ead29d35d0a9910fda5259f67c61ccb5cba51097",
+        "f065d71f78e11ebde1f279f33a8485b43884986dc2c29e31935bf5bffd34fd70",
+        "fbb0baf7169b24f932cf2025c6853b24ac630b91960b5a11b72f60b7d3bae766",
+        "f8c4f74c3dfb9380217b0308fbef3a63b24f726b2fe132a897c41894e7dbf25d",
+        "1e37b6c96a45e23d63d1327f7d296bf899dddb084b7b46576528f2865fa6186b",
+        "d90549255e7627dc1271064d4fecd65ee57f5b4062fea07e3e6fcb0f94609949",
+        "912e0a838a9da29d1b4e5be8a4c62a83eec615256cfd6000190689e71a389579",
+        "40130081c51cc1459022f428f2d07644931c50f8b836f2863e8462076d0de6dc",
+        "37021519497c30eada1e055991a6f658780bd3f23a5a8f13234f09c15f03b2fa",
+        "ea163c73db552dcedd85fa05155c3cbf5e9f8ab9fb602282e58ac4c50cb5fb63"
+      ],
+      "seed": 1165629608,
+      "split": "train",
+      "unit_cell_obstacle_count": 67,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 1,
+      "group_id": "deployment-world-000036",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "78d707c7b638dbb766ea9b3485789283522b81c5cae2948b83343778c01fea6c",
+        "32484f3cf6efa06ea1a1180c0babdaeda716eeadef309d98646f24513a2b446f",
+        "ecff254a2783864ce2d2737b74fb331569c44b6c009571b9d222bbb2b560b139",
+        "6b1f6194a08938149109c3643dcb7e9547eb6ca2517a817359b7f501e68885b8",
+        "685000d8c8dfebfe508f1078f0d192ea40559bc38d4c90784b66e124a80f6df9",
+        "31b62a53a2563a6ce9d92ed972bbc9e31708b3f8c21ba806ff0306aab0bbfeb5",
+        "52c3dea7532cf69f03c73c90e35fcc4a64fcaef46b2fd63f2aa1682516bc79fe",
+        "98c534306da26f4f5acb0c98bc05c20119b4fc618358e1b9ea05f81a7eaca09d",
+        "206d15c7f3c31195608ccf7ef9e7b5776d71f2031cccfaa36fbc59a358f234aa",
+        "fcbd4a370d0ade2c2dda34f83a5f696dc9a03df4373c7d49540972dc6578d8d4"
+      ],
+      "seed": 18477193,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 2,
+      "group_id": "deployment-world-000037",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 85,
+      "scene_sha256": [
+        "e8c110acba93f3a750b9022e621e8e514082c7edeb913ecf3a7083d52a8773de",
+        "a4bc5eb04f811564c49afd5eb969913c854461e3e06e89b9cde340ff2b06b626",
+        "6728403f9adc686f69090ec569f464ab6043c61985f3500da30763f75c3adf75",
+        "7068ceecdb65d202bf0e746828907da71d9458e6d1254c56550fa52c916d67f7",
+        "727aaf244ba0c1d559db75500ba9d5044e5ae5e4c5c350a70117e7fcdcf2bbbc",
+        "b17a4a24c34de75e8c8e79ce51d9f2e55a84908a15e2d47c7d1f339c25838a9a",
+        "4572ff332ee009280e3510f0841d9f14927e525a593163e7abeb2bd1115bd5d4",
+        "56d80d2b93428aca79cb1687d483a3cc9d54ce57a6dbc666ca2b7f7731f91a4c",
+        "25e0d9c555b54e5d59b1ccd0bf0be45f22c035f7876852389b3c4194e9a67c47",
+        "97b415e26d4b4202a7fc0259fd8ead1adddc49075e82459989fde5974600905e"
+      ],
+      "seed": 1131945074,
+      "split": "validation",
+      "unit_cell_obstacle_count": 85,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 3,
+      "group_id": "deployment-world-000038",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 4,
+      "scene_sha256": [
+        "3bad8b9822ab99ba1c653c05c3f3c7311f07fbcaac35ab7aab41c006f377d020",
+        "5b770b62233a6de64581fd606f0ae0da9a760e29f217656b6b5637339210642d",
+        "575e038ba589d52fc4b0fc94bf283d1489b987061f5c09d1ef3c2512f54e95f7",
+        "1bad8ea98421e9d0bc59a84d81957e330d091bd707d60206f81d22298a1df518",
+        "bf01955c21f55f3f5b0a610408f2a5e2f4a5cb653479e86fd344fe84ad16538a",
+        "72d7630e7f008df57fa1bbebea7b64aa9ff8e3f4e873bebac522c9ba074803eb",
+        "af5b0847fbab9b52247fe5cfc80396b3cb3d5b96bccda0d2d47cf0561eee9b96",
+        "c9fcca555183264e4e1c1f6a6ff9ab3f155005379f79bc610b11d317f22dc2d6",
+        "55340ccdcfc01208432036844b2117d8a432afe214c1b64e4abf203580776e8a",
+        "2f3b4295cf6567e720f72373b8b7bc430f393fa89db210ab0e84454716415791"
+      ],
+      "seed": 469418342,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 1,
+      "group_id": "deployment-world-000039",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 88,
+      "scene_sha256": [
+        "8bb9b180c0e62344893ae856bb6d68940459a43626209efd26119bb74084aac0",
+        "5bc2d7eb98d749285d56c14646b351dedc9ce5776fe7d89c404c7470dc3e8eaa",
+        "6a3e9733d26e05a901ce172202762cb35d0aab824c6c53eebdf4e77a878a38c9",
+        "441902b1dffddbe3d51efb99fb58caf4ca01ff734806d140ffa1da429b65ad82",
+        "8621c0b85a11f1a7c3043cc9ef2939433addb72906a484dbfc6885dce84937b8",
+        "9a0b94b74cc2548a28208ffaad4e33ad6881015301e6679e3f4e75a75d8aefec",
+        "48d5feae4d8895c5244c5de8bc755178b4761ac3806dbfe74ebc2bba0696bf7d",
+        "51f3ebc0ab5f928f1b1e56578783ecb152a504efc4285aa88d66d4a0b3ce06bc",
+        "c86fe09aad7858953a431ff2d0ecb1ff8c8640e3f744bff6b72c80ab6d576c30",
+        "5f80d2de5060521bcf851e79d74b069ffea315f5320a0ff1f510dcfaca50cc68"
+      ],
+      "seed": 1138664562,
+      "split": "train",
+      "unit_cell_obstacle_count": 88,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 2,
+      "group_id": "deployment-world-000040",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "e4908c15aa6b1145599a2af4abff6ce6189eb7b959e2a884f55a864c7b9e44e1",
+        "459ff625c7f8e343d954512a93a697db67f9eb6f1d291375259f33809bc07a3b",
+        "2c8c1a2f891d81a384f094be1123a105d38f0dffa5e4309e661b2083ddb78151",
+        "76e34175d79e521321e22ff76755698be19f259cd9ef4d717d66da12164673fc",
+        "827ea5420189198992e007416dbfc73eb25870455c16cca4d93ba1366c32cc5c",
+        "ce99c54d50d4b85f4b27e798e18826a45a632af041407dfedf73fddbafb769f8",
+        "a5aa6f99d4dbd5dd2b41a7677d9c38c2cc59f223685e6d69251a1a87b63e20db",
+        "b48b468db5c9d02e91adae7a5c6176f01790d4da3842815e3e1dbb62659a1d9f",
+        "eee1824c792ad554d8ef7c77ecded735f48e23ce8920e53a46be02cfe4cece20",
+        "984aa215971aafd37496f1a0bd4b8800a2b0f88ce45808328292900854b1862b"
+      ],
+      "seed": 281465286,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 3,
+      "group_id": "deployment-world-000041",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 59,
+      "scene_sha256": [
+        "77667c7f2267c7c88453546ab3a4358796fa8c1625450e22e54caadbb598767f",
+        "288264ca027495691ea380bacb2efaa833be3f67302c417d234a643f193e570e",
+        "361e5f0320a83d2fc8e2a5cb624d02a3655083fa5fd7218271c25740656693dc",
+        "40fc369353a23eaef250ba6b0b101f729128ff19f831e712a18a2f3bc787592d",
+        "df9ae3f41291b27b25a0742aec0d0cb068dd9c93da6b3219a5a4cd352ba37b8e",
+        "99c6ea704477728573f16f748f1ce92caf88e62cec799a9d70fca9fbf3e40bdd",
+        "093103d97221110e6e1e896e1d4a74d2b0c65fa356c2a4fd120879a7862cba4b",
+        "aaef3835857b6cf3b5196470ad755ff042c9643b193a8ec308e03dee136cbe81",
+        "21c57ce852a09a19933075426ad52ee3e63ab4b207d7aea95cc427e05bde37b7",
+        "59511cbe991b113e69c3ed7a2a845b1205f8f5cd6e603e66d369185e1e993524"
+      ],
+      "seed": 1584230456,
+      "split": "train",
+      "unit_cell_obstacle_count": 59,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 1,
+      "group_id": "deployment-world-000042",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "b6472b4a57ea156e7b0d9d97204389402551677fc996b29cd1843e50024409e9",
+        "818130e3e18444b149050256e46e7f8701125e6927419daaa815dec73ee628b6",
+        "0857fb9184b31337a897099616ab2a9c211c174dd7c7c1db61f77131260fe3d6",
+        "0fa7d2eb1caac6bcdc4ec0479451253744ac63b687ec2dda1b7e285a3d484006",
+        "f1e951a2b9eb99f4ebe86259e61169b893d58e82e635fa402f329d61be4692be",
+        "608aa69afde2697dfd82364888a289a46321f71b6f8ef297566acb3fc6e772e0",
+        "afa0121a81b25a1d5a07771f1271b5f1a197cf33c97b1f7e696443e3a1dc22a8",
+        "021207b669e20ec6b737fe54672736b5f0e82bfa4e0279526e04acb3857877ee",
+        "dd49e101e3331ac4dd86185db34d896b31275a9c7c86787650390c1c027dd220",
+        "7bc26adab998a2af677e9453b40b07cac0c3d3db762c13e766caa178756e407c"
+      ],
+      "seed": 157532021,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 2,
+      "group_id": "deployment-world-000043",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 78,
+      "scene_sha256": [
+        "d41b6d4632fe6df3e2857b18280b9738765d7d5531785ceaa47d871984ed07d9",
+        "f8d26411f0783a59c21ecb4d91005a62e5605fe9974dac9435d6fc16a1475ec1",
+        "5941fc6d42dd661f8bfd228e9138d7c7e2f4e2a2df2b77ae0ebada13311f0dd0",
+        "e02858bcbdcdab9a274149516cc69c20fcaa1dfcec21adc4d16ba3a9a7651557",
+        "fd5ba116698ccfbbb90ef6deceb976ea574a4427a111a8dc3104f87658e480dc",
+        "b112757241160ac145293f0c9de84376c9f3e74223498c8804b2db830e27bf86",
+        "5ffe8ebf0e758cb9f91e2711722606d69067be9f23e8eb1a9f5440e59903cff7",
+        "b16724e42f70b31fb12b91d875a99a4e907615e4191e855b1b787881f5416acc",
+        "c757b67cd7942a8e16c991327b3e4658920917e00ed20829f03802e59b031756",
+        "01833841cd89817b48ebed8bb094e976d6d7fc9ce8a62b242955fad6c92ed2eb"
+      ],
+      "seed": 187349667,
+      "split": "train",
+      "unit_cell_obstacle_count": 78,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 3,
+      "group_id": "deployment-world-000044",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "2bb0513a83182077e03267d921a374422606320208685345d22f7a00f0cbb33c",
+        "e5a60e9bf9b42c1d826b8bf39aadb14846d3e3d7befb87a96121992ce2a4e26c",
+        "8702c67ef6a640d7c0308d364788719eb4f1b6d62f6da71e2ff1adf952b591bb",
+        "f856a3273b5d77794e42b4ba06d5b0d81b9169dc93389ffc1365df68c53a669c",
+        "4aec4170cb19f34b554375c23ab3f0952cfaf73eac3369ec448f7acb850f0876",
+        "fdb62115efafde7406376518732c9690e19b074a26a24e7a86be22d8be7f6e40",
+        "345cad914652aff2f0e5f9941bc51d772c7498b2a5d7a286b34ad0ffe91aac2d",
+        "abcbb789ff2e88d737430679f24d3cad61d95bde905e3bf7530dc8e50fbb00ff",
+        "75305f9c1c27ea8735866b4de99a3a93e5e664df79ca2bc54f2e14660d3a8431",
+        "0bc5d8fedef65328732aa364ef8605e9bc13454aa8c175ec0a533e1ece46a2f2"
+      ],
+      "seed": 162342779,
+      "split": "validation",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 1,
+      "group_id": "deployment-world-000045",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 94,
+      "scene_sha256": [
+        "52cd8440e0850466191f41c9f356eec76eb8cbae4486665f1bc27c11319d20fe",
+        "7f8b7d0ec5ed445e22585cfd044b8bcb8b9689ad8d5398af67cacc2df2e7a627",
+        "3869049f586208d8abb19b522c4462278373949f26ca78374f1bfdad1bdf2dc3",
+        "8dfe987bd7af604faf6f75d65d4eb4dcf9b78d761182cf5cffac34acc1dee941",
+        "932f1376712c3312f442d348b84f5a1d101486004efba9af79af1c0fe4446ce8",
+        "6e5139b40163d66306c39cc01f953908d84a813628df510ad67af25c13867a2a",
+        "30e89dfed70ef449dbdbea9fcf80137e7bc066fa4391f797f0dad4c993c6174b",
+        "85857e5700c9a1fd22ff6c39d1eab72c535f83869206b9bbdf97c2075da278bf",
+        "28decd2a402e8c59f36c444a9fc0d6dba5a1663f04173686b9c078606c967e5f",
+        "3fae9c9f2e5eafad7caf13d8dc6b6ba4e8fa40fa1c2c6b8d4e6869c5ca7553e2"
+      ],
+      "seed": 957360167,
+      "split": "train",
+      "unit_cell_obstacle_count": 94,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 2,
+      "group_id": "deployment-world-000046",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "1ee36a8c94073bf0d50286fdb32e5d987c5d58d597c5dfa8b50d26dea2aa8f9d",
+        "756f4ddfa8193f79ab2b5ba697ef737e478e31f1f16104fcbe6dec0e1c6ef103",
+        "29ebf11fbd04426b99ffb1f387eb1bbc8cf83361377d46c427fe38d355cc2d37",
+        "bf3321d4fa2b6dd6241fbfccf1c4fefe780329caac5efd3e31877daee07ec1f3",
+        "60d409985552dce8ab82c512d45c2a64e56da852a0f7982c4982e98cf736c34c",
+        "12f34da4f9c715ff100d2e3a6da5f890a505ad2b039f1994e5e26049273dcf54",
+        "8aec98eda2ac214d8a715d24326de91a1f13dfe8a48af804bc1fa261f05687ee",
+        "bfe79370e26d5fbb5f5e594269508fb894d5e12aa6becf3bb4840f2bd88b7895",
+        "f46e71988381ebfe46823328acb1782a7ad80500ec94e8667057fdd0ffef0078",
+        "7f28496a4ea7c3fa3d980f0fb0bae8594e93b8e0b9af3d8ac5bd62ba8a5325ee"
+      ],
+      "seed": 410596152,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 3,
+      "group_id": "deployment-world-000047",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 94,
+      "scene_sha256": [
+        "f681705bdb3b6b9cf81901a5e7ca5ecc380a9801dab2b0f41a6580619eee6c88",
+        "ee3b8efc93b1237b4fba8aa1e235b8c82147128bbafbf3364939833552ccd293",
+        "39e9ea270ed5c8cbb1e785cfa77f15fadc004d6ed6ac1291a6e2143fbdcce958",
+        "6a3340585948d2d8ca1cf0ff9b204f045e87a681980a2dbae36e13e2497eca39",
+        "45608724db4c66a7e1bb406a11d5f167b1ca35ce9df716e689bdfa9d1820a911",
+        "678fb6256ef050e9bcfa31d3aab6e1a4fdcf465188fe707a7ab2309eb01a4f69",
+        "5b18fbb9d5f4f9d993ea306959dd0922639119dd73e59494d22326034cfaf0fc",
+        "d7dc634eeadce12a4832b6ac076e4081f7dee7b14539abe552badbd4af8c096f",
+        "ce0b7142f327c2dc91278e714fc3cf9aa217fde8798b3bc362b642ce482f0e10",
+        "baf80f1bf67e3e3c1a049e49371f2f38d3cca56f5737d12c14cd66d3db7571b6"
+      ],
+      "seed": 1986313907,
+      "split": "train",
+      "unit_cell_obstacle_count": 94,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 1,
+      "group_id": "deployment-world-000048",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "b4f52ac9213d490f691995a6427680e534e8eba3df54677d304378be06d11ef0",
+        "88f72b1aa7cef236ea8feae384d00b61c2ddb2032e5a5fef240992902fb7738d",
+        "2a435770f6646738de5a78c3c665304784313369bd9c3d127c809039f7d2d698",
+        "a0e500ea793beacef63882923f42a30b4801104bb2a870beefaf655179e0db2b",
+        "e64e9e63f350915ddadceb1605b2a06de27dd24c0e13a780efa929c4718e3e51",
+        "339ecf37569efac6cda480d0c851c9d365c7ce87b7a5de177dbaf9cc9ee56e0a",
+        "6e52b7cfe4bb333c73496ebeab87f29e37a41fdcdbf8368d94f27d869bfa694d",
+        "2bc0a49c66196683a8957f47209791a1359b15519ea7c84bcaa588e1bcefea64",
+        "2c726b618a31b3e9f7f7a961cd212a9ff8b33f9980ce68a88e1a6841049f883c",
+        "9560fd53f3c221f83058be0e928220db3227a64ffd59495765684533e2cedded"
+      ],
+      "seed": 1083480561,
+      "split": "test",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 2,
+      "group_id": "deployment-world-000049",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 97,
+      "scene_sha256": [
+        "f7e55ad4ee4ec5898e76afbba167fd2a50b14f7dc07a77f15ceaa045c4a399c9",
+        "b94a92b09fe9861bef61dbaec3c7dd6fabc006f29ace92790ea59887e9463a9f",
+        "8d12192f28958dda951c8c98e26587095b0fe1467cffef81c21fa6a806ac17fd",
+        "0de19cb0d07993c919f1c7bb2b1ef225256ea3b0b788f8833993ff4a958e8eae",
+        "66ef57e03c51fc761781be988571790779522623def72d014ca00026fd44ada5",
+        "2e3b5347abc9ef5d51ee4e5e1d7ff84006dff8bdf8fb39ade741c8a25d09f724",
+        "c163367ab8eefa380005b9b9f662751fb061f2b179dac090f8e27affd96637fd",
+        "2eb5058655a18c49a78a27a1b82314d6d66108b0c1497e1617420587f39fb167",
+        "b410f469d8aeab5e7ce3afee34ff57d598fb669cbab40f9b7875efbde649dcbe",
+        "38a1ea856eec8896a436d172a40a97184f7fc5efa72538eae7049d3b1d689417"
+      ],
+      "seed": 2095486034,
+      "split": "train",
+      "unit_cell_obstacle_count": 97,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 3,
+      "group_id": "deployment-world-000050",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 7,
+      "scene_sha256": [
+        "a31132b6b04cd59f5d1be17b3dfebcc0e9ad8568116efea9fce57bb4ab9922db",
+        "c9659b7655c169e42c2dfad190183b864b252f5b8c8866d1491fe93e5ed8c3d8",
+        "21743d24cff8390160d0f86d3864392b6b72074039e6c8d26e0d9d567c7f332a",
+        "8cd3a6f7d7557f7b06216962614c7fb486304326601aa3cf76c24bed02c00b42",
+        "76bab2921d5dd6922d9913ec686b82316b087c352245ef6c3c4f1e1832090c5b",
+        "bc44b9c1f650294b47afdf3eb964c2294e6f7a23be021959ed6262187f840b0a",
+        "bfdf914efd7eb2286a10c1c644420dc8b95148852ae0de84d629bec49b4052e0",
+        "ffd28e32f277e4a4c187a038ac242e54000645df90fd8110a006c14d31b31df8",
+        "dfed08d41ff33a23d46eb78d8d9a58e8aca0e7484013c3e77c01b69da0332558",
+        "5299186e64f6c7cc82a363b22ab7361ca9c53ac3dfdd5e2a2726bdb510fc1fa6"
+      ],
+      "seed": 1880206960,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 1,
+      "group_id": "deployment-world-000051",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 98,
+      "scene_sha256": [
+        "191911a372e8d3702e6b04a2b6e3de1c5d709849f9b8a648980fb6996e47bfa8",
+        "2cac0e66d3e23449a88d3f40315b172e8e051eeb15db8cc8ef125a40fc1d817e",
+        "8870b6b62bb1691e2dd2c881ebf41a06c246a4e77a62169d52185629c31a6bca",
+        "d7370aeea9dd507c6a9e604f891f6e5234493bdae385e35e973feabe8da6d56e",
+        "2352993070c981a820e97fa09af776b325b0a34019de02ab0421d089e4f42713",
+        "79b05d08df7099e57ce3e1dcf10a11ea30667df87155cf0a143e75ac551fd453",
+        "9cee91a729e722f14d60fff04e48ff1086d266dc46814b4e316ee721ebf15981",
+        "d220dc62ee79076ed1e600e1b77bc2985b34bbbd4d331fa469cf6649fb87ec86",
+        "cb686fd6d94f736ddc2e363150c7e0bebb3dd1ea2e7f59af748c7ce5cadc9c44",
+        "3a9fe6c2fc4c6a3888f7e8847c5f397d70f3a7633a6b51775e91b3920c885ad5"
+      ],
+      "seed": 1053147708,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 98,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 2,
+      "group_id": "deployment-world-000052",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "affbe40194df15a10c109381a57363e1fc2a3112fdac1e3ce5bd050b9d951c3f",
+        "61502b2aae119c709b03f36e342f24f5cd0adc32c23b9c7a55ace307437f7998",
+        "c3b6040529fa76af2b1034abeeee4fabd1f66a3c5bbb9e36123b2358277592d2",
+        "87650e6c44bdfcaf78550d50fd2dd4f76acb482612a7fdd4382a6d6662a01b96",
+        "00ba366b757d381ba1a329b0fb053ec9100ea3391f308e0a044c1946f0f15002",
+        "3b330c999f17585974f53281fa552c8a884696ca38e1ee3400d862e9a9b02156",
+        "47f8e298d4ec506eb98f25be8ee0b96fed77af187e37dd2245825c0f2c87502f",
+        "ed43db86ac856c5006e77bcb1867d7c3e4522e511e95285840769b4e23a41819",
+        "be3b699210bc272372c324714633f46f9e7b89a90bed793c9250b2244cbb8d40",
+        "f10bc51784bfb8f1d6a490adfbf3b06bd46d692eaccb6e4008c9451c380bf440"
+      ],
+      "seed": 541474978,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 3,
+      "group_id": "deployment-world-000053",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 88,
+      "scene_sha256": [
+        "00dbcda61cd744fc9c37ce668436bc2a7763590986aa683d446063ac2e6b7211",
+        "878bb0c5c198120061fd61b42661d6f204988443eda6167c2b4d3a11c8d958e5",
+        "0b71a3f7074e016284656ababd1c4d2c86ab7e5cbff64f513cdc8a99434d8aa2",
+        "807e7155cefc714c21c901b852b4f228849da68a7890c906f63eb580ecee0918",
+        "cbb8203f96eea0b76228bf05e2d235f07bfdd5d18552102807c967c04a119f00",
+        "eb3c44c502398deb829cab20d2ad79cf973db77d5562fc776e2531d3bbe0948f",
+        "e929df7e3ace91bbbbb92ca51678df69054b999a8aa4dcbbc32d45790858f164",
+        "01b96e1bff93b651122b4794db47928e853fbe4ca073961df225c1ee93bb1670",
+        "8cd5be4e091b677c7e7f0b5d526e71524e76bbccce3690e9724846c3304caeb4",
+        "126412c35332d06879e2f238196f8a489070422164a0c18eea4f4583757ea512"
+      ],
+      "seed": 2138930812,
+      "split": "test",
+      "unit_cell_obstacle_count": 88,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 1,
+      "group_id": "deployment-world-000054",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "af07f6808d09adc74bb032a17e392bda83a096cdc403656db2e7d4206a5792c3",
+        "85f43af14f1f9f548ad3027bb43e51816aaeb5cfd9b556a8d3f063177e3d475d",
+        "aa3f1751d150049dbaff653160182b3a378afa4f99ebcad5fb9fec87f7f96174",
+        "be978b14a8fbffa86b1869ad32534fd8b328f0683cbd016e4db579674dcc847c",
+        "b482bd5cfddbf5209484c1a897f5947eb574de98879914402bb72aa7d511be5c",
+        "8c038e854f685445debbf3fab85230fa9a65038dd2f357ec715db89680bab4ef",
+        "dc744ceb8047376548ff53800cbcf007cf7725b942ed4ff06217318bb4f1c713",
+        "65c6bf8aaac3d89fa07b444be9d13a358601471c0f74d6bae71a781e14291485",
+        "0a36c7b9db92e393ca389a36dff4923ef4867d7c2d252fb2d92e802058c9a401",
+        "c1a94e30ee4e69b96fa76913d477cf0675188ce1b6dcf7a1787c25f6df0880b6"
+      ],
+      "seed": 1391684718,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 2,
+      "group_id": "deployment-world-000055",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 95,
+      "scene_sha256": [
+        "33428e372c2683ccaf48c0c970746a8354bf05504454e89e6e0d220c30169bf5",
+        "1c3fccece41c4823470c6ccea7ab3400a63add09e957e7054547ffea55334e14",
+        "a27d4f2d5e5285d9f3bc8a5021a7ad8b507435284dd87c7be56bbf666bba9d38",
+        "941015555ffbc0c41c69beeacd9d2a82068fca34f51b1444a585ce9569c0f6e7",
+        "d4b2d096cdfd8fe3f1a6a637bc3e9b6a095d8fa86c2d402609aa1ea475fd8e1e",
+        "d13aa734f11381b875f55e4445268721ac03fc1ee145629e52c891038fad686c",
+        "99e44fe0b3d663e80335dcdbd70a409908511148499f5eec5faff4d4e344feeb",
+        "18b775e32a55e219d91bfc448c65bcd026189ef283bee2947428b3660f5f8437",
+        "9e98d036d5eed9bca76917c9d24f75c5dab3031672d1fe4cfad71010173b44b3",
+        "22cb9050003f3737937e61efc887dc9d196f39a246cf84d24be13c097c24c5ce"
+      ],
+      "seed": 444824315,
+      "split": "train",
+      "unit_cell_obstacle_count": 95,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 3,
+      "group_id": "deployment-world-000056",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 4,
+      "scene_sha256": [
+        "dd1fe35cb20e5ee8c8d540f6865cf516346f2383e459b27b2acdc0c3ec255fc0",
+        "588ef220aab69016cdf7a954f98415b4a1810d74e72f4a1a9cc130b0f5176346",
+        "dbdf894009409255cf5dce1201b0e3aa39cd0642f041323da4394924a28c5ed0",
+        "238d963c44052e18a58d72bda18af5230c7172af584576e2b2d9f739ecc3fbb0",
+        "e334a8675dbdc0eec12f896485567c5dd82c60d966d2bc1cffc4c0d595952f86",
+        "bac8a982fcb8ec389e8a5a93e52476b86f1666c01c282dcb243e92a149a57d0a",
+        "c485413ba8e618a587b691fc5edd6466d9a656f24da9761174edc02a51faa123",
+        "0eba4e0200d229ac98c892de05a6edadf67ba7480f385785ff178eb9a0546a3a",
+        "5d2ac8c1d47dc33647d9b89e9af77420f2d3d32fdd8e08a7c6514b63b3493d48",
+        "6b67db43dda8fd248d3c8ee1f88a2e3ba55fd91406dc4972caa3bdcd44df5c26"
+      ],
+      "seed": 1575064095,
+      "split": "test",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 1,
+      "group_id": "deployment-world-000057",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 91,
+      "scene_sha256": [
+        "66822e5cd61a036f6fd4668125c32026ea927173b3f600d77d5200d64fd91009",
+        "261d8bf3b2518a55af9aaf081e00961e46e6be1451d27a77e763c011122ff77e",
+        "a2002e89c59554740ed72165b928159d56876f3a3d26f7040fcdc2430335fa35",
+        "be25e6a7513920b9d40cc31a85173277522b92755dc23f5dab1f283e0cd36880",
+        "c39fa4dfc776468df5ba27bf97cc80337edff1ca904c2ac0679d0dc9a379fd5c",
+        "bf6727f0df272b63efebb6f71fd6670465fe1541200cb00b57e0a699a3f3865f",
+        "69a9b97b2a4b1f3718a984d538ced70ed6a109dabea30a0644279c8c45039213",
+        "90635039ec7f236871ea90b70e55e76ade53349f3d7cfaecb0ecda6c95d9048b",
+        "24725ee338fd9438f7122d011ddef8d1af6cb971cabcae5c67acaafeb3bf95a2",
+        "a408a67b4d48f3b1476fbabe8f8cb6ceddbbe3c13eba3f1735e6f9a933fb5710"
+      ],
+      "seed": 1436913503,
+      "split": "train",
+      "unit_cell_obstacle_count": 91,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 2,
+      "group_id": "deployment-world-000058",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 4,
+      "scene_sha256": [
+        "5d97c767e18bba6f658265d58cad61ad44cd0f1dd3387951ac52e0185e2adaab",
+        "0446d3f99d293af86f7fccf77265c056f2fb2a50c98c187e476cd1dc93788578",
+        "30f9309bf9e61180de3b9be84353f86ce0503456782178ad001c00c28cb9eb7a",
+        "d5783ee8466d4957967d21402b66841b51ceca81f02113dcb8a434e5ca57f9c7",
+        "17788e00c503c76e4cb8934de109c43c51ac3ef94dbeacb5e14a28e9979deac1",
+        "b9e1f0ed8201b6607cf110f27a3bdb64b6f1d30a5474224e5cea4b47fd0118c6",
+        "bb8019b41e7557734e87b4471aec789888091d90b42b991e48cce93a4ca986a7",
+        "926acd308afda13fe5e6f8f738c4f4b5556aa2828500fe33b7c7cad72036fa53",
+        "f024200f7c3f0ab29e80f6d1b3a5a6394e3ab2f90c02d8ea28f98b97361791f7",
+        "f881c5d906cc28aa84dcba658c29c9d2f69bd846512dec3fb7e6118f3dfb3c97"
+      ],
+      "seed": 811445257,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 3,
+      "group_id": "deployment-world-000059",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 106,
+      "scene_sha256": [
+        "2747bdf0b2534b331fa4d7bb2557dc9e2cad7bad60e7c550b141a34c140639bd",
+        "e9abe38e400ff7e8b433f2541c61ea8602925639b366153d20e1477332105275",
+        "d3f4f4b237e2a73d5d00ea71c232e1e976ba3251cde797e846c5cb078269ba32",
+        "4480c6403c12082a7924e9c2a3ec46879dccd2dde9f43f984dbbbb671865480a",
+        "58e7b1e192b5db0e33872c8eb1bd2a8d74882e1a9faca8887bd11897c60c3a62",
+        "25af567cc8d8a997bc8b2413be4339313cc3078612168dfdb2caf2f238c1fe6b",
+        "325b18ecd6d68296e0dc057d1e9d5deca0b9e4be5d48e7fe7af120fed49ad047",
+        "b84e1a0f5fedac30742f89a14112f761e82bf98d0651cf5748466c6cbcdef1e8",
+        "991cb11c110ff9094731806cdd0b10a385268123e2d03d9d18d020fcb20abc77",
+        "41ad469e6d48941f87f3488fd85e731c8b1e8ff0c5a08c99cb62ed498b5b4480"
+      ],
+      "seed": 821109371,
+      "split": "train",
+      "unit_cell_obstacle_count": 106,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 1,
+      "group_id": "deployment-world-000060",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "2437aa8b037873ef477c4f228d342b3dd6ace6720275bcee3a7ede6d001378db",
+        "626b3ccb7d3d8f45e768789db3df95e702f25e58c82bac4295564e8bd3f02c12",
+        "76c26184afc1270cbe24842e95f95635ad4fe6ae4d2e985d4d3c6de0f0a023a6",
+        "4fb5c1d9326e6fb7bb1749b5888c1c26329b746a57bda44b02b800f3e87b9fe3",
+        "6844d13718079ab0a35ea1bf3f644ed1f0c75cfbe17ebabcd1b9e252219bdd08",
+        "547f72baf6ac9bf21507dc8c506c40ec2a7c6a57890e64dbfd288bf76993cfc6",
+        "c4cafd0cb70bf36dee80bf697c04b236a3072ef08ce708dc9e4d78473174b4a8",
+        "143c3f4d066f74c6c4c692a39f1b3ae25e023aaae1e0ab606c24d5a87ac94fa9",
+        "aa4eb523e058f985cf35a1bb46a2ad0c633e85f94d26b78ea8610af4740fce16",
+        "2cfde11b127377f48b86342a9e9ec6742c63b231142e8ea55f594d21580604a4"
+      ],
+      "seed": 1843777081,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 2,
+      "group_id": "deployment-world-000061",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 79,
+      "scene_sha256": [
+        "13b8375662edf6656dbd89d95dd523db39128f5234e17344b5c0a34ed3711264",
+        "ccf4035ccc481d59b44dba9a088de867b2714c4b94f6129f5ded9d54f2d91b06",
+        "76eac39e185e8068fb9cae3fefcca2514aeb16192e9b3c2a533b2a739a774ea1",
+        "d21d9e3a1250102648bd2c594acf61ec1947175ab35ea38901fff5f4b7699b08",
+        "60135912f54f9eb59007634bd87b7a837f2212230525cc5002cab721dbf0ebd3",
+        "50bd66b08a7126b26932f33d8b3edf52f18aaea0e4b8b7e1d9cd3be79e034361",
+        "3e4182d195db5d6d4ffef40d5b7101d7e73f75fd17795c8b5cfb37d11deb8423",
+        "00a7e863e75d1b07025e8b9af3ffcea0d1a6bc5f8d9a07ff4627be7990795a24",
+        "db6d5792d24e70edcc777f02220ecb98838ba1b68219b63e86c64b3273125811",
+        "678984dd7df8a07a66100b7f621edd665951c2869bb0d2338ae05ccda3d73ed0"
+      ],
+      "seed": 2027047775,
+      "split": "train",
+      "unit_cell_obstacle_count": 79,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 3,
+      "group_id": "deployment-world-000062",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "cf256d4feea5611860ec77cac6e365191900f3296e09ef8729f418aea9c728bf",
+        "05ea57b9b3a129f5278cb5eae1ad3d35a5332cefdc4a5395cd0e7c6060bf9032",
+        "e6c9799ce2ec8bc1fd08746e069e86ee341362f870685a0430f0ec59920f2bed",
+        "2a821f56ddb18aa6f67ee00a90129faa7ab550e61040f5b548bb15aa99a2ff93",
+        "8a971e46a3ae6410d226d1f617357405ecbebdad09c0cb95227837074ab1a744",
+        "4d1621665ed8ebe9b4e8a63caf3f001b9a9067842d99a3fab5f248a2acdcd116",
+        "7dbfd6373bdf61e862ad3405284d5bf2442e94b7749e3e2c8cdfdc8b57cfbb92",
+        "72616e1baa4bcb3ef0aadf350d2dc8742ff818625418dcebca5703efe13c9084",
+        "81330fbab805b3ba69e49890f48f34e1895ea2861f9e504f63c2938ba15d95da",
+        "5996abf28e39bc458c738be9608ab3e52769aabc5c5991337c53d1e809bddde1"
+      ],
+      "seed": 628209581,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 1,
+      "group_id": "deployment-world-000063",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 81,
+      "scene_sha256": [
+        "bf139b23d2c461a93c7d572b509fc47455048d4a43fc44a36f09a099e849f177",
+        "18b0c42db477164f614f5f0bd5cb21e0e5396283cff667fd6dc612c3ac72e534",
+        "4cd8c5909b0cc6ec7560cbba0d67b69bff9bbf692ce88e7816a93da97caee417",
+        "ee4cd977aae5c5b45532948d627ac9a34e051a9f02250c124deda8579f05e0ab",
+        "5bf3fac2f11870715f72fe74ed323a2b96f3dd2c129db226f0b3d2a589ba26c9",
+        "da35b3e29baf76adea54a8a0738103fb4e313bc228b6ab224ba9f435d03193ed",
+        "a41933c1ea7969fe01611fd14e83785196121354ac7003b31d2a150be129da66",
+        "eb6d9119492eaa918e8a3eb2e1cce11e70501cc1b446afb875b7d95ae1ae859a",
+        "63de38687ece62a4002b85df13337f879b4338abeebc0e1625442d49c357fb43",
+        "5d109566bbe7e03b6b713abc5493f38fa9e0e11f095d095548bb8d244b08fbb4"
+      ],
+      "seed": 214759875,
+      "split": "test",
+      "unit_cell_obstacle_count": 81,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 2,
+      "group_id": "deployment-world-000064",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 4,
+      "scene_sha256": [
+        "eaf2b452f1d132328c0f03e296b5b4a8675336b61d7a361952b0fb6a9f72cca7",
+        "31c386d63893befe96b5bae73b526f27c0a0a51596d3c50c9aaa1eebd555fe13",
+        "6bbddf10ef78bb4472fadfaeab51f816f447fa1ec5d42f1cb27d0ef94414c484",
+        "6c8b5c2f64785038d06cf7ac2ed18716fac07846df34fe5cf84f73387dbefef5",
+        "ee828993f2e17e0aa69e73d77b8b843af99bcad8cf0d55fb1d4cfc448fbf6f33",
+        "d9357a3c9895ccc9d5fdce66f22114fc6e9251fae9ce8ddfd347ca0fa7d22b0e",
+        "b0659d66062b73b6d193866f6e405d7d18eb7b030f60c89c7b196e17c3eb23cf",
+        "c6ae209737ee47d3995e09bf902be265d65ab04d9d26c8fa895dcc471c4a426b",
+        "98016c6270b6fb3d62a90ddb3b3814bef736f060c219e8b681ddcc5fc3e9205e",
+        "02a994b47c0551787a52eb855fdf653d467f6b7f33ae8658957a31f0d2d6cd4d"
+      ],
+      "seed": 481119362,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 3,
+      "group_id": "deployment-world-000065",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 104,
+      "scene_sha256": [
+        "d896273e38e0ca3f05f0d698920a3b4501b8c1924ce7de6d53a727b92a6a9989",
+        "d08f57aa54f6d2b4e65beaa22e8e83d8f2c9178fb22195311cf3efa3960fcd07",
+        "3e5cc374a8fb433e7838a5def6bfc8ad3c7907ed2cbd3ab62b9cbc2746efecda",
+        "a6c910b269941e00d33ea890d0ab4b2d25c8bd3aab64196fd51e5c2c225f9ef5",
+        "bc1300f796524801a83d6c9166e2ad275d3385fef19aa1dc97d01f2f98fdc4df",
+        "1ddc79ca3679c4d017ebc54caee9eb1e7c4afcbe4f90a27abf8d394e895bf69a",
+        "fc18beeccaa5a74abcf523b5fad073d9c98d09b66a67a4c5def2f168063df65d",
+        "a03097c5b12e18103acc363d2da0f33258d964b127f52d44929b15fc31203253",
+        "282b44313e2954e2eedc033d6bc7a4659b7f8741f6c922cb799b3d10174e98e1",
+        "999cd5ade510a42d9944fceb527d771bc0f37a9a1243fe976641fec24fc72116"
+      ],
+      "seed": 40548591,
+      "split": "train",
+      "unit_cell_obstacle_count": 104,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 1,
+      "group_id": "deployment-world-000066",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "481efdf1d1453c7b3dcca50d597659fc95b9ae26e62a7074dd2178367d7ea09f",
+        "40713ad986c447a3b33c7666a3c51804c552ba979d9122e1d6d719771a0622c3",
+        "e086ae5bc856106939e420b2fa7b001c95b98b8a04bde5a52ac047eef8aaf90d",
+        "ac8f116e1ba15de14a4e6a8b771dae3089347929065f5ad53d92dc13239d77cd",
+        "47072bee78a713fc69b1047912d9b6ab15107de8e469d403afb7ebb2c9b3ce8f",
+        "b41e122b9b1f2668ac380385f392992abbb6636243ace461dcf53932c684f6dc",
+        "530158191270d200be4c29ba748ff0bb9b656c8cc190bac62771d96d01671252",
+        "6f01779cfd55103dba72129b185042598ea60ab95ee09dc2b2dd4660ca1879a8",
+        "a7276737867335d895748d616637bc8299adf641d7fa79e32f6c8de58462a7ec",
+        "9b216b1fed7d39dd595087c53a0794404a6976bbc7bfff4bc28fb2e7930bda33"
+      ],
+      "seed": 313380524,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 2,
+      "group_id": "deployment-world-000067",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 72,
+      "scene_sha256": [
+        "3762ba5c63cccde67a5f53e07f55d59c0036053f3c976ecfc7e7cb3efa1b2d1c",
+        "d9cb497f941b4126d35619d5055cffb439244a322b5e6687187690bf0f1059cd",
+        "5dfb0ac1573dfbf91a16b06cae4aeb2b42eb2c095d475387c09a2f00dcac6372",
+        "abed4710a869a4df8177e351513bf7e1172f9a88105abc30c9d2a7d76aae3a07",
+        "5b5d6b2227ee846309d04989212d26104e308801167e4086475894165cc4b4a5",
+        "d2ce1d6f5b3fcf5719dde2a7675d4e6ce096dfce9de5f8690b38373ec2c75d1f",
+        "fe072fda1dca94184cd68c1eadc54f03672c6e10ee4a50c08cc9705f1698cdf4",
+        "3fa538b09d5e1c7134cf05890831147fb071c6ab8db374a206405389ffc16b0a",
+        "bd23dd38786b30911600ecb0b4ae82c429858f38cb7d169d821239b18266ac4c",
+        "52918772c368faf233c802a840870d243f894f5c0aaa813a58b9737426bf5f8f"
+      ],
+      "seed": 675324547,
+      "split": "test",
+      "unit_cell_obstacle_count": 72,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 3,
+      "group_id": "deployment-world-000068",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "ee9d0e9aaf430171d060949e3bc7e1be44d6dda0b7c5fa7759e1dacede0e7ee6",
+        "51cc10eeafb9755a7490588050dd3827524fc641fff9079e30d7d30ad5202793",
+        "29acaf4e9c5bffa92d3df79814ef5988ddd3abf151e3cd4a200c28a5c87bb58b",
+        "36504fcbea1897723fd042d0fda4df5200b657fe7435b8fd166b0f2e0f5af6bd",
+        "4568b5b4fef6df1d5e787ff3aad9d564aebe06f93bb303ce6c86a39a649d9858",
+        "9b1f8ad1bd78b62ae00eb8d84c0e21ea2253a14de17644d75a2f1dc400fbe9a5",
+        "03f47b66545912d098cec09b87481003b4d5179b05d650495b6fab4c99944215",
+        "aec806f0c8d2714440b923efab0cc476a99a35fbc44e1bf26cf7c8012394da59",
+        "3fc153f8761227eb89255b2f2c679a9e1fac33523953327d2eb80c6f07622ece",
+        "860ba0846b5cc7008fde2e6a2987a4691f25ae0802cfa85477b7c5445fe9426c"
+      ],
+      "seed": 909017051,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 1,
+      "group_id": "deployment-world-000069",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 82,
+      "scene_sha256": [
+        "2207104de964f6379f0b94c1ff764377412c8a9b8790ccf34e36cd04ffa28128",
+        "adbe5817432abbff4c0e5c23ad1d1534f62088c7b76d7dec7cf30a948e24b381",
+        "23f8e4677c5b04a6da16858c2e48f99abd4ce9c078324d1a9bee9d90db76c752",
+        "79a4a4665c12a6f9f14e50a3150903d23b7a133e3d89c9ee42b1bb57f6c03a3f",
+        "87b832205eda8ae62cb255797fb1ea1230ee75cf40be5335ec6c438648ad0931",
+        "7b6e688c8d872f8ef4c76ddedff6da94ee33b484766f654477fe7918091dff35",
+        "c6d48a7ae649de81b37270bb3dc995bb10e4195d17eb4b74daedb72aad814f45",
+        "a6c5b799b61f976bed205121ad6c3fa6561fd3a3193947892953ad1ca2d883eb",
+        "19a9714ccdba89ec75ea4a241af4b4156f5efecef03e4a507ec3bbb7d0029d7c",
+        "d9a97ca44004dc7ac066171f1afadb40da98bf51340bf70bbffeaf066972593c"
+      ],
+      "seed": 2010303289,
+      "split": "validation",
+      "unit_cell_obstacle_count": 82,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 2,
+      "group_id": "deployment-world-000070",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "8afd9d59a26fd82a18dc18e28a96a3835425566ffb24aa63396f9c6bdd363953",
+        "2596fcc065e01aedd492ac3eeceba29552048ee35c000eb620d61e6b4827e499",
+        "790b3936430fb165eeafc2acf38dac9d49624719e95c16d9b30e670bfc1e00d3",
+        "d424232a62157012f06d60eb50f42e94b44914eeccd7e92570da6f31c1851a35",
+        "61572e71e429d87c73276cf1dbe2babbec805e1f696c7cf935dec3f7c52e966a",
+        "7285a4fe46d4dc434b3c874dd1637f0d630d3aecae3c80b8ae297ba636617cfd",
+        "db15521702c088b165765d046ea07ee9b128fdb5c4a3ddefc2bd020cdcfec45d",
+        "c5cb6ea959209946b12fe327af53b5758778b543d6928024e7758bb7da7d21b8",
+        "72eedb3c3c4c8165345ac9dbc4d19e8fb419642d1758d0b60a5078772ad5fdd4",
+        "446c92c1a3ac3baede2e21276b3e7067d165b8dd29c27bdd51f81283bd3d6d63"
+      ],
+      "seed": 1005008567,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 3,
+      "group_id": "deployment-world-000071",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 76,
+      "scene_sha256": [
+        "dac2cb3ca542c049ebd6f7dd46fc915df5788d93fcceeac6bf514722fa62ddee",
+        "fdd9a01456deee72c5a4f83b90eff04ed2b64e5f36bb330c2c78c4ecdda43af6",
+        "d637b752cd926351a22d485755ca7beb6af300921b95b0455718834075e5ef86",
+        "488f702944deb60e863745c88cd78f1b0ce06ca6e1d2260e794085c0d7ebf6a3",
+        "ea88aa50b10ffd88637d3da398eab126a0cda4a2ee5cdf6065c972268fc9e0fb",
+        "d2df2e4165a830eb9bb4228740f34acda92a025ba732b1ab796dd6f98ef76ec2",
+        "8393ac7b7ba88a64a8d11f064c5f1df7b9f0f51caa1c334ba8ba8a30337687f2",
+        "7b6c84d9ad79f9d2b41c1d6c7f1b70f2e764a710c53be5c4ff802dc51b05fa59",
+        "beceec07fb90ae6bd4a2fb963b95452a8b77310d6dd21f78f7d2f16dae703830",
+        "e43de9113619e5839cb1b856ecc90ef02dfedb18f9d99b70dd0db84eb80223ca"
+      ],
+      "seed": 2088293540,
+      "split": "test",
+      "unit_cell_obstacle_count": 76,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 1,
+      "group_id": "deployment-world-000072",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 4,
+      "scene_sha256": [
+        "0ab5246677bf8e3e9ddd692e9cc8addd5c219a9f7719e05da6f0d8c3e585aa0d",
+        "4b51c2905e8768a5679cec85c8712c3a478b5862f4d423cfee21230b96bbfb34",
+        "741d6c172f1a8da4aa2a5814295265c704dc0e6c78bcc79364000a10512fd84f",
+        "aef92a2bb885c61a6737b8f7c4319317c516174ce4c70f0498740548dfad2d6b",
+        "8723532644d00bf35c7e9425389b638e9e898bd3b5324d6080dca3607d83f3e2",
+        "f15a09887cf788b0b2dd47892bb1e2fb6df7c305e6932b13d27854395d8dc791",
+        "e882438a2f3a563edc4434ac924121d6ae857c541b59724cc114f9bcf10c3744",
+        "dd37e55d87400c8c688d0e9495bed8c86aef6894158304b2e333df340132b183",
+        "6dc381e8b71ab04588b6425eb2f38c3ffc3377ad70900cfc5e0b833f4f879ec2",
+        "d64e7e3db86b833ec163fc95279b05852d99ad2dcbeca326202b2f4671c9cd3b"
+      ],
+      "seed": 36094498,
+      "split": "test",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 2,
+      "group_id": "deployment-world-000073",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 75,
+      "scene_sha256": [
+        "52faba0a21ace2d4a48b25106433227b99741c7254f97d79b21795caa253820a",
+        "5fc1a2b31bc51defed17c9fb42734730deb07d5e1c1684f201f265b3d3aa59da",
+        "e41a447792b5fb7e450d26f6f1f7d099e471231dc665d25f44df4f36a954599a",
+        "4549e2e573be08b522355651162542d0e0a27e8672220197198ae6673d3c9570",
+        "0ce16b31fb14b7d361e0a99269a11558f7513f1ff35580fd3427a081c0e9540f",
+        "447679d98626d1f00e1262d36c34cce480ef91a861d44ed2e708d33ddbbbcb8d",
+        "107f93b1badd7d8656689ebe6f6c4bec981df38481e38bc3e8772234f9cb4052",
+        "20bd231919461ba33e4da9b19d0a01e064fe2804c064b20728ca896ee54b08cd",
+        "655e693200069f162da8f7bf01104aa8812233eff9e8e2a68bce2726a5506090",
+        "b3053774d50b1e49825b241542d38c03d0f685239812f416163db886eeb925b3"
+      ],
+      "seed": 1225138497,
+      "split": "train",
+      "unit_cell_obstacle_count": 75,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 3,
+      "group_id": "deployment-world-000074",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "84bfefa0ca91ab954a49c30bbc0945cc2519ce01f0cc355bf260f38d59d3a1bf",
+        "1a83d71d7097584c5b9c7e8c9dac26a4f8694bdd547660cba3e7f87f7c11a939",
+        "0b6b5f8508a55a7ade4a2bdf1d742d10a5d4ae802de5e3ae0327ff835f83436c",
+        "c0be107f3cccb887f015560ef669c310ba6afd804e44538a430e074192c51862",
+        "632683bd9a05933cd6d0106f428e9f0f8b4964c98ca57d0c60d58367fa9da6f3",
+        "68132f8a28045be2caae556f1a8c2a94f1968e94e8b646132bf22692e72e3d18",
+        "5435778401debb3447e5364b20bd12b8d92cebdcc89ffc72da011a5f4f40bcb9",
+        "0735219361773f24761a0273ca6c7b1ac36ddafd0d5c0dd5ca8e6a167a45fad4",
+        "4b53037bfad48922ec175f675612cabcdb94e09e090dd77de74669c3ab19fe94",
+        "4f516dba1ee44293b76a1e764b333f5369dc0a6d0643eb2b744a3cd3c28443df"
+      ],
+      "seed": 1378140741,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 1,
+      "group_id": "deployment-world-000075",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 95,
+      "scene_sha256": [
+        "b6ed933da8d75755e451e28628ffb555c6a37f05fb84f6392840c012ea201ffe",
+        "9eb3fd19be21af96a7efea3eb8be6aaf1cb5772614974e81f5bec7def07e5e55",
+        "434268a8268642180fac797a3027ff79634eb5998267461a30865a0fd4ae4ec2",
+        "7df5c53b92f7512f746371da6e52154e7169d0b64f6a3df8db8bb5fa5e3c1d46",
+        "715527ebb64dbc0d19f96b5c61f875cc51cdf123fdd7558e5febeae684b23779",
+        "a64bfa5d9744d2b413e14b939e68fb457d8d2c988a9df10cb58444c683077852",
+        "b9a2610a2d237da3ca38ccd0ab341aabea80cee1d12ea2c54af54359689c7d53",
+        "b5656c3e97394e8bf87cc9045c5755725bfe20028014c73aed70b8e3f66fb2ab",
+        "a91c71ca99c0fef658bd7b959f3650b29218d978100687c2bffacda8e13b4790",
+        "3e8e7b6ac6da95698cad059eaeb46ca717f57e24b9db0c607c9f8e21c278584c"
+      ],
+      "seed": 1778469287,
+      "split": "train",
+      "unit_cell_obstacle_count": 95,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 2,
+      "group_id": "deployment-world-000076",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 4,
+      "scene_sha256": [
+        "f8be7b9b63ac42b751f91879fc141093038559dc2383abbcdda2f12a43117425",
+        "39c779e39a65708d05fd5a9284d96f9daa23da45d85c31681168ca4f6353794d",
+        "5769f2398c9a111c26a22b0bacedebe3cfe729cf6e7e2e45aac5fd720dd9c04c",
+        "ebe606a03dea583e5a3afaf7f48dc0a52b1aaf0fda53b97f73641adeef4ab290",
+        "dcb5133783bc82dbcfdeb80873a54c3c2cb481fd046910dd244df2cb4ea38ff0",
+        "9e6245f2c35c9b22fcf36fa892716ce56d4b99f1ddaa7f7ef8ea292fe7ebb741",
+        "bb7df85fb160cd781a084016d673cfc0779bff766b5b66edf8c062439d998fea",
+        "430e7e72392acd8ce13b0a637a0ca8200b4534185ce87159f618e402f3c711ba",
+        "05a53595df158ba32891a23a72bf3bcc6a24e7f4a568bc8d74a0917f8b09dcae",
+        "d08d3b0cd28cc8e42a1236db480426715d6b641b1bd70e81cabafb7250219304"
+      ],
+      "seed": 1490056791,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 3,
+      "group_id": "deployment-world-000077",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 110,
+      "scene_sha256": [
+        "2320982eb8a2945d19c7f653a0da4a09c4a57738aea16e6fe1e2523cf27f84d0",
+        "0e92fcde7c2f6d3d64ad67f79a2f51185f461554e7c099789fa3557df18890ca",
+        "6b83383ece4bf752ed84dd804d8c34757da0ed594b511f1ddfd872d520655d78",
+        "9fb61ae050b205db28b7942b1ff2aa54b1da1edf0e406e26d771d66f41a0be34",
+        "4af5617231d999f9f8fc5f98f46a2e1c8a96ec208f6610d658fd73d80e49ea2a",
+        "d9dee1ae7ef99f88a6906b5bc1b304b0e0a8c5eba3ef26326a6df16bdd5895b5",
+        "9850bcba994f870a9229adedb44e599c40bdb06f0cc4134d35a55ef08843456f",
+        "70cf5d35b8e3b7fe71aa28fd6df26677fc43a325a8939a9ab619d4a34236d181",
+        "293e9564c853b2c06ed6b95c8b53ce3917dbd8cf13614438d9f053edc34e0a2a",
+        "8c0aef3ee6091186f2f559eeeed2520415fe3b04023b22aef173df0fc431d390"
+      ],
+      "seed": 1580300363,
+      "split": "train",
+      "unit_cell_obstacle_count": 110,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 1,
+      "group_id": "deployment-world-000078",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 7,
+      "scene_sha256": [
+        "e16437a002c9952700acd5863a58d0ee234dad015aca2684e65f7134df66d715",
+        "e44718fb94c10819dfba40b6d4ef5afce52c5c7ce0b5b9771423f94902060b26",
+        "a9dca013c1127dd9353466995031d7f7b86f6234af6ff78b94b9182c42f7c6eb",
+        "22ebfa5f63dafa93ed7f84f3156041f0cb49ac659080c8bf48a01676df4af32d",
+        "bb556ebfdb404a1a4b093dce69e38f4fa091bf46ba874f2eacb571885c3aff70",
+        "332c9fbb7792adb990e33a8cd116d4625bcc87031bd11fb6a3e607d8b2288d44",
+        "c2facd4ee63b373ceb973ec3d99f9ee237c9e61eafdc25c4d4081434a9139038",
+        "f21316a0aef31058a5a904ee99a69e5fc840adac3e7a3a3c0a1cf6a83ecffdc0",
+        "0d867769a6cddd0f4891120adb6d631056331fcb7d71e20c1a219226d21512df",
+        "cf3de69a503a1fa6c33d682bc29c2f7a15b16d46b2966136083615db7f7d28f6"
+      ],
+      "seed": 1576889360,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 2,
+      "group_id": "deployment-world-000079",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 66,
+      "scene_sha256": [
+        "851103c66487595526ac915cbc0a5aa8ebac6fddfd4ec115ff4eff315952be71",
+        "02b459f67a4e1da9d83da245cb82e1765bcb4b845d0f3f66532a5e66ca5c2936",
+        "a8005520bafe35b8daef65cdf10e5fe39518b4eea3a9ed90a697c0c7d7631a56",
+        "07688b4b6b6be47968bbb3c8ccb3ea9aa9f563191a72ca0816fd7b68f17459af",
+        "c7363c487021689bfc41876a0ef4f39434fd98433227c2b2e62bcb8e41348c1a",
+        "b2bcc29d31c51a17e3d273e514a85ac8f4618aa4c298f22c36a36a9a5543d05a",
+        "35c6fa7eae61ac7bd9f745d8f147b97e7e68bd605d3e3a8fc6519e07e53f30e2",
+        "39e9cab444b6c2d65316cc61f4bd9120c1d498e644a78cbe5f59a895e9e6f90e",
+        "63dc8136d0ab5a7cb0406ec1c55d0932cb529216bf8054990072e0c1ca114e42",
+        "05ab5a85886a71796eeb2dfbe96175983af9877da2e7ed9851dcf47a380a7f2b"
+      ],
+      "seed": 670393964,
+      "split": "test",
+      "unit_cell_obstacle_count": 66,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 3,
+      "group_id": "deployment-world-000080",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 7,
+      "scene_sha256": [
+        "e58c459c9e62c4f0b3a5310ddc5a516f2e1cfad6db713a7dd428a5460b45723a",
+        "25447ce428496c23a5edec9dafe15c6200871e822a873aa1a622d747439866fc",
+        "649d59fb20b843c8648c84138d4738b88841a9ec2c9bdbf2770365cd2f07f62f",
+        "6e9dccd609ce04b621c0a8b437305f9e5a2ebd3ce3ab2b2d6d1b03497a634ed2",
+        "79c13b07c4c19ab20d20b46d99f4cfc2ef346188291a553e97e421af8055012b",
+        "053829b5e3f541ce59f155d0d2d6cfeaa5889497828f0cab247e59c4027b55f6",
+        "addad3abdd3ed764190e5e6fbb8e7caa0d1dec79f6827b278c2667a0dbc90ec0",
+        "56f16ea35bd451f142b118733d87898aacab8baf0577fd58a857005b07777067",
+        "0add427509a3c7632628397021caafb63662faa572fa6ede1374476ca41f4784",
+        "499c3906730d2eff5708193439f75d1399a4183c8c364de9f823a20e23feaf6f"
+      ],
+      "seed": 157919295,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 1,
+      "group_id": "deployment-world-000081",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 107,
+      "scene_sha256": [
+        "5de7239f127939cdae3b1d09589aabcc54d71bbfa172105525ccdd2a4027189b",
+        "4c945ce6ddac75198915a2ccfa5c7f4738dd42e2f87ce1bbb3f39620e8345689",
+        "b450a6cd060061c3a603a3d119bb599f5fda88d38efa3c2b179449790ae58319",
+        "f12cbe777faaef077313529d9935f453d900a5c2a828d37fcfb819115058798f",
+        "0de6456de7546c1049a89fc311457bbe89eb964abfe2afe155401deff32260a3",
+        "53f302e0dfc692738895a3f2727956ab2cb9de588f2ba8f2faf6f5f9a3ac228c",
+        "9312ad477c8aa03354c695c58f4d9e44f365521175de48fe171d5246b4385b9b",
+        "b155ef73e7ef97e8afd287d24f51d6a9920163a4e6914aa7543abc56d899004a",
+        "b4e8808255f13586c05dda91944a57441f452ba5e53b882caafe5a01635bfd87",
+        "7f5635a8445313f1cc0c43c91c21aa46214bf517f804ab0e9ac3849a1d6f2a21"
+      ],
+      "seed": 809997203,
+      "split": "train",
+      "unit_cell_obstacle_count": 107,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 2,
+      "group_id": "deployment-world-000082",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "3f2301bd4e0297e1dfc10a00ba67e440409c8d010df844f878902a9986d817d8",
+        "89ed1035913b838687b3e612d7bafa1e22d57f421a83f980c4a0df04bba825f3",
+        "8999f92495c3827aa3f61d17fec9583479601ec31325854a01271aaffa81fcf7",
+        "447a932df3a649f65facec297b7dc33052b956f2da89cf11f90318c8b5fbbe6a",
+        "05f5f92b254b515db21c962d82f7bae66a98a2b609334a58a1df9e337cf403fd",
+        "3c1b265d182150a0e7bb447cc547358f7366207d16727ce61a5cb067437ae907",
+        "50d04d4cfbd646dfd0aded6a87972c1cce62ed1cba372161dff7a88d41086a9a",
+        "72628335b9f7061dc14adcf347b3b828d55c0211244b911b304c5c52b1b9e093",
+        "fdaa3a4cbf1cc00cf57c37485b23e0549f1aa45e872a1195be636e85ea2e71bb",
+        "0d683a02c149517d3ce8d91e70c92c7dca60b1667ea95f94b21f41d32e4eea0c"
+      ],
+      "seed": 814668120,
+      "split": "validation",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 3,
+      "group_id": "deployment-world-000083",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 107,
+      "scene_sha256": [
+        "5e0118b7082355d1e5d69a0a92405eb179e499d3b8a6a55068d88fe4baf4be17",
+        "e056a86c16a7e9c449a1b92fec3b58d03623788d461716b1e5255cad22db1ff5",
+        "1fdb13cbc0a5239a9c43cb33e7da6c6252e895f72cdaef1d1c19ea14858d498f",
+        "2365a2571928edc3f0d7e57d6aac73e4c0d4aa89d49182790a7c9b1dbc246ce6",
+        "84a5ada4803c2422ec7fad1b5f73b440da995e7c2cfad88655ab561d558bf035",
+        "2fde7516d58cc204e9e9494ffd27fc7ad4209ac93c5a1f68c180506cbaa2362a",
+        "eb230dbd5019a78e2b769e8b8f17ccbcc7df97a134d5055fbf01866cc7c01c62",
+        "92995615323738f16ead4ea55e3831f68d82cf26d846abf69bef8c153929d31e",
+        "485456eececc9333635e15d2f1856c2efd8d55ea69803ed65adfcdd1340979af",
+        "18d83acd7aa1852523be3d3d611f236889b17a64a4ae7afe8a93d87f6dce2f6b"
+      ],
+      "seed": 1054412050,
+      "split": "train",
+      "unit_cell_obstacle_count": 107,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 1,
+      "group_id": "deployment-world-000084",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "f3b2fc6eb7269a256ca2819eff78e91a3b9123493768d4d8864b11155db1f21b",
+        "094d436f6dfe734fb8e22563ebe14bc563986e3a39cba4aa530791a27c314c22",
+        "14a95e6c65c209196c54d7bc753823763937daba13c4418986950cb41036a9c4",
+        "e2097ea68951d32a3d393110b6467ddef669d4701694f3b061c3e6d873f52526",
+        "1765a56fb23fbf627a71f369cdebabbaeb44e6dced2c5cd6646769b4bcdbe23e",
+        "42875da1cea25a4a4659b527c1aaf4389b3ab3ab46473eefc2fc63b844222a21",
+        "399cb9f91126a55a79f828637cebfb026678f8421ab014d2556da8aa3b3af64c",
+        "8701bf07184bc55cab3c2e2e4c6b7165881704b87e680daf1acd23d1b5be42df",
+        "e40b8eac894701dfdd4168f331d824d416b35c6748f7b84ba86f7b0a7665630f",
+        "182f87289073fc551afefe14d378c3d9d9f97dc878af404c65ef76dfe7a3c149"
+      ],
+      "seed": 830484140,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 2,
+      "group_id": "deployment-world-000085",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 85,
+      "scene_sha256": [
+        "04111ac5eb82b79226cc9dc1b544f51bbbfddb5b4f897d4b252c40986f85ac61",
+        "78f7ee40c8d86608657d3ed12675dab76c9bb1d3773ddcec39b1891d581df4ad",
+        "a37e9b0e831a17a498f8cb2568df0029d1a77b914ed7a6cec860dee2c7c4e271",
+        "c5853100a6d4500d94790965ac024ea8652e12e29c040690294f51fbbf1630ff",
+        "fffe28786b85b7c651476b32288767c7f66a944526ad932d67257ead6f4d0942",
+        "a233f9dbef121b42e882f674ee743da23952aaf19bb7cea308de3105b5e1c021",
+        "d414e7e8a445683ba58d455d5aba9ff4449443d04c2fa6f07cd47d7eac74da01",
+        "9aa53c0bcd1c5ad302eb713aaba83cc2e0838aaddfd2fdf540062a19286cb649",
+        "d317ae9bee9a13c1871382563257b175099ddf6807c5a186a9c6da5c36a98ea8",
+        "2c29de58c535f562a9e7178c58b6fd2c040f6cf7da5382f2cb2d21cc31be6ec2"
+      ],
+      "seed": 449315938,
+      "split": "train",
+      "unit_cell_obstacle_count": 85,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 3,
+      "group_id": "deployment-world-000086",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "91bffa2e8d3f18dd81f2500ffd57ffed09be1f5dd2e5bf3e1432defe01067737",
+        "b1be16bbf71a3b7138f48866c77391cf96bc80c8942776dd0e78c011aa5b1608",
+        "01716d4946344f30d26fd15bd686ab3e0f8e04c678df207c4c767e707141605d",
+        "acf50189f92eca3dcf9350b81ddbb43d25207ba383ad686815fcb295ffc27444",
+        "a751093eb2bc185722e07c6181655d64eb1f74b59526a6aefef2584097c65dd9",
+        "afdcc17486db5ef7efa5e6ab29c59f4db7c1de501507c1d4db0c345131486600",
+        "129fb8a0548abdbaad25b03db98989941b090006a15842c89f4472fc2441ade5",
+        "890a8d35c9a68d5d48c12e893b4e860958bd4d1adddb8d95798803a3654f2f35",
+        "93b4676ee7383519db9616e807a915a7cb82f045911a78a777afb0a951beef49",
+        "410578a3b1c7ad6f53189e0fad37809bf039d9a3f5e6f7b73bc4c0d1e26a62aa"
+      ],
+      "seed": 1029708218,
+      "split": "test",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 1,
+      "group_id": "deployment-world-000087",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 109,
+      "scene_sha256": [
+        "622bc04f4f31c25c5cfd9f7a0a843a9982f248dd5da883c8b4c3f2b2ec98c26a",
+        "22843704bf1a8dc71ca9b450a9f6270b1bfabd88f30df9ddb38852884b8fefbd",
+        "06b289af836823fdc9354498178f1796391445233c94d9b5e635481338201f7b",
+        "baef05d218e423dc03d9a32fa30d031731a45fc80443edf77712c2effaade6c4",
+        "4701857b635251290369af4220d7ff1a91973f370a3357b1ffce569ef020bac3",
+        "6091b2afb14b9f03ffd58ad8cbeea0f043148cc22d749f26660f510aa3a75e3d",
+        "1a816b8036710e44f3f1d455b56514c81bd907809e0db9241c21d0c76d6fd63c",
+        "424d146955b0e2ed96058a12457ce0dc6a91e602b234fd07f7f5722ad7edeb4b",
+        "92f933a8a8ae55119c0893691671f3e93c38f51b7cf1aa725a97d25185d78f8d",
+        "62594064e5182c9f6f48179e1bbd5d82d5fb561a7095c51ff50408195a086ac5"
+      ],
+      "seed": 1837459139,
+      "split": "train",
+      "unit_cell_obstacle_count": 109,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 2,
+      "group_id": "deployment-world-000088",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 7,
+      "scene_sha256": [
+        "61cd3f6b31a09eb9b7385014c81aee4ab1d848476b35587611e08a64b6098b99",
+        "d879189b704b4c73c91ee6b32c7bdfdaec52f56b9bf73f675df5153ad819955d",
+        "42084f432422aa880b4894e200f9ec02b3e870d851f43898af593eaf35e9b427",
+        "9784f77d689a40f4a945ede9431c7de7d79e69eff645e46ca9499a201eb97e28",
+        "34574e28447703ccd80729b94caf68c255ae92a5f82e18d5e5400b5a7c10bee2",
+        "de45c8189e1e099eed1039a7a5159f0c79ce14a2cbc84ab97a6ae145af0020d4",
+        "458e36f72bcd203c590ab91da3bae7f631b91d26642074753ebb1356b8520576",
+        "f557c059ea20fb3eb1cff9d78933276486208e0ee40c2e5471815cce1ef599ea",
+        "d800b225ef7a281837b7cf872969fb9d9f05db88a793517f0617ce5413b9b042",
+        "9e31c991f4a7aef6b3ae8b20fc7ebd3a9debed9c3c018e4f40466acf3e6f804d"
+      ],
+      "seed": 303699557,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 3,
+      "group_id": "deployment-world-000089",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 77,
+      "scene_sha256": [
+        "621c071d7de4f8b316efa3185fb3bbb1bb99fbb501374241943226813405dae0",
+        "dbbfb3c466d2d4a5aa36baf779ff6362360e43b5f237a0005eb4fc35dcbe504f",
+        "e85ed5965daaaee2fe933b5b2b3a98dd1ca326b8ca9d38a0185771ef2fd2d5aa",
+        "f759da4d9b82fbca8648e2314b3a0b8a3e2959ff51984d69908a45e6aa24522b",
+        "92f8d24f588370295a6f22f1d9b8f31aab49a34784dccee8fcf24845a893a530",
+        "15963556d673d5c71c8ea0e06fcdef4b68ab470bb6864b05f29c36529303609e",
+        "9e4ef6e77e5b13dbe80ae3507373a9b05c98683a1921b20497dfb1208f229432",
+        "f077f33c3a4fa243e8e3422e150d41b5cb764bc8f9fda2066293f93b05d7fff1",
+        "9d00b8e425d3228650003d43821ffcc7c947a0f51f22e60a5ed56864974bd77d",
+        "654d05683041827971546fa7a60f1256115972a9c41f8785d8ac34570dca8d46"
+      ],
+      "seed": 8895002,
+      "split": "validation",
+      "unit_cell_obstacle_count": 77,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 1,
+      "group_id": "deployment-world-000090",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "5b5577eda7a1110123f924751604688dda67b90bb66987eb2d9e379ffc79aef9",
+        "7d365494df268d307ae051df874c1028f1c8d29e96203efbd1c32929638fad3f",
+        "efd08b554cd41fd3f360e0b3bfeb5349dc023ec9fbfb39a379aa3e29a66f0b76",
+        "95bc8bab1a7093b3a90391dc1d7f6904870ac8bccead76f17575b17dd126649a",
+        "f2b1d7576a3866a561d507cf490ac140b04741504e36f864019d0b2d598cac58",
+        "f0e3da76b20ef54f8a924659590ca438178f51b6c1c7923bdc17b10c1537f699",
+        "4bd23866217f5f85f41486cc0000e11a262da3d478c5278e3ba10a7e237be528",
+        "b6ab13298335db2111b3e5e98f9ad022bd3dfa8394e54bfa5f9d0c7ed6dab261",
+        "4b5c1ea8fed7432cec6497830fe0b5e9d97fb8af4c70af56a37310fa38ae8f2e",
+        "346653938fbbdb9113c9a4dc046d098040383f0e9996ab7f7df512c0393f90f9"
+      ],
+      "seed": 406012037,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 2,
+      "group_id": "deployment-world-000091",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 120,
+      "scene_sha256": [
+        "4d4785eef36088b04355694ae6ce4f888608b9420c328091c590efbbf80aef6c",
+        "7faedfae16c812e72e90d35004e3bf0aadccafec5e9161e9d189ea61f7fb3f3b",
+        "5db7cb65c993e10651228db4716bd793458c7033a1a7e4831e3bb36258fb8e96",
+        "375bab584e29830c674c3bc211e4bc2dcf598deac515f6e2eb11dcfec5cec1b2",
+        "a6886aeffa0539ba701b2eced3da7ff4f0f7ce37779496d9e502197bf09adc73",
+        "3f7b92149c9068092e2563a7427b071d9c3480eeb4233cf899da5d10c7d37d79",
+        "194e093883965bb75dc069c446514c5ffd572100f3c6637b7a6a07addb7a8292",
+        "746fe3d86467782bf275e960107b6bd6461a169581730af026c06a68fc50aa8e",
+        "7c8df8e3229024f7d80f0da5822bb7e4cf79545f6446c5d68ab5122193340267",
+        "3d5d7cd768ae5626e4783f5815f1ceb6c27f9b7db457ac9a18b97d17c932da23"
+      ],
+      "seed": 1594034299,
+      "split": "validation",
+      "unit_cell_obstacle_count": 120,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 3,
+      "group_id": "deployment-world-000092",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 5,
+      "scene_sha256": [
+        "268688afe62840db92cb7dab82f8dc86b40e783b5cd1e24d75290570e9ba4f09",
+        "a289606a494f7b9bd14984d6278c20c49e0ef2acd3faea7adb59ca0757d5f60c",
+        "7c477ca1c830d926cf5637eb7caa0ab9e14e95069b461fbe8a2209527069dd58",
+        "e07ae99b9f9dd647d8edc18862e1eb6860525861ef34db852220f5b418b552a2",
+        "b101219bca83bfd825f4b12e8e050ccc135544cb15c4bbbe83907c27b780caf1",
+        "b54db9abc53a7e819f423de1eba354f357808aa418cefc7a284861c59f91c017",
+        "56f21ff204629d51c8f2fc45d07c2ef50aa81dbed00174b100c096c5d339f46d",
+        "9ac275ea0c19b7435050b5efd825d75bb5591743c31c0c3505c75dd4ee3a70f9",
+        "4acbdbe4eba8cc65e5aaa7fbf93040b3c4e48f24543e2d18ab4247203c8ec21a",
+        "e2d92dbb2907a364cc5dc1796645edbf161328d07d70574d72802089fe105ef8"
+      ],
+      "seed": 330307959,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 9,
+      "goal_count": 1,
+      "group_id": "deployment-world-000093",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 124,
+      "scene_sha256": [
+        "6fb98ed62c3bafebfd104dda12d859108673835eb86a6723ed1e511f138a20fc",
+        "dbee714f2f6af2c421ccd2a68609d432c2dc4a6255de96620987315347ab23dc",
+        "6693cb643de897f0180f1f554cccfc0c99d433f6befaae3064e31ddfdb870bac",
+        "2b75ea502e0ab25e29ef65cf920d3060b4fbe1b1099a09abd1ca1afd476a3cfa",
+        "89dda95cbac0a4b43f2656d3286b07e2b8ac90bcfe28e18aaab474a23d4acfad",
+        "d8f0c5064a204bd410b4f87cf741b9815f121bd4ed3615a27c9d9896320f4405",
+        "86c828dee03d912cd931b274767ef1f84601ee5ae873a13f04f3c12767b66401",
+        "e756117b0c3daea82f365dc6a744d2b6818e15669d304c08a784091f389a7139",
+        "855209d6b0b47b9a901e1bb6e6198e4b8f2dd79141243d84379de42e68e8420b",
+        "cdcd2b543aaaa90d3a24d82bea67c4072484a9e6d4964cb0f7afadda524113e5"
+      ],
+      "seed": 17226909,
+      "split": "train",
+      "unit_cell_obstacle_count": 124,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 10,
+      "goal_count": 2,
+      "group_id": "deployment-world-000094",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 8,
+      "scene_sha256": [
+        "b944c0d639780bd0ad7d3bd5d9d20afadd16926a131d60b778694abcf5aa720c",
+        "fa690a04921415a3e3d402c71b4806f513296bc0debc7f67feda40c631a421dd",
+        "099bbd461636beb398123e76911cf435aba0193a7c1c3bc73dd49cc9afe2c986",
+        "6da0bbadca528adfe965ce9ace1ed29f8a7f8a9973db2ce858b4a238c8538b24",
+        "7fd6a1e8f62697f47e4f7734ecec41d51a5fc1722ff07c7ea9b124882a9962a8",
+        "00a7cb072456cbdc2c0f9171e14317678113ebbdc3dd58c50b487e9316097566",
+        "049e96a952e9917c04e2d73a0d3be936d29044dc0589f50476b98bc87acf0130",
+        "b45f9c32dd0a321117b536dd088df68caed76aa7935b1dbf98aef2f43ba80123",
+        "a5dca61466730ea0e9e3724da3387c57041a47048758fbba73950be3b7ea20b1",
+        "03ffa2bf828db6f9d82f7c2fd2b5fe138b604081ed5592e2d1867f867e990c27"
+      ],
+      "seed": 1652708732,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 11,
+      "goal_count": 3,
+      "group_id": "deployment-world-000095",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 73,
+      "scene_sha256": [
+        "85b1107d942d48b64fc74a619a6ad94d805ac8b5d3627052bf376a15db1edb48",
+        "74da8dfec14417dbf4ef1ce3a042256669a3013ce3689fb58645d5be0c41baa7",
+        "c003eaf7c6e2f8888f373a94acb15183ceb009088ed9cd7eb2946773ee320131",
+        "cf4904802a65dcf18345414e06c5119d4134046efdc7284cb9f98a0527340803",
+        "95a5e585261f56cbed58a66f3a3a04b15cd26ca25c5cf5d394957569f746b23b",
+        "7c470f92270b30f07c5646f0f37843d0dae80c8a61d3ed5299179bfad4083ed8",
+        "82906551e0e3836ab0aba7dc5ed4940db52fd30580dc35597012bc3d76ba4c7b",
+        "3b116008c15a9efe3bb1ff0f248e20592a95188ca991fe9f3e3066124c88dcb9",
+        "3c734257e0fa00a51a805cf5ca841aec0cc5a7bb6a7509f21a09b3c639c5efe0",
+        "1726e5c67afc7d208890da8e66e34468c701de24d9813dc2823c4b38406ac2c4"
+      ],
+      "seed": 717691501,
+      "split": "train",
+      "unit_cell_obstacle_count": 73,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 12,
+      "goal_count": 1,
+      "group_id": "deployment-world-000096",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "4cb0fd87d8e7f90af114f5f87aa2a9ee6fc9230e38c616dbdf2e40bf11275d0c",
+        "8a5a54feed0e642984cbe907bbd0aa572a89f5f2d373666dc472e452df08a4c8",
+        "49fcf7324be90e043a7d197be8af4cf8ee73a1e78944260c976e959083d9553c",
+        "ecf7bbdcab83ff72528076fc6efd0648e1becfc1e9f12acfe421806eafe44185",
+        "d28318c07e7c80050a48b3682b4951b771d235c9b273591e980bed5fc985b064",
+        "c82cce5dc757ae089802137ec9a9920ad5311f7f95a950a33525f061289393a7",
+        "3761623188a132392df5b8c28a6e9e3437714cf2aa0de9b1997de1e66db96569",
+        "8d29cbe10e059a9da769e81203cf3f609d8d939a5aaf2af10c71eed3e4d9e452",
+        "65553f75113d711782c85864529e5829150ae4a31af72c7dca822527cbf5b0d8",
+        "370d91c8866eaf1460328f15485feda67e95cc28d324f918983cfa0a42d3eb82"
+      ],
+      "seed": 1180518578,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 13,
+      "goal_count": 2,
+      "group_id": "deployment-world-000097",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 101,
+      "scene_sha256": [
+        "f1d59789904e2c3252da40cd597cdcb26d7aa9ca49ed53964b773b13598591c9",
+        "d9fb82eb396ecfb7fbf0a116a87d4f8792eaa489121278304d7038c30277e592",
+        "c367c170ccc502fb9aa75e1cd914f7c6cf45dde83ffe1561af49240c54c39361",
+        "757b4082d2126b008b704f84430e9f4f9d5b50715d2bce2cffa5f1f540983b6b",
+        "d2bfd688e262a986de8571b324325dded592a0b2d65609f58803445a2e5c10d6",
+        "ab4096b506f6a5281db2d38894d8992922e0343215630215a6b6cf4656f778de",
+        "d5d76752f0a2666f7c7eedfc1a7847452cb287f86adc93595e7c5730ff6ff1d7",
+        "0987d21ea226e43516bad4a1da48151a9d033770b73159ac9c5ec7fe5e8a94ae",
+        "be912fad1fff924a4c00482b55784f2f9a917a3a9e3adec06b415817b97f6623",
+        "2ccaf07f2123fafe1d3edb930acd82949db30cc90a8a0707839bd75329415737"
+      ],
+      "seed": 1942378156,
+      "split": "train",
+      "unit_cell_obstacle_count": 101,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    },
+    {
+      "agent_count": 7,
+      "goal_count": 3,
+      "group_id": "deployment-world-000098",
+      "layout_type": "separated_continuous_squares",
+      "obstacle_count": 6,
+      "scene_sha256": [
+        "aff59011325c107d0824effcfdcc99f64f64a145f9ab2c750e0e97909d07f355",
+        "7b48ab12db84e5f1a264b01c9983c67efffb7c7ba63b18379401ecb4d42bd67b",
+        "4c6ce61843fb1a273fd42d260e7a50cc4fd35f5e6b176dda0d12a302d9e2cef5",
+        "0253aa7bf703754952fd3ce0da5660457d9371db79e5a407d8746af2c2328dc3",
+        "bd612c2340c5e5293cdfc9d8c1ad5b29276009e98cb678d60cefe18606ccdcbd",
+        "88bab075f3b9c9989ebdd141a936055f2a0861b0a93d886528487294bb19ce5b",
+        "17d159eb8940bb34a0dbd2ed6b4e1dd99693ef396bfb95da5ffb8ef488287856",
+        "70abcff2713732899b60343ae3bd9a776b5166fbe0166d7c0c9c3279ea42b489",
+        "b94e8b70921022cc1a42cb088f844a10d795f4449c650b24b833ac4ac2597ad3",
+        "b2c2fcca2e0743e29f71ef15259fc5194c0dadfb06e067a2539d7203b7958349"
+      ],
+      "seed": 1455946807,
+      "split": "train",
+      "unit_cell_obstacle_count": 0,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 25.0
+    },
+    {
+      "agent_count": 8,
+      "goal_count": 1,
+      "group_id": "deployment-world-000099",
+      "layout_type": "dense_adjacent_grid_cells",
+      "obstacle_count": 122,
+      "scene_sha256": [
+        "e970ce3d0c3e87f21ced05c740a1322f93ee6eab2a2eae04a5b7930fc3127767",
+        "c38bd7a81b2e8705838ea25a3c347bf60f893bd6c0c2a2055ec628ece715f6de",
+        "02432b91f87bba093903162f0c1c00f42aeaec0eae427c2b35816bf24976d439",
+        "e79648fae7a71d524f5542402d513dff8949954ce4cd45be0fb21f22181f30f7",
+        "f8b1d9cca2062a99c96b3cc75993dc12b9025bedc69e329253b89fd6e5b32827",
+        "e91c46611f51b9dac646a1c81e9cd8e43c39393bd118459235a443b7757d40db",
+        "ed33367e9e1505af1389290b5f277e85c731df6247aacb4688736aef8f678edb",
+        "0b5120e48b2b07c5d93a3659303ca381c46de91129b85a1e8f206df62e73036a",
+        "2d58fe33abe542650ad6fd9978c5fd491a6e60b05f81a16ad61054ef6111769b",
+        "b6a9ef2742bc02d88154ed78588fcf0849608f577361533918e53a52357fef17"
+      ],
+      "seed": 1784333710,
+      "split": "calibration",
+      "unit_cell_obstacle_count": 122,
+      "variants": [
+        "route_nominal",
+        "route_speed_repair",
+        "route_turn_repair",
+        "mixed_wait",
+        "shared_goal_merge",
+        "crossing",
+        "obstacle_probe",
+        "dense_wall_context",
+        "parallel_convoy",
+        "mixed_safe_neighborhood"
+      ],
+      "world_size": 50.0
+    }
+  ],
+  "hard_negative_contract": {
+    "benchmark_coordinates_or_maps_used": false,
+    "required_exact_agent_positives_per_graph": 0,
+    "variants": [
+      "parallel_convoy",
+      "mixed_safe_neighborhood"
+    ]
+  },
+  "manifest_sha256": "0b85dd2d7893691a923fc947aa92350e445d541e32f44b0c8134404cbca3951a",
+  "relative_features": false,
+  "split_assignments": {
+    "deployment-world-000000": "test",
+    "deployment-world-000001": "calibration",
+    "deployment-world-000002": "validation",
+    "deployment-world-000003": "train",
+    "deployment-world-000004": "train",
+    "deployment-world-000005": "validation",
+    "deployment-world-000006": "train",
+    "deployment-world-000007": "validation",
+    "deployment-world-000008": "calibration",
+    "deployment-world-000009": "train",
+    "deployment-world-000010": "train",
+    "deployment-world-000011": "train",
+    "deployment-world-000012": "train",
+    "deployment-world-000013": "train",
+    "deployment-world-000014": "train",
+    "deployment-world-000015": "train",
+    "deployment-world-000016": "calibration",
+    "deployment-world-000017": "train",
+    "deployment-world-000018": "train",
+    "deployment-world-000019": "train",
+    "deployment-world-000020": "train",
+    "deployment-world-000021": "train",
+    "deployment-world-000022": "train",
+    "deployment-world-000023": "calibration",
+    "deployment-world-000024": "train",
+    "deployment-world-000025": "train",
+    "deployment-world-000026": "train",
+    "deployment-world-000027": "validation",
+    "deployment-world-000028": "train",
+    "deployment-world-000029": "train",
+    "deployment-world-000030": "train",
+    "deployment-world-000031": "train",
+    "deployment-world-000032": "train",
+    "deployment-world-000033": "train",
+    "deployment-world-000034": "train",
+    "deployment-world-000035": "train",
+    "deployment-world-000036": "train",
+    "deployment-world-000037": "validation",
+    "deployment-world-000038": "train",
+    "deployment-world-000039": "train",
+    "deployment-world-000040": "train",
+    "deployment-world-000041": "train",
+    "deployment-world-000042": "train",
+    "deployment-world-000043": "train",
+    "deployment-world-000044": "validation",
+    "deployment-world-000045": "train",
+    "deployment-world-000046": "train",
+    "deployment-world-000047": "train",
+    "deployment-world-000048": "test",
+    "deployment-world-000049": "train",
+    "deployment-world-000050": "train",
+    "deployment-world-000051": "calibration",
+    "deployment-world-000052": "train",
+    "deployment-world-000053": "test",
+    "deployment-world-000054": "train",
+    "deployment-world-000055": "train",
+    "deployment-world-000056": "test",
+    "deployment-world-000057": "train",
+    "deployment-world-000058": "train",
+    "deployment-world-000059": "train",
+    "deployment-world-000060": "calibration",
+    "deployment-world-000061": "train",
+    "deployment-world-000062": "train",
+    "deployment-world-000063": "test",
+    "deployment-world-000064": "calibration",
+    "deployment-world-000065": "train",
+    "deployment-world-000066": "train",
+    "deployment-world-000067": "test",
+    "deployment-world-000068": "train",
+    "deployment-world-000069": "validation",
+    "deployment-world-000070": "train",
+    "deployment-world-000071": "test",
+    "deployment-world-000072": "test",
+    "deployment-world-000073": "train",
+    "deployment-world-000074": "train",
+    "deployment-world-000075": "train",
+    "deployment-world-000076": "train",
+    "deployment-world-000077": "train",
+    "deployment-world-000078": "calibration",
+    "deployment-world-000079": "test",
+    "deployment-world-000080": "calibration",
+    "deployment-world-000081": "train",
+    "deployment-world-000082": "validation",
+    "deployment-world-000083": "train",
+    "deployment-world-000084": "train",
+    "deployment-world-000085": "train",
+    "deployment-world-000086": "test",
+    "deployment-world-000087": "train",
+    "deployment-world-000088": "train",
+    "deployment-world-000089": "validation",
+    "deployment-world-000090": "train",
+    "deployment-world-000091": "validation",
+    "deployment-world-000092": "train",
+    "deployment-world-000093": "train",
+    "deployment-world-000094": "train",
+    "deployment-world-000095": "train",
+    "deployment-world-000096": "train",
+    "deployment-world-000097": "train",
+    "deployment-world-000098": "train",
+    "deployment-world-000099": "calibration"
+  },
+  "split_unit": "world_group_before_proposal_generation",
+  "split_version": "sha256_group_partition_train_val_cal_test_v1",
+  "summaries": {
+    "calibration": {
+      "agent_positive": 205,
+      "all_positive": 237,
+      "graphs": 100,
+      "groups": 10,
+      "obstacle_edge_count": {
+        "maximum": 29,
+        "mean": 2.56,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "obstacle_edge_count_by_variant": {
+        "crossing": {
+          "maximum": 3,
+          "mean": 0.7,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "dense_wall_context": {
+          "maximum": 29,
+          "mean": 12.2,
+          "median": 3.5,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood": {
+          "maximum": 5,
+          "mean": 3.1,
+          "median": 2.5,
+          "minimum": 2
+        },
+        "mixed_wait": {
+          "maximum": 2,
+          "mean": 0.5,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "obstacle_probe": {
+          "maximum": 5,
+          "mean": 2.3,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "parallel_convoy": {
+          "maximum": 5,
+          "mean": 3.3,
+          "median": 3.0,
+          "minimum": 2
+        },
+        "route_nominal": {
+          "maximum": 4,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_speed_repair": {
+          "maximum": 3,
+          "mean": 0.4,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair": {
+          "maximum": 4,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "shared_goal_merge": {
+          "maximum": 4,
+          "mean": 1.1,
+          "median": 0.5,
+          "minimum": 0
+        }
+      },
+      "obstacle_positive": 32,
+      "receiver_nodes": 880,
+      "selected_obstacle_sender_count": {
+        "maximum": 16,
+        "mean": 1.58,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "selected_obstacle_sender_count_by_variant": {
+        "crossing": {
+          "maximum": 3,
+          "mean": 0.7,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "dense_wall_context": {
+          "maximum": 16,
+          "mean": 6.7,
+          "median": 2.5,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood": {
+          "maximum": 3,
+          "mean": 1.6,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "mixed_wait": {
+          "maximum": 2,
+          "mean": 0.5,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "obstacle_probe": {
+          "maximum": 3,
+          "mean": 2.0,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "parallel_convoy": {
+          "maximum": 3,
+          "mean": 1.6,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "route_nominal": {
+          "maximum": 3,
+          "mean": 0.8,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_speed_repair": {
+          "maximum": 2,
+          "mean": 0.3,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair": {
+          "maximum": 3,
+          "mean": 0.8,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "shared_goal_merge": {
+          "maximum": 4,
+          "mean": 0.8,
+          "median": 0.5,
+          "minimum": 0
+        }
+      },
+      "selected_obstacle_sender_count_by_variant_and_world_size": {
+        "crossing@25": {
+          "maximum": 3,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "crossing@50": {
+          "maximum": 1,
+          "mean": 0.25,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "dense_wall_context@25": {
+          "maximum": 3,
+          "mean": 1.8333333333333333,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "dense_wall_context@50": {
+          "maximum": 16,
+          "mean": 14.0,
+          "median": 14.0,
+          "minimum": 12
+        },
+        "mixed_safe_neighborhood@25": {
+          "maximum": 1,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood@50": {
+          "maximum": 3,
+          "mean": 2.5,
+          "median": 3.0,
+          "minimum": 1
+        },
+        "mixed_wait@25": {
+          "maximum": 2,
+          "mean": 0.6666666666666666,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "mixed_wait@50": {
+          "maximum": 1,
+          "mean": 0.25,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "obstacle_probe@25": {
+          "maximum": 3,
+          "mean": 1.8333333333333333,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "obstacle_probe@50": {
+          "maximum": 3,
+          "mean": 2.25,
+          "median": 2.0,
+          "minimum": 2
+        },
+        "parallel_convoy@25": {
+          "maximum": 1,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "parallel_convoy@50": {
+          "maximum": 3,
+          "mean": 2.5,
+          "median": 3.0,
+          "minimum": 1
+        },
+        "route_nominal@25": {
+          "maximum": 3,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_nominal@50": {
+          "maximum": 1,
+          "mean": 0.5,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "route_speed_repair@25": {
+          "maximum": 2,
+          "mean": 0.3333333333333333,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_speed_repair@50": {
+          "maximum": 1,
+          "mean": 0.25,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair@25": {
+          "maximum": 3,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_turn_repair@50": {
+          "maximum": 1,
+          "mean": 0.5,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "shared_goal_merge@25": {
+          "maximum": 1,
+          "mean": 0.5,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "shared_goal_merge@50": {
+          "maximum": 4,
+          "mean": 1.25,
+          "median": 0.5,
+          "minimum": 0
+        }
+      },
+      "selected_obstacle_senders": 158,
+      "variants": {
+        "crossing": 10,
+        "dense_wall_context": 10,
+        "mixed_safe_neighborhood": 10,
+        "mixed_wait": 10,
+        "obstacle_probe": 10,
+        "parallel_convoy": 10,
+        "route_nominal": 10,
+        "route_speed_repair": 10,
+        "route_turn_repair": 10,
+        "shared_goal_merge": 10
+      },
+      "world_sizes": [
+        25.0,
+        50.0
+      ]
+    },
+    "test": {
+      "agent_positive": 224,
+      "all_positive": 259,
+      "graphs": 100,
+      "groups": 10,
+      "obstacle_edge_count": {
+        "maximum": 34,
+        "mean": 3.58,
+        "median": 2.0,
+        "minimum": 0
+      },
+      "obstacle_edge_count_by_variant": {
+        "crossing": {
+          "maximum": 4,
+          "mean": 1.5,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "dense_wall_context": {
+          "maximum": 34,
+          "mean": 16.2,
+          "median": 15.5,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood": {
+          "maximum": 11,
+          "mean": 4.4,
+          "median": 3.5,
+          "minimum": 2
+        },
+        "mixed_wait": {
+          "maximum": 3,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "obstacle_probe": {
+          "maximum": 6,
+          "mean": 2.9,
+          "median": 2.5,
+          "minimum": 1
+        },
+        "parallel_convoy": {
+          "maximum": 11,
+          "mean": 4.8,
+          "median": 4.0,
+          "minimum": 2
+        },
+        "route_nominal": {
+          "maximum": 4,
+          "mean": 1.4,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_speed_repair": {
+          "maximum": 2,
+          "mean": 0.6,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "route_turn_repair": {
+          "maximum": 4,
+          "mean": 1.4,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "shared_goal_merge": {
+          "maximum": 6,
+          "mean": 1.6,
+          "median": 1.0,
+          "minimum": 0
+        }
+      },
+      "obstacle_positive": 35,
+      "receiver_nodes": 910,
+      "selected_obstacle_sender_count": {
+        "maximum": 20,
+        "mean": 2.11,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "selected_obstacle_sender_count_by_variant": {
+        "crossing": {
+          "maximum": 3,
+          "mean": 1.3,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "dense_wall_context": {
+          "maximum": 20,
+          "mean": 8.2,
+          "median": 8.0,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood": {
+          "maximum": 4,
+          "mean": 2.0,
+          "median": 1.5,
+          "minimum": 1
+        },
+        "mixed_wait": {
+          "maximum": 3,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "obstacle_probe": {
+          "maximum": 5,
+          "mean": 2.5,
+          "median": 2.5,
+          "minimum": 1
+        },
+        "parallel_convoy": {
+          "maximum": 4,
+          "mean": 2.0,
+          "median": 1.5,
+          "minimum": 1
+        },
+        "route_nominal": {
+          "maximum": 3,
+          "mean": 1.2,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_speed_repair": {
+          "maximum": 2,
+          "mean": 0.6,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "route_turn_repair": {
+          "maximum": 3,
+          "mean": 1.2,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "shared_goal_merge": {
+          "maximum": 3,
+          "mean": 1.1,
+          "median": 1.0,
+          "minimum": 0
+        }
+      },
+      "selected_obstacle_sender_count_by_variant_and_world_size": {
+        "crossing@25": {
+          "maximum": 3,
+          "mean": 0.8,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "crossing@50": {
+          "maximum": 3,
+          "mean": 1.8,
+          "median": 2.0,
+          "minimum": 0
+        },
+        "dense_wall_context@25": {
+          "maximum": 3,
+          "mean": 1.4,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "dense_wall_context@50": {
+          "maximum": 20,
+          "mean": 15.0,
+          "median": 14.0,
+          "minimum": 13
+        },
+        "mixed_safe_neighborhood@25": {
+          "maximum": 1,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood@50": {
+          "maximum": 4,
+          "mean": 3.0,
+          "median": 3.0,
+          "minimum": 2
+        },
+        "mixed_wait@25": {
+          "maximum": 2,
+          "mean": 0.6,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "mixed_wait@50": {
+          "maximum": 3,
+          "mean": 1.4,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "obstacle_probe@25": {
+          "maximum": 3,
+          "mean": 1.4,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "obstacle_probe@50": {
+          "maximum": 5,
+          "mean": 3.6,
+          "median": 3.0,
+          "minimum": 2
+        },
+        "parallel_convoy@25": {
+          "maximum": 1,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "parallel_convoy@50": {
+          "maximum": 4,
+          "mean": 3.0,
+          "median": 3.0,
+          "minimum": 2
+        },
+        "route_nominal@25": {
+          "maximum": 3,
+          "mean": 0.8,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_nominal@50": {
+          "maximum": 3,
+          "mean": 1.6,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_speed_repair@25": {
+          "maximum": 2,
+          "mean": 0.6,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_speed_repair@50": {
+          "maximum": 1,
+          "mean": 0.6,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_turn_repair@25": {
+          "maximum": 3,
+          "mean": 0.8,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair@50": {
+          "maximum": 3,
+          "mean": 1.6,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "shared_goal_merge@25": {
+          "maximum": 1,
+          "mean": 0.6,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "shared_goal_merge@50": {
+          "maximum": 3,
+          "mean": 1.6,
+          "median": 1.0,
+          "minimum": 0
+        }
+      },
+      "selected_obstacle_senders": 211,
+      "variants": {
+        "crossing": 10,
+        "dense_wall_context": 10,
+        "mixed_safe_neighborhood": 10,
+        "mixed_wait": 10,
+        "obstacle_probe": 10,
+        "parallel_convoy": 10,
+        "route_nominal": 10,
+        "route_speed_repair": 10,
+        "route_turn_repair": 10,
+        "shared_goal_merge": 10
+      },
+      "world_sizes": [
+        25.0,
+        50.0
+      ]
+    },
+    "train": {
+      "agent_positive": 1800,
+      "all_positive": 2049,
+      "graphs": 700,
+      "groups": 70,
+      "obstacle_edge_count": {
+        "maximum": 44,
+        "mean": 3.23,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "obstacle_edge_count_by_variant": {
+        "crossing": {
+          "maximum": 7,
+          "mean": 0.9285714285714286,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "dense_wall_context": {
+          "maximum": 44,
+          "mean": 17.114285714285714,
+          "median": 4.0,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood": {
+          "maximum": 5,
+          "mean": 3.6285714285714286,
+          "median": 3.0,
+          "minimum": 2
+        },
+        "mixed_wait": {
+          "maximum": 6,
+          "mean": 0.7142857142857143,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "obstacle_probe": {
+          "maximum": 9,
+          "mean": 2.1714285714285713,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "parallel_convoy": {
+          "maximum": 6,
+          "mean": 3.9857142857142858,
+          "median": 4.0,
+          "minimum": 2
+        },
+        "route_nominal": {
+          "maximum": 7,
+          "mean": 0.7,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_speed_repair": {
+          "maximum": 2,
+          "mean": 0.24285714285714285,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair": {
+          "maximum": 7,
+          "mean": 0.7,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "shared_goal_merge": {
+          "maximum": 14,
+          "mean": 2.1142857142857143,
+          "median": 1.0,
+          "minimum": 0
+        }
+      },
+      "obstacle_positive": 259,
+      "receiver_nodes": 7130,
+      "selected_obstacle_sender_count": {
+        "maximum": 23,
+        "mean": 1.84,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "selected_obstacle_sender_count_by_variant": {
+        "crossing": {
+          "maximum": 4,
+          "mean": 0.7714285714285715,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "dense_wall_context": {
+          "maximum": 23,
+          "mean": 8.242857142857142,
+          "median": 3.0,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood": {
+          "maximum": 3,
+          "mean": 1.8714285714285714,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "mixed_wait": {
+          "maximum": 4,
+          "mean": 0.6285714285714286,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "obstacle_probe": {
+          "maximum": 6,
+          "mean": 2.0285714285714285,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "parallel_convoy": {
+          "maximum": 3,
+          "mean": 1.9,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "route_nominal": {
+          "maximum": 4,
+          "mean": 0.5857142857142857,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_speed_repair": {
+          "maximum": 2,
+          "mean": 0.21428571428571427,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair": {
+          "maximum": 4,
+          "mean": 0.5857142857142857,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "shared_goal_merge": {
+          "maximum": 9,
+          "mean": 1.5714285714285714,
+          "median": 1.0,
+          "minimum": 0
+        }
+      },
+      "selected_obstacle_sender_count_by_variant_and_world_size": {
+        "crossing@25": {
+          "maximum": 3,
+          "mean": 0.5555555555555556,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "crossing@50": {
+          "maximum": 4,
+          "mean": 1.0,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "dense_wall_context@25": {
+          "maximum": 3,
+          "mean": 1.5555555555555556,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "dense_wall_context@50": {
+          "maximum": 23,
+          "mean": 15.323529411764707,
+          "median": 15.0,
+          "minimum": 12
+        },
+        "mixed_safe_neighborhood@25": {
+          "maximum": 2,
+          "mean": 1.1111111111111112,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood@50": {
+          "maximum": 3,
+          "mean": 2.676470588235294,
+          "median": 3.0,
+          "minimum": 1
+        },
+        "mixed_wait@25": {
+          "maximum": 3,
+          "mean": 0.4166666666666667,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "mixed_wait@50": {
+          "maximum": 4,
+          "mean": 0.8529411764705882,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "obstacle_probe@25": {
+          "maximum": 3,
+          "mean": 1.5555555555555556,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "obstacle_probe@50": {
+          "maximum": 6,
+          "mean": 2.5294117647058822,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "parallel_convoy@25": {
+          "maximum": 2,
+          "mean": 1.1666666666666667,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "parallel_convoy@50": {
+          "maximum": 3,
+          "mean": 2.676470588235294,
+          "median": 3.0,
+          "minimum": 1
+        },
+        "route_nominal@25": {
+          "maximum": 3,
+          "mean": 0.5277777777777778,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_nominal@50": {
+          "maximum": 4,
+          "mean": 0.6470588235294118,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_speed_repair@25": {
+          "maximum": 2,
+          "mean": 0.2222222222222222,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_speed_repair@50": {
+          "maximum": 2,
+          "mean": 0.20588235294117646,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair@25": {
+          "maximum": 3,
+          "mean": 0.5277777777777778,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair@50": {
+          "maximum": 4,
+          "mean": 0.6470588235294118,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "shared_goal_merge@25": {
+          "maximum": 2,
+          "mean": 0.7777777777777778,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "shared_goal_merge@50": {
+          "maximum": 9,
+          "mean": 2.411764705882353,
+          "median": 2.0,
+          "minimum": 0
+        }
+      },
+      "selected_obstacle_senders": 1288,
+      "variants": {
+        "crossing": 70,
+        "dense_wall_context": 70,
+        "mixed_safe_neighborhood": 70,
+        "mixed_wait": 70,
+        "obstacle_probe": 70,
+        "parallel_convoy": 70,
+        "route_nominal": 70,
+        "route_speed_repair": 70,
+        "route_turn_repair": 70,
+        "shared_goal_merge": 70
+      },
+      "world_sizes": [
+        25.0,
+        50.0
+      ]
+    },
+    "validation": {
+      "agent_positive": 239,
+      "all_positive": 283,
+      "graphs": 100,
+      "groups": 10,
+      "obstacle_edge_count": {
+        "maximum": 41,
+        "mean": 4.35,
+        "median": 2.0,
+        "minimum": 0
+      },
+      "obstacle_edge_count_by_variant": {
+        "crossing": {
+          "maximum": 5,
+          "mean": 1.2,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "dense_wall_context": {
+          "maximum": 41,
+          "mean": 23.4,
+          "median": 25.5,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood": {
+          "maximum": 12,
+          "mean": 4.9,
+          "median": 5.0,
+          "minimum": 2
+        },
+        "mixed_wait": {
+          "maximum": 2,
+          "mean": 0.8,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "obstacle_probe": {
+          "maximum": 6,
+          "mean": 2.7,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "parallel_convoy": {
+          "maximum": 14,
+          "mean": 5.2,
+          "median": 5.0,
+          "minimum": 2
+        },
+        "route_nominal": {
+          "maximum": 3,
+          "mean": 0.8,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "route_speed_repair": {
+          "maximum": 1,
+          "mean": 0.4,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair": {
+          "maximum": 3,
+          "mean": 0.8,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "shared_goal_merge": {
+          "maximum": 12,
+          "mean": 3.3,
+          "median": 2.5,
+          "minimum": 0
+        }
+      },
+      "obstacle_positive": 44,
+      "receiver_nodes": 1030,
+      "selected_obstacle_sender_count": {
+        "maximum": 18,
+        "mean": 2.52,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "selected_obstacle_sender_count_by_variant": {
+        "crossing": {
+          "maximum": 5,
+          "mean": 1.2,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "dense_wall_context": {
+          "maximum": 18,
+          "mean": 10.9,
+          "median": 14.0,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood": {
+          "maximum": 5,
+          "mean": 2.6,
+          "median": 3.0,
+          "minimum": 1
+        },
+        "mixed_wait": {
+          "maximum": 2,
+          "mean": 0.8,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "obstacle_probe": {
+          "maximum": 5,
+          "mean": 2.6,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "parallel_convoy": {
+          "maximum": 5,
+          "mean": 2.6,
+          "median": 3.0,
+          "minimum": 1
+        },
+        "route_nominal": {
+          "maximum": 3,
+          "mean": 0.8,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "route_speed_repair": {
+          "maximum": 1,
+          "mean": 0.4,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair": {
+          "maximum": 3,
+          "mean": 0.8,
+          "median": 0.5,
+          "minimum": 0
+        },
+        "shared_goal_merge": {
+          "maximum": 5,
+          "mean": 2.5,
+          "median": 2.5,
+          "minimum": 0
+        }
+      },
+      "selected_obstacle_sender_count_by_variant_and_world_size": {
+        "crossing@25": {
+          "maximum": 1,
+          "mean": 0.6666666666666666,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "crossing@50": {
+          "maximum": 5,
+          "mean": 1.4285714285714286,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "dense_wall_context@25": {
+          "maximum": 2,
+          "mean": 1.6666666666666667,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "dense_wall_context@50": {
+          "maximum": 18,
+          "mean": 14.857142857142858,
+          "median": 15.0,
+          "minimum": 13
+        },
+        "mixed_safe_neighborhood@25": {
+          "maximum": 1,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "mixed_safe_neighborhood@50": {
+          "maximum": 5,
+          "mean": 3.2857142857142856,
+          "median": 3.0,
+          "minimum": 3
+        },
+        "mixed_wait@25": {
+          "maximum": 1,
+          "mean": 0.6666666666666666,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "mixed_wait@50": {
+          "maximum": 2,
+          "mean": 0.8571428571428571,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "obstacle_probe@25": {
+          "maximum": 2,
+          "mean": 1.6666666666666667,
+          "median": 2.0,
+          "minimum": 1
+        },
+        "obstacle_probe@50": {
+          "maximum": 5,
+          "mean": 3.0,
+          "median": 2.0,
+          "minimum": 2
+        },
+        "parallel_convoy@25": {
+          "maximum": 1,
+          "mean": 1.0,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "parallel_convoy@50": {
+          "maximum": 5,
+          "mean": 3.2857142857142856,
+          "median": 3.0,
+          "minimum": 3
+        },
+        "route_nominal@25": {
+          "maximum": 1,
+          "mean": 0.6666666666666666,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_nominal@50": {
+          "maximum": 3,
+          "mean": 0.8571428571428571,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_speed_repair@25": {
+          "maximum": 1,
+          "mean": 0.6666666666666666,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_speed_repair@50": {
+          "maximum": 1,
+          "mean": 0.2857142857142857,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "route_turn_repair@25": {
+          "maximum": 1,
+          "mean": 0.6666666666666666,
+          "median": 1.0,
+          "minimum": 0
+        },
+        "route_turn_repair@50": {
+          "maximum": 3,
+          "mean": 0.8571428571428571,
+          "median": 0.0,
+          "minimum": 0
+        },
+        "shared_goal_merge@25": {
+          "maximum": 2,
+          "mean": 1.3333333333333333,
+          "median": 1.0,
+          "minimum": 1
+        },
+        "shared_goal_merge@50": {
+          "maximum": 5,
+          "mean": 3.0,
+          "median": 4.0,
+          "minimum": 0
+        }
+      },
+      "selected_obstacle_senders": 252,
+      "variants": {
+        "crossing": 10,
+        "dense_wall_context": 10,
+        "mixed_safe_neighborhood": 10,
+        "mixed_wait": 10,
+        "obstacle_probe": 10,
+        "parallel_convoy": 10,
+        "route_nominal": 10,
+        "route_speed_repair": 10,
+        "route_turn_repair": 10,
+        "shared_goal_merge": 10
+      },
+      "world_sizes": [
+        25.0,
+        50.0
+      ]
+    }
+  }
+}

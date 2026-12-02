@@ -1,0 +1,59 @@
+{
+  "checkpoint": "outputs/runs/deployment_swept_hardnegative_candidate100_v3/deployment_swept_raw7_mh4.pt",
+  "checkpoint_sha256": "bff9a00e4563d77dd3b0d0a6219437ae36facbecd4964244cc1ecfe6e87c7d63",
+  "output_directory": "outputs/runs/deployment_swept_hardnegative_candidate100_v3",
+  "parameter_count": 29381,
+  "runtime_seconds": 1437.5028932919959,
+  "sealed_test": {
+    "agent": {
+      "f1": 0.671664167916042,
+      "f2": 0.8364451082897685,
+      "fn": 0,
+      "fp": 219,
+      "loss": 0.16551896929740906,
+      "nodes": 910,
+      "positives": 224,
+      "precision": 0.5056433408577878,
+      "recall": 1.0,
+      "threshold": 0.01356513425707817,
+      "tn": 467,
+      "tp": 224
+    },
+    "all": {
+      "f1": 0.677124183006536,
+      "f2": 0.8398184176394293,
+      "fn": 0,
+      "fp": 247,
+      "loss": 0.1869645118713379,
+      "nodes": 910,
+      "positives": 259,
+      "precision": 0.5118577075098815,
+      "recall": 1.0,
+      "threshold": 0.01356513425707817,
+      "tn": 404,
+      "tp": 259
+    },
+    "obstacle": {
+      "f1": 0.8395061728395062,
+      "f2": 0.9139784946236558,
+      "fn": 1,
+      "fp": 12,
+      "loss": 0.04532364383339882,
+      "nodes": 910,
+      "positives": 35,
+      "precision": 0.7391304347826086,
+      "recall": 0.9714285714285714,
+      "threshold": 0.701195478439331,
+      "tn": 863,
+      "tp": 34
+    }
+  },
+  "selected_epoch": 8,
+  "source_checkpoint_sha256": "a23284e6b3d617acc93ada3fb674b5d7c2770100c86e65b27d20ac21e086fbbe",
+  "status": "complete",
+  "thresholds": {
+    "agent": 0.01356513425707817,
+    "all": 0.01356513425707817,
+    "obstacle": 0.701195478439331
+  }
+}

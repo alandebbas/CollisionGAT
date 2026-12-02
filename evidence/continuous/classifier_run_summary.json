@@ -1,0 +1,78 @@
+{
+  "artifacts": {
+    "dataset_manifest.json": {
+      "file_sha256": "7e54d823be21743b108bc46b793e8e093ff51cbe629d20c5cf1f00e2f1c264af",
+      "path": "outputs/runs/frozen_continuous_swept_test_seed20260808_n100/dataset_manifest.json"
+    },
+    "metrics.json": {
+      "file_sha256": "35170209da2fc061dc808668e8c8b037f10ce2536b89d58dde3a984b727aeed2",
+      "path": "outputs/runs/frozen_continuous_swept_test_seed20260808_n100/metrics.json"
+    },
+    "overlap_audit.json": {
+      "file_sha256": "e61b63251f5f30536a7c160e3a8e5373b9f22c0529876973d3327dacda15ecc3",
+      "path": "outputs/runs/frozen_continuous_swept_test_seed20260808_n100/overlap_audit.json"
+    },
+    "protocol_lock.json": {
+      "file_sha256": "967c8d40088a04b68bff7f74130d5cae85c3723f298c673f9ba820bd474f1fe3",
+      "path": "outputs/runs/frozen_continuous_swept_test_seed20260808_n100/protocol_lock.json"
+    },
+    "receiver_predictions.jsonl": {
+      "file_sha256": "6f8321a57e867274d5e0eeb7beb9b08833fe8c0f4fe9aa9c2fa7fc59fb79d34a",
+      "path": "outputs/runs/frozen_continuous_swept_test_seed20260808_n100/receiver_predictions.jsonl"
+    }
+  },
+  "checkpoint": "outputs/runs/closed_loop_v5_fn1_pairselect_v3_e2/closed_loop_swept_raw7_mh4.pt",
+  "checkpoint_sha256": "2c47b9106d1d1c60775999f164f61dbb229ec4eeba39f03bcca2aa36e135298f",
+  "dataset_uid": "4300cb2b620251344d63958634304dd0cc4349e651e539201467c853e5e57b30",
+  "graphs": 1000,
+  "output_dir": "outputs/runs/frozen_continuous_swept_test_seed20260808_n100",
+  "primary_metrics": {
+    "accuracy": 0.9730653266331658,
+    "confidence_interval": {
+      "confidence_level": 0.95,
+      "intervals": {
+        "f1": {
+          "lower": 0.9421897777347572,
+          "upper": 0.9654484210396732,
+          "valid_replicates": 5000
+        },
+        "precision": {
+          "lower": 0.8907950464754991,
+          "upper": 0.9337112637943908,
+          "valid_replicates": 5000
+        },
+        "recall": {
+          "lower": 0.9988990724649396,
+          "upper": 1.0,
+          "valid_replicates": 5000
+        }
+      },
+      "method": "percentile_cluster_bootstrap_over_whole_world_groups",
+      "replicates": 5000,
+      "seed": 1059875332,
+      "stratify_key": "world_size",
+      "world_groups": 100,
+      "world_groups_by_stratum": {
+        "25": 50,
+        "50": 50
+      },
+      "zero_error_note": "A zero-error sample can produce a degenerate empirical cluster interval; raw confusion counts and support remain authoritative."
+    },
+    "f1": 0.9542193372053297,
+    "fn": 1,
+    "fp": 267,
+    "nodes": 9950,
+    "positives": 2794,
+    "precision": 0.9127450980392157,
+    "recall": 0.9996420901932713,
+    "tn": 6889,
+    "tp": 2793
+  },
+  "protocol_sha256": "d0ebe3baaca0cbd13a161671ef67098b0d2407f11aecce9ad1e57637ba321331",
+  "receiver_decisions": 9950,
+  "run_summary_sha256": "52b61b7ff6708ae35563c40ec70b261a412060ffc6a27e35dd9d74b60e7568c6",
+  "runtime_seconds": 870.1622188749025,
+  "schema_version": "frozen_continuous_swept_standalone_test_v1",
+  "status": "complete",
+  "world_groups": 100
+}

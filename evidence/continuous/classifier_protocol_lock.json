@@ -1,0 +1,72 @@
+{
+  "batch_size": 64,
+  "bootstrap": {
+    "aggregate_stratification": "world_size",
+    "cluster": "whole_world_group",
+    "replicates": 5000,
+    "seed": 20260808
+  },
+  "calibration_performed": false,
+  "checkpoint": "outputs/runs/closed_loop_v5_fn1_pairselect_v3_e2/closed_loop_swept_raw7_mh4.pt",
+  "checkpoint_sha256": "2c47b9106d1d1c60775999f164f61dbb229ec4eeba39f03bcca2aa36e135298f",
+  "dataset": {
+    "data_seed": 20260808,
+    "proposals_per_group": 10,
+    "split": "all_test_no_train_validation_or_calibration",
+    "split_seed": 88051,
+    "world_groups": 100
+  },
+  "decision": "agent_threshold_warning_OR_obstacle_threshold_warning",
+  "device": "cpu",
+  "edge_policy": "typed_relative_swept_aabb_edges_v1__analytical_empty_safe",
+  "expected_embedded_thresholds": {
+    "agent": 0.012037742882966995,
+    "all": 0.012037742882966995,
+    "obstacle": 0.378108948469162
+  },
+  "implementation": {
+    "environment": {
+      "numpy": "1.26.0",
+      "platform": "macOS-26.5.2-arm64-arm-64bit",
+      "python": "3.11.5",
+      "pytorch": "2.7.0"
+    },
+    "source_files": {
+      "checkpoint_loader": {
+        "path": "dadence_collision_gat/deployment_swept_finetune/training.py",
+        "sha256": "4aa47ccbd1c9b1231bdb3362aa018666a7d441a7852c31b50a77c17d38222011"
+      },
+      "contracts": {
+        "path": "dadence_collision_gat/deployment_swept_finetune/contracts.py",
+        "sha256": "6bc6199a480025c91ad10798382caa7ba1e2c2614c457a48ec5230395596b282"
+      },
+      "dataset_generator": {
+        "path": "dadence_collision_gat/deployment_swept_finetune/data.py",
+        "sha256": "bacff21b67ba01f0e38c5d70396a769ac9f82a7f63527dad2f0b289eabcda5ed"
+      },
+      "evaluator": {
+        "path": "scripts/evaluate_frozen_continuous_swept.py",
+        "sha256": "998e85d1c4c3b608056d5a37058b958d9b117a70f50bde40a5b29e04e0c0c8db"
+      },
+      "graph_builder": {
+        "path": "dadence_collision_gat/deployment_swept_finetune/graph.py",
+        "sha256": "18ef36191d2e7b41090dbbf745bda45a649a01b6fdcd739502b3e92ec17a4b24"
+      },
+      "model": {
+        "path": "dadence_collision_gat/collision_gnn/model.py",
+        "sha256": "0e38c472f23dfb0ba1f9deb786401fef96ca415e5c89f5a6bacd605a75d49599"
+      },
+      "runtime_edge_policy": {
+        "path": "dadence_collision_gat/continuous_benchmark/swept_runtime.py",
+        "sha256": "32b6f7aca0f2d0b96ee6c391485ea9fdda8a3339e609c13dd3ca7c9ca20c9450"
+      }
+    }
+  },
+  "locked_before_dataset_generation_and_model_load": true,
+  "model_selection_performed": false,
+  "num_threads": 4,
+  "protocol_sha256": "d0ebe3baaca0cbd13a161671ef67098b0d2407f11aecce9ad1e57637ba321331",
+  "schema_version": "frozen_continuous_swept_standalone_test_v1",
+  "training_performed": false,
+  "weights_frozen": true
+}

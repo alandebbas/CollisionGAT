@@ -1,0 +1,34 @@
+{
+  "acceptance_seed": 20263829,
+  "checkpoint_sha256": "597a9c687ba04c5a08b8af4260cfa8a0e4ce636ed75afde7ed9c06743d082829",
+  "joint_proposals": 1680,
+  "metrics": {
+    "accuracy": 0.9992826398852224,
+    "brier": 0.0007173601147776184,
+    "count": 8364,
+    "ece_15": 0.0007173601147776256,
+    "f1": 0.9987352445193929,
+    "f2": 0.9994937136106656,
+    "false_negative_rate": 0.0,
+    "false_positive_rate": 0.001000834028356964,
+    "fn": 0,
+    "fp": 6,
+    "negatives": 5995,
+    "positive_rate": 0.2832376853180297,
+    "positives": 2369,
+    "pr_auc": 0.9999994661226338,
+    "precision": 0.9974736842105263,
+    "predicted_positive_rate": 0.28395504543280725,
+    "recall": 1.0,
+    "specificity": 0.9989991659716431,
+    "threshold": 0.5,
+    "tn": 5989,
+    "tp": 2369
+  },
+  "scenario_fingerprint_sha256": "fda5bbb34d8164120dcd83a20c4cc7d37d1ac238f2d8be52634017df243c74e5",
+  "thresholds": {
+    "agents_only": 0.8153398633003235,
+    "full": 0.3972417414188385,
+    "obstacles_only": 0.8258088231086731
+  }
+}
